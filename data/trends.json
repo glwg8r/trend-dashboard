@@ -1,19 +1,35 @@
 {
-  "generated_at": "2026-12-17T22:47:35.909683Z",
+  "generated_at": "2026-12-18T02:16:24.280165Z",
   "sources": {
     "google_trends": [],
     "reddit": [],
     "tech": [
       {
-        "title": "AI companies said the quiet part out loud",
-        "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
+        "title": "Mathocalypse Tracker",
+        "url": "https://defensesindepth.bio/mathocalypse-tracker/"
+      },
+      {
+        "title": "Π1: Expanding the Horizon of Physical Autonomy",
+        "url": "https://www.pi.website/blog/pi1"
+      },
+      {
+        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "url": "https://github.com/FedNazar/KittenRed"
+      },
+      {
+        "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+        "url": "https://lukstei.com/dsh-plugins/"
+      },
+      {
+        "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+        "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050"
       },
       {
         "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
         "url": "https://www.workatastartup.com/jobs/131519"
       },
       {
-        "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
       },
       {
@@ -45,20 +61,8 @@
         "url": "https://www.anthropic.com/conjectures"
       },
       {
-        "title": "WebKit Features for Safari 27.3",
-        "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"
-      },
-      {
-        "title": "USB Lidar",
-        "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9"
-      },
-      {
         "title": "Goodbye Electron: Native desktop and web on Rune",
         "url": "https://opencode.ai/changelog/v2.6.0"
-      },
-      {
-        "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-        "url": "https://openii.gs/"
       },
       {
         "title": "Bill C-22's passage is a generational mistake",
@@ -77,12 +81,24 @@
         "url": "https://www.bxfoundry.com/bx3d/"
       },
       {
-        "title": "UK House of Lords to be replaced with elected Senate",
+        "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
         "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt"
       },
       {
-        "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-        "url": "https://news.ycombinator.com/item?id=50933107"
+        "title": "The FTC and DOJ say \"reverse acquihire transactions\" are subject to mandatory antitrust review and companies must notify the federal government about them (Leah Nylen/Bloomberg)",
+        "url": "https://www.techmeme.com/261217/p66#a261217p66"
+      },
+      {
+        "title": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
+        "url": "https://www.techmeme.com/261217/p65#a261217p65"
+      },
+      {
+        "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+        "url": "https://www.techmeme.com/261217/p64#a261217p64"
+      },
+      {
+        "title": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+        "url": "https://www.techmeme.com/261217/p63#a261217p63"
       },
       {
         "title": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)",
@@ -127,168 +143,156 @@
       {
         "title": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)",
         "url": "https://www.techmeme.com/261217/p52#a261217p52"
-      },
-      {
-        "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
-        "url": "https://www.techmeme.com/261217/p51#a261217p51"
-      },
-      {
-        "title": "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour (Bloomberg)",
-        "url": "https://www.techmeme.com/261217/p50#a261217p50"
-      },
-      {
-        "title": "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index (Frederic Lardinois/The New Stack)",
-        "url": "https://www.techmeme.com/261217/p49#a261217p49"
-      },
-      {
-        "title": "Pocket says it sold 600K+ AI note-taking devices, almost 5x the number it shared in June, and its annualized run-rate hit $200M, up from $100M earlier in 2026 (Ivan Mehta/TechCrunch)",
-        "url": "https://www.techmeme.com/261217/p48#a261217p48"
       }
     ],
     "major_outlets": [
       {
-        "title": "NYC becomes first American city to regulate Amazon delivery operations - Politico",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0hPM2FXSWk2cDdCUTBNR1U5QWw2V0w2dGZ1cFZqUGFNdE03MHNseUlmNXViX25YTkM5Sm9qZ2twdHVFRW1zVXVYWV9NNEFzUmZyRjl1REFZLWZhVlk3Y2FEa0toMnB5M0ZDWDBTYjVSTUVhWi1vaE8wN21xbGZVZGlWUHFheThUbmZKbW1palhJbUpsT1N3RVg2WjljdmZWNDczd2tJVXlfLWxPZlN6SjZwZklWdV9XclB1ag?oc=5"
+        "title": "Blanche says in interview DOJ will fight Epstein legislation in court - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkxwV2NjZ096bWFRNnV2RWJsWEhSMVVPeE5qNDVpVndSMlZmRzZWLTlxOXJtci1ZZ2plNHVYcThtdExjOEtkWkY0YUY2bTZtaEt5Vk9UWDJBLUJ0VTlWTzhVaUc3LW9Jd20wbklwTDV2QUgwQ0c3OHl2S2pNNnE1MnR1UlNjTE9UZ2ZmNVlLakRZYmdPcXE5TEVJYkQ3Tk1BYUhrazFkZS1zd0sxYjV2bUplYVVoUnVRNTNTZ1JSZ2VzZw?oc=5"
       },
       {
-        "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law - NPR",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUZZT3Z5ZHBVbk5nR2JYQW1sN24xZkZSc1Z3RzlEeFc0Z0ZtYmlyY05RV0tXcFhUQXhuVVdXWjE3TnBCN2FrV0xaQ05GekJ5eHJwTHdJb3ZQUVNLWWlva09pZ25VOE5nNjhYbFMwbUgtMGljYkUtS3B0Q3BRSTEyVVRHd2I4bTJ5aTFMUWRXdw?oc=5"
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5"
       },
       {
-        "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5"
+        "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’ - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDBjY2hiR3hzdDdXT3haVWhkbG9VQ1haR01ESW9pNVNMMFZjVHdWX0o5NVVIc3dRXzdzNW91ODdXMnA5c2N6NlVsbWVQaUotYzVnX1gycXBMN2h3cEp4YlpmQUlYNzQ1UDRQVGQwMUNpUkhUOGxwYldwWmxLemVhZ1B2ZGJuS3dPbGVtWmtncDhKNHdONDkzZUQ3OVlseU9nN1Jka3ZGbWZGa2xDVkt4WUhYRkxrZzZITUE?oc=5"
       },
       {
-        "title": "Jacky Liang case: Judge weighs release of 15-year-old girl - ABC7 New York",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHoxYk5yUTRFMTJ3RFdzZnBmZy1ESHNoRlJxUEI1YWktMllBU2NSZjB1SXUzZlFNZ0FxSnJuZl93SUlHQ3prWTlEUWxQWUlvaFZGTDZrdUdjUUpyeC0xckZwcUNSRTlnMzExMVZZLVdGTGFXYzNBc1B6VVZfZm5VVDhXZ0xJVURXeExTb3dvZTE5ZWRMbXFjUEhseVNfdndvOElVeFZBVXVOd3dhQ1AxT1F30gG3AUFVX3lxTFBXTU9FM2N4LVkyeWticy04QU1naFZ4Y1lJRVlGeXZDSlR4b1pvelNoZFp3a2hydWtQZnBqNkJ2ZDIxVEprUm5VcHp5ZVotQUxHWmhuS2psUFkxVTczbXlEZFlQd3hwN3VWRXdTWUZ3WDNyc2VzZ0RYLTFrWDR4elUwWFlmQ2VuaGxCQld0UVNKS2VxaHFIMmZoZnFKeW5nQ0tfZ0t5UWhMNWVNQktwdjU1YmhJQWFSOA?oc=5"
+        "title": "Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkZ3eDk1YmxmVjN0QWhxVjJuNWt5aGlkMVg2WVlQZUVURGlkc2h2N2dzbnVlY1p1eXBHVDZqSGJ5cDBwVmVhVlQtekszQk8tSVpnUWo3TS1ucFlBb2VDbmJMbGFqRm8xTkdocm9Jd3JyYjhJYWtydDB6Uml5RnJmcmM3eEFJeDFUVTBHWER4LUtmaE9SX0tnTnB2TUxhbmdqSjRtWXlzUlZwTEFJZGxmTUtYa9IBuAFBVV95cUxOTnNEMENsdHB2VG5WS0d2cTIxbm9pRlBNZzVuVTJLY29tUDdQMEtqQWtReDVXODZ1akE4WXkxNWJjMGlNM29zbVRRRXlnX05FTzRHV21qZUdvbzk4T183MXhZOGpvVzYxallmaWJSTlNVbjFaZ3RLcERWdVlzVTRBX2M3N2dWZFkwNjZ4Z1hGamhXaDlQMXR1M1RtanJGdXp0c19FWmZTc1Z0T21FdlgtejFrMDJlRGpn?oc=5"
       },
       {
-        "title": "Pilot of missing plane hacked company while working for Massport - WCVB",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDV4SGxBcWFCMzRWeDRBR2ZVaG52QVJVZFdjWXl5b3llR09LUE9BX1JsenRSM0ZkNG1RQkQxaXB2YVFMaHhHaUo1V2ptRmJibFVMaG9RdWFRQXNSSlN3ZjBEZE1CdzNsSHM4Y0F5U1dkS0psc2hnM0RDWWZGRFRkZlBXODBNWDJOc2dLVi13MVRZWHgzNnZVN1pYS1ByQWlLTC1oUA?oc=5"
+        "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai - AP News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5"
       },
       {
-        "title": "The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate? - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbGI5QVl6bXU0NGxCMEVnY1ZsZ2VsaFlkaFRySGJYZHRUaE83aFctOTdYdXVkRHdKODF5YUdjZGhwRFJDRjFSWTAwV2VndEZSLWxaQXpQTFFrdk9yWWxxTTNzUk8yZ085YWV2NThPU1puS0o0Tl81bkU3aUJJZGFrUnBuOGh4NjEzQ0dqVkFrMW5jUQ?oc=5"
-      },
-      {
-        "title": "Killing of Olivia Kim Quinn: A shocking dash-cam video sparks national debate - Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGVRZW5ZNExrcEVzWjMycFhtVFpVZW1rZ0lUQnpHVVRJWmtBTml1X2FLUzhWcmkzNXQwRWtKRlFKc29Nb093eEluRThBbWZ5MzFwVTFSZHZ3dTFSaWlVWkhfVGFYLWFnYUJncXBwbHlxUXE2OXB6NVpHZjhJLUxOdTBvRFJUWGQ1Vnc2Q2g4aXRXUm10SGVYOGVTNUtBOWNDMWtNTzczazBzSG1BVmNCVlRHcFNmMTBMbzl1ZXJZeVRDall1?oc=5"
-      },
-      {
-        "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown - AP News",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcW1HYlVFbU5oM3R1Rnh6LU5jV2I4dXlEUUFnV2N5SkptaWlIU0hDY3dQU2I3RHRkTzZ1ZTA3a2NqWndkcEJMRjNTYlhCQ0daTFB6UEVucFcyai1ka3V3VGRWZ0VKY1U2Q3FwQ0tqQU0yWjlCdmJiR2JPbjdCM2hYWUQ2VlRtYkYwNUZPUWlSYkQtamVBSWM0WUcxV2FpcWpEM0owMWxR?oc=5"
+        "title": "Oklahoma man who was on the brink of execution 3 times back in court for pivotal hearing - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS21vUEhuZGV0YmNqUm5Mel81RWFyVVNJZF9jZFlSbTc3S0JfNFk4T2RuaFlMcFhlZHFVRGlLa2RpZi1uLU5JLWZ5SF9vMnVYay0yaE9PN2ZvZ0N4NXdVMXctRm5xc2IyQ0FrTzNmZjBlX05hbVl4UzlJS1ZUY1J2azlDY09ENHFLc1hqN0Zaaw?oc=5"
       },
       {
         "title": "5 charged in massive scheme to sell access to U.S. national security clearances - NBC News",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDhfSGVXQWQ2VjAyLWVTcmIxRlRCT2ZBT2RyVkZmTTJ4N2J0MzUwNk5keEpCR18xNFpFT3BEbWZfTDlod3FtdWZ3aUZuRW5hcWxXWEJhUHF6TFpMM3VxOFBEQ2ZRVnNxbnlHSjZteV9EN3psRkZubXRUQ3hNM25OT2JRb2RqeEo5UFBJVC1YYTMyU1VGUDcySjFFeW5TUGY5MGVMTHktS0ktMU1aUWtacUJ4ampqcDhkdGMydmRNM1V4VlBfZm9yMXFyUQ?oc=5"
       },
       {
-        "title": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil - PBS",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeUZEeU5ZN2RxNUJXUmZfSHFzMFVXSk1yRmgtRjNZbGhzamZMb2ZWTG1XYlZPNUxIOTducU9MeFB0aS1Na1VKMHJWS3VIRXZmUG5rdUx3VTM1Mk5yeGJaRWNCRENXejl3NXVBQV9BcWlxYzJVU0tkWVk4YzBaSU84akY5OEF4ZTEwVDR6NExYU3JHbTZVUjZHQTFMNG9GTTgzNnZlaDByZ21oSkZFU1NnS3dqQ2ZQMGhT?oc=5"
+        "title": "US Census shows lowest migration rate in 72 years amid deportation blitz - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXpwYm5icnhHOTNpWFhLU3RnZ0sxaUVhaDlIbTc0ZlJvWXJuMnpMei1iMU5FbkxrVG0tZ1paam5teWIxYnRDMVlzRW1sYW1GUGJIc0RLbW1MSXdQWUZ1S0tQNHdmZjJxWFF3dGRpdmlwMzBEcEF3ay1zdFlLNDVYRXFsYlk2ZjlrM0x3c2xTUExNeUtKbzd3cEUxTElNVTNXVTRHMWpyZTdSNTNMcmdsNkI0cVTSAboBQVVfeXFMT1cwd0RlenlZNzl5b21YdnVHekNJVUFrZEFkWlN0MG5xUjFNeU9jVk9UbTNDRGxPNnpJWnlPRGdsdWV6cjlJVjRISU05Zl9kZTBGaFVJVGUyX0hmcng0QnpYemQxWWxEckEtTy1sem8tQS0yUlI0SGxQMkM5Sk1NUXJQSmNrUXdTUk5heDlUTmFHY1pIdGUyR3R4VG1jLUw4Q3VvaXRtQm52aHhqZl83aGF5OVAxcWd1UnRB?oc=5"
       },
       {
-        "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
+        "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’ - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmpoUFZQTUMwTTNNU041ckNJcEpDTGNpLWtYS1p2c3RfclNlZ2hFYTN5ZF8tY1RYUVoydGlFR2ozb3VwZTRmR05xdm1LNDNFeU1KNC1FdmVUckNua2s3ZF9jRTZBTTNqT2dtTDhXVmlnNHpWbG1sMWR2QXRUMW5yZUZ3RS1FeWZnalFzYzZrWFpsTXhHYzAxV0NWUGhMS0hv?oc=5"
       },
       {
-        "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRYb3hHVUpKNDRzczI4di1uZ2JxNHdSTldpc0l3QUFmMmVHb2lZYndxcFJ6VktDNUZ5dzhPdkh3N1VoNVplajdMS2g3R0FZNHFpSElRSlNVMTdzcUZWVVRzZC12VkpGOEtWRGhtTGdKRmZtZWlDU1JhZXF2WkdQSm9UQnRWa05sM3oyVEZoNnB2UHYwR0piQm5nekR4NU92X1RoRnR4d1dEeVlfTmVFYndwZk9vZ2s?oc=5"
+        "title": "Pilot of missing plane hacked company while working for Massport - WCVB",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDV4SGxBcWFCMzRWeDRBR2ZVaG52QVJVZFdjWXl5b3llR09LUE9BX1JsenRSM0ZkNG1RQkQxaXB2YVFMaHhHaUo1V2ptRmJibFVMaG9RdWFRQXNSSlN3ZjBEZE1CdzNsSHM4Y0F5U1dkS0psc2hnM0RDWWZGRFRkZlBXODBNWDJOc2dLVi13MVRZWHgzNnZVN1pYS1ByQWlLTC1oUA?oc=5"
+      },
+      {
+        "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHlicXMzb0lRcExQU2JMNXoyV21FbHZlUWUxY0QwS1c4NVhpM09Zd0dsUDJYakhLcU5nOTJpQ2VqWk9DdXN6allBZTZDUWZmOFJta0E3Z0lxUnN5aVhMeGFJSjhTNTc4Ni0xT3diN3ROTjhVcVA3bTNIUmlRZGJwWTR5SnNVT05mZC1VTjJFWQ?oc=5"
+      },
+      {
+        "title": "TikTok fined record $2 billion by EU over harmful addictive designs - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5"
+      },
+      {
+        "title": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5"
       },
       {
         "title": "Iran attacks most tankers in single day since start of war - Al Jazeera",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5"
       },
       {
-        "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNldmaUN4NTBxUkU0WjlteE12a2hZamFXSFVISkVvMXk5Z3M4ZmUwYmF2RGVxNnFoa0VZQ3M5MzBIRmNWRWNQdF9aeW41Wl9yX3BoUHc3UmVlMTFNYmg2X1d3UGM3WUY5OGYxa1VOaGNGV0kyb2NyZS1TVjZzVjhFaXF3dW4xYWtzSUZ3akZMb2cwNVhFTjFN0gGcAUFVX3lxTE54Umt1VzMteUtuOEtuMUxIRlpWa2M2UXB5bWlkWkU0TXJ3ekRRaEtibHNsSmtkM0VfN0dsdFZMNDlJUTlidmxiMjE5M0VKbGpSanFFQzF6S1Z2V3djTllvUWU5WUJvOWhWd2VUUjhYZ19wQ1hvdUdtMzNQcjJoS0ZTNUhQVjRraWJiczkzZmpPbHBfbW5mcmR3N09sSA?oc=5"
+        "title": "New York City approves safety bill regulating Amazon package deliveries - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjA1ZE8xVjNOR252czJueE91Sk42WWdsVzlHNWQteGdQaXdHNXAyaC1jWmpfd2ZpOUNfRzNyRFducmY1MTlwTjlHVDZ3SXRkd1VrUng4LXIyb2VxeGs0bU9hai1DeGNZNk5hMGJzNXFvMnBvXzQxNURwb01rMVVEdmxHeFplYmhxNXh1UkRWN3lNNDhyYnZPR0l2ZmFSdlRxdHJhNTdFQ29zcHNFLXJHTW9CR296czlVV0pZUGt5UUZhQQ?oc=5"
       },
       {
-        "title": "Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5"
+        "title": "Micron CEO Sanjay Mehrotra Just Delivered Fantastic News to Shareholders. But the Stock Is Down Anyway. - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEt3V2NoNEpsbS1PUnZoMnN0OGVjT185UDl2MG14V2hwM3c5c3RVc3FBSHBWM01zNHJFSUVCRk5RX2dEOGRIV3lZRFF1UHdianNpbnM3ZHdMajRjajZLSW1xOFhrSy01WGlZOVZkQkZqUzg5a3liQUFNRVkybmxWREYwVlpid0lQU2hlYmtQcjFVblVrZzB3OWtwYXViSWFudFExZzF5c2x4SFp1RXRfaGlaSEREUGVpYWs5N1VpT24yRzQzd0cydWZsaTQyQU5MNHdJX1BQZlZudGJw?oc=5"
       },
       {
-        "title": "Congress passes bill to ban Chinese vehicles in U.S., heads to Trump - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHBZbHJjbE94R1dhNHJKaE9aY2hNUXloME9wU0RVNENsRTdVSjVaQUhSZVFTWWY3cHYtR0FwNEhjZHVvMUpkWEMzeVNpUk81dldCeDB0VVpGR0RKWXJDZHpVeER2ZGgyUHRDd29xS2h0d0xoeWdJOHU1eUdtc3IzMjVkVV91c0dNZlhjSlhn?oc=5"
+        "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU21RTjQ5RkhIRk1vWjRXcUJYWmZtV1BJS2RzNVFHSU82U1Jyd3dXS082QUpFQVJQdUpJczRnbmRQOXdxTVMzRXp2bGVrYjRYZjRZY0Jsc3BCT3JJaGpCUXctazFIbVVPOWtQZTVLUjd3TnRvQVBCbWxWRUZSWjZKcUdOX0dNUllIajM3cXh6cnFWQmZSNHE0U3Iya094aGRRbE5IMEV5YzZlVk1qU3ZGMW5OUmc3N2Fzbkh3VA?oc=5"
       },
       {
-        "title": "Micron stock falls despite handily topping estimates amid high expectations - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPanhINTgweExfc3N4VTFrWXRkSEg4czB2dVdjZGpVamUtcHlUX1N1M2dRVVByakhWRG44MU9EUDBZcjVXcWl0ZF9meld2RkdPUkxKV0FvV3ppMmZ4cmxOX3pLR1NPRDM0TjVZb2FtZ1BQc01FanFHTzBpeUN3WWtKYmpITkpfQTFhRFlrR2dVUE85QlBJelRnd09OeFp4aDlBRk5NTXNRQjBlWFR3ZW56allPZU9Ud2tfcmxuQWthTkJ1NXR0ZHJFTXQyRHdoUG5ZdUpfaEdR?oc=5"
+        "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe - Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTlpaZ0k0cXpMYnZKYVB4aUVNSjBwMG9fNnBtek42RGR2VHpJMFpFVTBYaTFzc3NncFdFc0g1WlNlaWQ1WWxzYXgyV0l6eDhLX205MGlvZGhFYmxSbFZQdzA1dVdXYU5VTk9LUmd4a2tET21HcFdwamhIOVpWdnRpc2lNR00?oc=5"
       },
       {
-        "title": "Google to let NYC schools opt out of AI search features under $1B settlement - Gothamist",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW5YX0FtZ2lYVnhNaFJsSW5HdUw2cEZ6T3pIQlhiSXRsWlpyajUtZFlxbFp5elR5QzZOcndmMklEX0dvb2Ywd0N6cWJaX3EyTGREeXp0RXlmMmJvZG1XdWVWOFlEWTFqajZLY0tja081akFpcE9sSWl3U1UxYVpDZk5NSW00dzdLVDZqVmxhVmp5bVJqejAyOWhzRXlqSmZPVUJaQjNOVTBnVHpySXc?oc=5"
+        "title": "Android 18 Beta 2 for Pixel rolling out - 9to5Google",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SYUVBN2FkdHJTUUhFa2tGV2tHeC1MTG1hb2dIeWFBSS0zWW8zOHYwaVdKYktDSHRpSS1EMkwxREw1RWNQT3hadHJ0R3ZSYTBsamUtcjVwNWpIazlWdDJibmJtUHhpTnE1UFE?oc=5"
+      },
+      {
+        "title": "Google Restricts How Many Search Results Logged-Out Users Can See On Desktop - Engadget",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVXYxUHk3MEpXSzFYNGQ2dk1XWmJMeFVtQjZ3U01TNkJPQXRBdzdCNUZ3OGszRE5jTkxYczJRMUpIeE1SMmRQOFR5TzFoSmxzb2ltTzVQN3BqSjZUUGJNZjFXOWZfenZURFVzQjRkSFJ5RGRTMnlyTXpmYUdXdWQtcmFnbUE1Z2ZZM1dPMk14a3pfb2F6MU96VXFnYzk2b0xRNDQ1ZC1HYjk3V0FVeHlr?oc=5"
       },
       {
         "title": "iOS 27.3 gives iCloud+ subscribers two new benefits - 9to5Mac",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkpwQ19CVlVVQlpHTXFBYzNoekQtNjNfbGNXbXpFclNkZHlxUjYtY0N6NlRnT2ZmWVBmNGMzYVZfNTZrdkhWaVBPNE1kUmtpVVpCZ3ZuclRnSXQtQVNzbm80V1BwVEU4OHVVanRxQm8yT0JjWmNrSWhMbFJienN6RG8wdkZHYUwyOWc?oc=5"
       },
       {
-        "title": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026 - Polygon.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2EzYzVXUjU4QThxdjhEcWMzQlNuSHhmendOQUhUNjdCZ0VWUTdRVFFtNEJ1TzIzSnNHUDRWeGo4X2RKd3l6TFgwUEJIV0lzZHdodWRmQWhJWEd4cWhKaXFOOXV3Yy1JX1VoODkzYk1RckZ1LVMtWC1YNWZHZERDeC1fM3RIWm9WaTZz?oc=5"
+        "title": "These Google Pixel Phones Will Stop Getting Updates In 2027 - BGR",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FeFItdzJqMXZSX1JUQ2w2eS03QlNLU3dYNDV1NXIzUDdGckV0ODBCVWUxY3Vvc25yN1BPRlU0TUJuMlFnVThnQVJqMHFGaDVYTFp2TS1PcTV0Y1BzUTJvOTJGdXZBTXhiZlhKb1VkTGc2MzB3T2ZPZ2JsVlhWRHM?oc=5"
       },
       {
-        "title": "New Galaxy Watch 6 manager update brings redesigned UI - SamMobile",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUzViSEVreFVMVXdadFJ6bkd6MW5CQlBzOEdsLVBoMzJWbFcxc3VUN2xDc211SUEyemFsUXdSWVp3cmR3WjJRV2k3Qzc1SHJlNUZaMi14Z2pHWUpjdGxaeS1ZTFZncHJzUHp5Y09sVFBWbDByNTRQd25ubk5fTWdBTlVOQWI2ZFhyajBvR3NpQQ?oc=5"
+        "title": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years - Variety",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlhsMXhUNDRYb01ZY21zdVh4RGNiZ1p3ZDFkTEF0cWhwMnA5ZlNqamdtTktFVmdxR3Y0ZDRYS3Z0UmhrSHh1a1VYaWdpT3BtbVFyZnJLVlJBdHB2SDdYWi1vUnFMUDRyaEhld21DZ2NEV25zX3BFWmtUdXZ0OF8yUUV2ZHJMSXd0bVlIcVNGanFrQQ?oc=5"
       },
       {
-        "title": "Android's file picker is finally getting a Material 3 Expressive redesign - Android Authority",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHlxcmtkQi1TZjhoLVQ5T3JiNjdKTDR6RUNEQ1NvTGwydzViZkJpYlhEcDNjTW9GQXNsSlptcnZFbWsyZ0E1UFN0UnZqcTBnX0ZtZEVNUG5McFRpaW5WVjNaMnNwS1hscVV2T1h4Z3BrRDNUX0pFOXAyWHNfWGFPclJpcXNORmJCenI4eFh3MkwtRlR1TlpDZWlUTTNqYXc5bkVSOEtiMA?oc=5"
-      },
-      {
-        "title": "Jimmy Kimmel thanks Trump for ABC contract renewal: ‘Without you, I’d be at home’ - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPendoeXJET3ptOVVud0F6TUNYOUhyeldLUjZDa21WeTZPMl9nd1A3cnNla2dUcDZOTE1nSFpBTFk4ZU9vODVVT1gtVHhnbUJYdUo1WU1IU1hUWGhVRUt5WmtlTUlRNGlvZDZ5eUpqemtOVTZaWFcyRndNbXVzYjUyaC1DOFZ2OUpUanZOanRWT3FZb0VlRTY3TGN5XzRZekRaSFN6WVFBS2FfdmpiTXVB?oc=5"
-      },
-      {
-        "title": "The Best Music Of 2026 - Defector",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mZ2lrSTBFUTFvUHAxaXE1Um5Nc21vTmRwUzRXWDFuSUVQalBBQmU0RGFYcjJpTy1kSXRQUHUxUjRNNWZYWTJCR0ExR09SSWhyd0R0LWR3?oc=5"
-      },
-      {
-        "title": "'Harry Potter' First Reactions: HBO Series Praised, Called 'Excellent - Variety",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXB6VXpUa1kybzAtbnJYMGdkOTVWOTRCSjl3OUJ2bUZCMGZ6OURDOTgtMnk5eFlzUDl0YTZBUWlyV3JLWVcxYjlseE1KWmJmMkF0aVN4SkNnc0FKQ3V0RWRoTDZjbk0yOTgwZW9IdmJkQkdzX0lTTnlJT3N4eS1YLTNMTDVRVnhpcTB4bw?oc=5"
+        "title": "In HBO's new \"Harry Potter\" series, a new generation of stars and a magical world rebuilt - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaE9NQVlMTGVndmhLOUZkcE9VUzdnS3IxN2Npa3pnYnRsVFNCZVZoNkdRYndNa3dxNmpHNzByemRUeTJ4X2RhSTZKRzZtMnNVZ2haSmxSZWJsY3h5UWtObzBRanlVUWtqTlNhcTNOMDFXNHFTWUFOUkZhT2txN1ZOWVNUYmc2YVN3YU9VOUVIN0hGSnVRX2c0cVVlWUJaQXlXMWc?oc=5"
       },
       {
         "title": "Are ‘Avengers: Doomsday,' ‘Dune: Part 3' worth the hype? Richard Roeper reviews - NBC 5 Chicago",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5"
       },
       {
-        "title": "Bucky Irving says he’s “not a football player anymore” on social media - NBC Sports",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2h5SHlTVVVJR2Q2ZGd1M0poMjU4UEY1Ny15aU9ROVIycDZwWjNUbUcwQVAtSTZhQWRzVXI1LW9JdVAyMmdXN0RHZEFqOWFHdkYzRjZoVFFHcFB3clUzLThMWTRHX0o0OEpUcURHUU5PMHJfMGNNRktYVFozNThiaGMwcm5yZkRJWkg3cUFxUzItbXd0a25Cam44Tmg1RE5yNWpWeUh2V0tXSHdjX09rR3Bfa1ZmYXF2N01WaEdmTWhzaGlhSDlDUA?oc=5"
+        "title": "‘16 & Pregnant’ alum Whitney Purvis learns she’s pregnant behind bars after 20-year prison sentence - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVW9FdHp3d1RPUkFhbXUxTDY3ME4zMERZeXZ5dVFka1BLQ2RNM1JLSGpTRkwyalZMMmVZeUYtdzFXbkduSllpVWl4NVVEb0MzaGZMbTFCRm44cWJrY0lwNGpDM2xTdnBZNGV5b2VMRTQxSDk4azhXZERYX0VkZEpPX3BVdWhOOVhwakVDbUNlZzF1ckZhSzJxU3NmblBhQ2lwVnNZ?oc=5"
+      },
+      {
+        "title": "49ers vs Chargers Predictions, Odds, Thursday Night Football Picks, Props, Inactives - Action Network",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN29mWVBzc0J4ZWdzdWZreEI4Sk9jck9ZV3hhZE9xRmxUdlpYU21ZdUFtWldsekpMSEFnUktpT1o3a0Jlbml5RGlDckpTWHlWUG0tcEpWdmZNV2JpeDMzYjF3OTBaUGpERGx4Tm1WSVpFMUdKNlZEbnhvZmFPaEhiaDFVNXhXWnRING12VHVURW9qdjdLSUtSQ1RPdjB5c3pTSDctTXg4YWgyb0h4cTQyWkN2QkJyVElJR0UwYXRTejM2VzlvbGc3UGN1S0V0RVlIN2NIRw?oc=5"
+      },
+      {
+        "title": "Rory McIlroy hits unbelievable 150-yard putter shot within 4 feet of hole during skills challenge - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSGpxb1JsTjhtSXFlOVYwTlUxUXJnY3BnSXpLRG5PcXdrRVpUTExTTG8yZlpSUGJ4SExPcmg4S1g1QjdCZXRUenNYSXhKV2U0T2pmdGY1TERuM0d3ZGRJbEh1aU15bkFhNjhFN0RtX0RRWXdQdGVLSlQ5SU1tZmlKVWhaV1lKVlh2WkhjNTFqaWpFd0d4TlI3UHgxcVlPMjgwZlZxaDNnZ0szWURUOHU2eHZ1SWwyQ1pTWUwyT3dLVGtwa3kwdmt5cVpzS3VMMkQ4U3JNM1JkVGVPaEE3OXF3dzV1VzA?oc=5"
       },
       {
         "title": "Will Texas Tech start Thomas Castellanos? Live updates on QB's status vs. Miami in College Football Playoff - CBS Sports",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2puTmZkSHhfdFlZTWNuWkhYOWJWQVJTMVJ4cWllWmh3MnhhbXA3S21qRENiRTBYT3lSMGZjOHRENUFxY253Mi1ON29ZTmpFYmVMd25UdHRyU0VZenJMbU50VTNRblRPWTRZZjFGd0xSdGNVTEowUER4Sm1Dd0JDXzVCSnZ2RXR2YnpXY0tjTnNFZ3pRYzB5TmF0T3Y3M29NdzljNXlqQ2ZSMkZYZkZnQ2d3dGg5cHNhTUNR?oc=5"
       },
       {
-        "title": "Week 15 Fantasy Football Full PPR WR Rankings: Justin Boone's top wide receivers - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHR3Z3BULU9RS1lVOGROck93OHBrYVFoZGM0YTVWMUtycWhQbmRWWnZ5QjYtTjJFOWZMMnRzbnNKeUJFM3FhMHlsc2Q1NFRqVUVxSzY5SFNPRW9wVVU5aU1aeXBIWXhaTmk1enlDUUFiOWJfNE1vU3Nuazd0QkdLNTB4ZDVQYUhmNUpkWG9kUElXc3BQNTZfTFhXdVNKWDhQbWFOUUJKOHg4YlYzSjloN3MwaVdZWUJ3NFZFZkkyalkwMVh6aFlrUQ?oc=5"
-      },
-      {
-        "title": "NFL Week 15 picks: Upset and score predictions, matchup breakdowns for every game - NFL.com",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85bjBfVXd0Uk03c2lucnpaWXpHRnFYUk1aSVhnWDMxbGhBVkVIRnYzYnpyU3VqOVN4aDJnQW45V3V0RlVqRTgyWjYwdXlQeWFDSy14MmtwMlVhRjNzbUJrVzItQzlTbTBsbnc?oc=5"
+        "title": "Bucs Viewing Bucky Irving Absence As Mental Health Situation, Not Retirement - NFL Rumors - ProFootballRumors.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMGphMk02OUgzcmlKQnhpbHZ3ZnJRbG5ITXo1MkhBUVZ0MnFjdDVZMDVVeld3RVBPaXlJNVNnTk9tWGk5VkhfTTI3UUNNLUFocW4xTnlFMmZEYTlTN3VsZDE2a2E3dkhmQlNMZFRrNkJBSVhJNHVidFRyZ2lUSDBEY2pfa3F1QzQ3U1lvdXZzcTRIMG1KYVNyRFZLMklyWndaR1F6a2xrUGU5ZjVJcXZqVFlaNlhaS2FJdFNPbFlpRkk?oc=5"
       },
       {
         "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
         "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-        "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
         "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
       },
       {
+        "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
         "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "At least 13 killed by mudslide in Peruvian Andes",
@@ -339,10 +343,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-        "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
-      },
-      {
         "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
         "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
       },
@@ -363,24 +363,24 @@
         "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+        "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+        "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Amazon versus Walmart – the race for faster delivery",
+        "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
         "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
         "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Young Africans hired to play video games for Chinese players",
-        "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-        "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-        "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "The EU fines TikTok $2 billion over its 'addictive' design",
@@ -463,6 +463,10 @@
         "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company"
       },
       {
+        "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+      },
+      {
         "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
         "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
       },
@@ -479,8 +483,12 @@
         "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death"
       },
       {
-        "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-        "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+        "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb"
+      },
+      {
+        "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+        "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks"
       },
       {
         "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
@@ -493,14 +501,6 @@
       {
         "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
         "url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb"
-      },
-      {
-        "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-        "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
-      },
-      {
-        "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
       },
       {
         "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
@@ -523,6 +523,10 @@
         "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
       },
       {
+        "title": "Two Iranian men jailed for spying on UK-based journalists",
+        "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
+      },
+      {
         "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
         "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives"
       },
@@ -537,10 +541,6 @@
       {
         "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
         "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction"
-      },
-      {
-        "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-        "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel"
       }
     ],
     "wikipedia": [
@@ -954,18 +954,18 @@
   "keyword_frequencies": [
     [
       "new",
-      16
+      19
     ],
     [
       "trump",
-      16
-    ],
-    [
-      "bill",
-      8
+      11
     ],
     [
       "after",
+      10
+    ],
+    [
+      "bill",
       8
     ],
     [
@@ -973,31 +973,23 @@
       8
     ],
     [
-      "its",
-      6
+      "news",
+      7
     ],
     [
-      "nvidia",
-      6
-    ],
-    [
-      "epstein",
-      6
-    ],
-    [
-      "first",
+      "reuters",
       5
     ],
     [
-      "amid",
+      "epstein",
+      5
+    ],
+    [
+      "two",
       5
     ],
     [
       "dune",
-      5
-    ],
-    [
-      "israel",
       5
     ],
     [
@@ -1013,11 +1005,7 @@
       5
     ],
     [
-      "part",
-      4
-    ],
-    [
-      "mistral",
+      "show",
       4
     ],
     [
@@ -1025,27 +1013,7 @@
       4
     ],
     [
-      "senate",
-      4
-    ],
-    [
-      "models",
-      4
-    ],
-    [
-      "app",
-      4
-    ],
-    [
-      "reuters",
-      4
-    ],
-    [
-      "lutnick",
-      4
-    ],
-    [
-      "says",
+      "doj",
       4
     ],
     [
@@ -1053,31 +1021,55 @@
       4
     ],
     [
+      "police",
+      4
+    ],
+    [
+      "its",
+      4
+    ],
+    [
+      "cash",
+      4
+    ],
+    [
+      "app",
+      4
+    ],
+    [
+      "lutnick",
+      4
+    ],
+    [
       "people",
       4
     ],
     [
-      "live",
+      "nvidia",
       4
     ],
     [
-      "congress",
+      "hearing",
       4
     ],
     [
-      "veto",
+      "times",
       4
     ],
     [
-      "killing",
+      "york",
       4
     ],
     [
-      "war",
+      "fined",
       4
     ],
     [
-      "two",
+      "russia",
+      4
+    ],
+    [
+      "deal",
       4
     ],
     [
@@ -1089,23 +1081,23 @@
       4
     ],
     [
-      "show",
-      3
+      "peace",
+      4
     ],
     [
-      "flash",
-      3
-    ],
-    [
-      "release",
-      3
+      "australia",
+      4
     ],
     [
       "claude",
       3
     ],
     [
-      "features",
+      "desktop",
+      3
+    ],
+    [
+      "google",
       3
     ],
     [
@@ -1113,11 +1105,43 @@
       3
     ],
     [
-      "police",
+      "wall",
       3
     ],
     [
-      "cash",
+      "street",
+      3
+    ],
+    [
+      "journal",
+      3
+    ],
+    [
+      "launches",
+      3
+    ],
+    [
+      "agents",
+      3
+    ],
+    [
+      "family",
+      3
+    ],
+    [
+      "first",
+      3
+    ],
+    [
+      "death",
+      3
+    ],
+    [
+      "settle",
+      3
+    ],
+    [
+      "says",
       3
     ],
     [
@@ -1129,15 +1153,15 @@
       3
     ],
     [
+      "approves",
+      3
+    ],
+    [
       "delivery",
       3
     ],
     [
-      "revenue",
-      3
-    ],
-    [
-      "above",
+      "amazon",
       3
     ],
     [
@@ -1145,7 +1169,7 @@
       3
     ],
     [
-      "launches",
+      "users",
       3
     ],
     [
@@ -1153,23 +1177,7 @@
       3
     ],
     [
-      "settlement",
-      3
-    ],
-    [
-      "video",
-      3
-    ],
-    [
       "chris",
-      3
-    ],
-    [
-      "muse",
-      3
-    ],
-    [
-      "stock",
       3
     ],
     [
@@ -1177,31 +1185,19 @@
       3
     ],
     [
-      "scandal",
+      "ceo",
       3
     ],
     [
-      "hit",
+      "fight",
       3
     ],
     [
-      "overrides",
+      "court",
       3
     ],
     [
-      "passes",
-      3
-    ],
-    [
-      "law",
-      3
-    ],
-    [
-      "york",
-      3
-    ],
-    [
-      "news",
+      "killed",
       3
     ],
     [
@@ -1209,7 +1205,19 @@
       3
     ],
     [
-      "his",
+      "cbs",
+      3
+    ],
+    [
+      "amid",
+      3
+    ],
+    [
+      "pilot",
+      3
+    ],
+    [
+      "senate",
       3
     ],
     [
@@ -1217,15 +1225,43 @@
       3
     ],
     [
-      "ukraine",
+      "addictive",
       3
     ],
     [
-      "football",
+      "package",
       3
     ],
     [
-      "sports",
+      "war",
+      3
+    ],
+    [
+      "law",
+      3
+    ],
+    [
+      "see",
+      3
+    ],
+    [
+      "stop",
+      3
+    ],
+    [
+      "part",
+      3
+    ],
+    [
+      "congress",
+      3
+    ],
+    [
+      "veto",
+      3
+    ],
+    [
+      "one",
       3
     ],
     [
@@ -1237,15 +1273,7 @@
       3
     ],
     [
-      "peace",
-      3
-    ],
-    [
-      "fined",
-      3
-    ],
-    [
-      "australia",
+      "former",
       3
     ],
     [
@@ -1253,11 +1281,11 @@
       3
     ],
     [
-      "russia",
+      "his",
       3
     ],
     [
-      "find",
+      "israel",
       3
     ],
     [
@@ -1269,27 +1297,43 @@
       3
     ],
     [
+      "killing",
+      3
+    ],
+    [
       "ramsey",
       3
     ],
     [
-      "companies",
+      "harness",
       2
     ],
     [
-      "nano",
+      "running",
+      2
+    ],
+    [
+      "mass",
+      2
+    ],
+    [
+      "bypass",
+      2
+    ],
+    [
+      "free",
+      2
+    ],
+    [
+      "review",
+      2
+    ],
+    [
+      "release",
       2
     ],
     [
       "candidate",
-      2
-    ],
-    [
-      "desktop",
-      2
-    ],
-    [
-      "google",
       2
     ],
     [
@@ -1301,11 +1345,71 @@
       2
     ],
     [
-      "elected",
+      "burnham",
       2
     ],
     [
-      "local",
+      "say",
+      2
+    ],
+    [
+      "transactions",
+      2
+    ],
+    [
+      "companies",
+      2
+    ],
+    [
+      "state",
+      2
+    ],
+    [
+      "behind",
+      2
+    ],
+    [
+      "financial",
+      2
+    ],
+    [
+      "thinking",
+      2
+    ],
+    [
+      "machines",
+      2
+    ],
+    [
+      "preview",
+      2
+    ],
+    [
+      "watch",
+      2
+    ],
+    [
+      "talk",
+      2
+    ],
+    [
+      "while",
+      2
+    ],
+    [
+      "grok",
+      2
+    ],
+    [
+      "man",
+      2
+    ],
+    [
+      "him",
+      2
+    ],
+    [
+      "block",
       2
     ],
     [
@@ -1317,15 +1421,15 @@
       2
     ],
     [
-      "settle",
-      2
-    ],
-    [
-      "doj",
+      "probe",
       2
     ],
     [
       "claims",
+      2
+    ],
+    [
+      "laundering",
       2
     ],
     [
@@ -1337,11 +1441,7 @@
       2
     ],
     [
-      "approves",
-      2
-    ],
-    [
-      "amazon",
+      "within",
       2
     ],
     [
@@ -1349,11 +1449,15 @@
       2
     ],
     [
+      "revenue",
+      2
+    ],
+    [
       "yoy",
       2
     ],
     [
-      "estimates",
+      "above",
       2
     ],
     [
@@ -1361,19 +1465,7 @@
       2
     ],
     [
-      "cloud",
-      2
-    ],
-    [
-      "users",
-      2
-    ],
-    [
-      "backlash",
-      2
-    ],
-    [
-      "allegations",
+      "settlement",
       2
     ],
     [
@@ -1401,19 +1493,11 @@
       2
     ],
     [
-      "meta",
+      "chief",
       2
     ],
     [
-      "devices",
-      2
-    ],
-    [
-      "agents",
-      2
-    ],
-    [
-      "best",
+      "stock",
       2
     ],
     [
@@ -1429,63 +1513,23 @@
       2
     ],
     [
-      "ceo",
+      "beta",
       2
     ],
     [
-      "almost",
+      "live",
       2
     ],
     [
-      "model",
+      "washington",
       2
     ],
     [
-      "taking",
+      "calls",
       2
     ],
     [
-      "hour",
-      2
-    ],
-    [
-      "analysis",
-      2
-    ],
-    [
-      "speech",
-      2
-    ],
-    [
-      "200m",
-      2
-    ],
-    [
-      "nyc",
-      2
-    ],
-    [
-      "becomes",
-      2
-    ],
-    [
-      "overwhelmingly",
-      2
-    ],
-    [
-      "second",
-      2
-    ],
-    [
-      "commerce",
-      2
-    ],
-    [
-      "secretary",
-      2
-    ],
-    [
-      "facing",
+      "rejects",
       2
     ],
     [
@@ -1493,11 +1537,19 @@
       2
     ],
     [
-      "jacky",
+      "fiery",
       2
     ],
     [
-      "liang",
+      "bbc",
+      2
+    ],
+    [
+      "girl",
+      2
+    ],
+    [
+      "florida",
       2
     ],
     [
@@ -1509,7 +1561,27 @@
       2
     ],
     [
-      "pilot",
+      "subway",
+      2
+    ],
+    [
+      "liang",
+      2
+    ],
+    [
+      "security",
+      2
+    ],
+    [
+      "years",
+      2
+    ],
+    [
+      "jazeera",
+      2
+    ],
+    [
+      "justice",
       2
     ],
     [
@@ -1517,23 +1589,19 @@
       2
     ],
     [
-      "times",
+      "billion",
       2
     ],
     [
-      "national",
+      "sanctions",
       2
     ],
     [
-      "population",
+      "athletes",
       2
     ],
     [
-      "ambassador",
-      2
-    ],
-    [
-      "9bn",
+      "attacks",
       2
     ],
     [
@@ -1541,35 +1609,11 @@
       2
     ],
     [
-      "thanks",
+      "least",
       2
     ],
     [
-      "zelensky",
-      2
-    ],
-    [
-      "tech",
-      2
-    ],
-    [
-      "updates",
-      2
-    ],
-    [
-      "chinese",
-      2
-    ],
-    [
-      "cbs",
-      2
-    ],
-    [
-      "high",
-      2
-    ],
-    [
-      "yahoo",
+      "pixel",
       2
     ],
     [
@@ -1577,27 +1621,23 @@
       2
     ],
     [
-      "sale",
+      "updates",
       2
     ],
     [
-      "com",
+      "keep",
       2
     ],
     [
-      "watch",
+      "night",
       2
     ],
     [
-      "android",
+      "facing",
       2
     ],
     [
-      "file",
-      2
-    ],
-    [
-      "music",
+      "world",
       2
     ],
     [
@@ -1605,11 +1645,19 @@
       2
     ],
     [
-      "bucky",
+      "pregnant",
       2
     ],
     [
-      "irving",
+      "yahoo",
+      2
+    ],
+    [
+      "football",
+      2
+    ],
+    [
+      "sports",
       2
     ],
     [
@@ -1621,19 +1669,55 @@
       2
     ],
     [
-      "week",
+      "bucky",
       2
     ],
     [
-      "justin",
-      2
-    ],
-    [
-      "nfl",
+      "irving",
       2
     ],
     [
       "files",
+      2
+    ],
+    [
+      "overrides",
+      2
+    ],
+    [
+      "board",
+      2
+    ],
+    [
+      "sign",
+      2
+    ],
+    [
+      "train",
+      2
+    ],
+    [
+      "gaza",
+      2
+    ],
+    [
+      "force",
+      2
+    ],
+    [
+      "egypt",
+      2
+    ],
+    [
+      "phase",
+      2
+    ],
+    [
+      "climate",
+      2
+    ],
+    [
+      "spain",
       2
     ],
     [
@@ -1645,35 +1729,11 @@
       2
     ],
     [
-      "five",
-      2
-    ],
-    [
-      "climate",
-      2
-    ],
-    [
-      "hearing",
-      2
-    ],
-    [
-      "least",
-      2
-    ],
-    [
-      "stop",
-      2
-    ],
-    [
-      "young",
+      "ukraine",
       2
     ],
     [
       "want",
-      2
-    ],
-    [
-      "deal",
       2
     ],
     [
@@ -1689,11 +1749,11 @@
       2
     ],
     [
-      "addictive",
+      "breaks",
       2
     ],
     [
-      "breaks",
+      "nigeria",
       2
     ],
     [
@@ -1701,11 +1761,7 @@
       2
     ],
     [
-      "former",
-      2
-    ],
-    [
-      "face",
+      "extradited",
       2
     ],
     [
@@ -1717,15 +1773,7 @@
       2
     ],
     [
-      "sign",
-      2
-    ],
-    [
-      "global",
-      2
-    ],
-    [
-      "one",
+      "attack",
       2
     ],
     [
@@ -1733,19 +1781,15 @@
       2
     ],
     [
-      "has",
+      "her",
       2
     ],
     [
-      "caught",
+      "survivors",
       2
     ],
     [
       "states",
-      2
-    ],
-    [
-      "see",
       2
     ],
     [
@@ -1757,7 +1801,11 @@
       2
     ],
     [
-      "senators",
+      "find",
+      2
+    ],
+    [
+      "led",
       2
     ],
     [
@@ -1765,11 +1813,11 @@
       2
     ],
     [
-      "survivors",
+      "venezuelan",
       2
     ],
     [
-      "venezuelan",
+      "urges",
       2
     ],
     [
@@ -1781,15 +1829,7 @@
       2
     ],
     [
-      "kills",
-      2
-    ],
-    [
-      "challenging",
-      2
-    ],
-    [
-      "happened",
+      "christmas",
       2
     ],
     [
@@ -1825,15 +1865,111 @@
       2
     ],
     [
-      "said",
+      "mathocalypse",
       1
     ],
     [
-      "quiet",
+      "tracker",
       1
     ],
     [
-      "loud",
+      "expanding",
+      1
+    ],
+    [
+      "horizon",
+      1
+    ],
+    [
+      "physical",
+      1
+    ],
+    [
+      "autonomy",
+      1
+    ],
+    [
+      "kitten",
+      1
+    ],
+    [
+      "red",
+      1
+    ],
+    [
+      "compression",
+      1
+    ],
+    [
+      "ratios",
+      1
+    ],
+    [
+      "close",
+      1
+    ],
+    [
+      "zlib",
+      1
+    ],
+    [
+      "lz4-like",
+      1
+    ],
+    [
+      "decode",
+      1
+    ],
+    [
+      "speed",
+      1
+    ],
+    [
+      "deepseek",
+      1
+    ],
+    [
+      "plugins",
+      1
+    ],
+    [
+      "kanban",
+      1
+    ],
+    [
+      "handoff",
+      1
+    ],
+    [
+      "sidecar",
+      1
+    ],
+    [
+      "yaml",
+      1
+    ],
+    [
+      "workflows",
+      1
+    ],
+    [
+      "inmates",
+      1
+    ],
+    [
+      "cohort",
+      1
+    ],
+    [
+      "nonreplacement",
+      1
+    ],
+    [
+      "end",
+      1
+    ],
+    [
+      "incarceration",
       1
     ],
     [
@@ -1849,10 +1985,6 @@
       1
     ],
     [
-      "harness",
-      1
-    ],
-    [
       "engineer",
       1
     ],
@@ -1865,31 +1997,27 @@
       1
     ],
     [
-      "cve",
-      1
-    ],
-    [
-      "redhat",
-      1
-    ],
-    [
       "keycloak",
       1
     ],
     [
-      "actively",
+      "authentication",
       1
     ],
     [
-      "exploited",
+      "account",
+      1
+    ],
+    [
+      "takeover",
+      1
+    ],
+    [
+      "vulnerability",
       1
     ],
     [
       "magnolia",
-      1
-    ],
-    [
-      "free",
       1
     ],
     [
@@ -1917,15 +2045,23 @@
       1
     ],
     [
-      "review",
-      1
-    ],
-    [
       "10k-line",
       1
     ],
     [
       "mojo",
+      1
+    ],
+    [
+      "mistral",
+      1
+    ],
+    [
+      "nano",
+      1
+    ],
+    [
+      "flash",
       1
     ],
     [
@@ -1969,22 +2105,6 @@
       1
     ],
     [
-      "webkit",
-      1
-    ],
-    [
-      "safari",
-      1
-    ],
-    [
-      "usb",
-      1
-    ],
-    [
-      "lidar",
-      1
-    ],
-    [
       "goodbye",
       1
     ],
@@ -2002,34 +2122,6 @@
     ],
     [
       "rune",
-      1
-    ],
-    [
-      "compatible",
-      1
-    ],
-    [
-      "mit-licensed",
-      1
-    ],
-    [
-      "cleanroom",
-      1
-    ],
-    [
-      "implementation",
-      1
-    ],
-    [
-      "apple",
-      1
-    ],
-    [
-      "iie",
-      1
-    ],
-    [
-      "rom",
       1
     ],
     [
@@ -2081,10 +2173,6 @@
       1
     ],
     [
-      "bypass",
-      1
-    ],
-    [
       "legacy",
       1
     ],
@@ -2113,47 +2201,219 @@
       1
     ],
     [
-      "replaced",
+      "scrapped",
       1
     ],
     [
-      "tell",
+      "10-year",
       1
     ],
     [
-      "opus5",
+      "plan",
       1
     ],
     [
-      "safeguards",
+      "ftc",
       1
     ],
     [
-      "trigger",
+      "reverse",
       1
     ],
     [
-      "asking",
+      "acquihire",
       1
     ],
     [
-      "huawei",
+      "subject",
       1
     ],
     [
-      "gpu",
+      "mandatory",
       1
     ],
     [
-      "block",
+      "antitrust",
+      1
+    ],
+    [
+      "must",
+      1
+    ],
+    [
+      "notify",
+      1
+    ],
+    [
+      "federal",
+      1
+    ],
+    [
+      "government",
+      1
+    ],
+    [
+      "leah",
+      1
+    ],
+    [
+      "nylen",
+      1
+    ],
+    [
+      "bloomberg",
+      1
+    ],
+    [
+      "sources",
+      1
+    ],
+    [
+      "several",
+      1
+    ],
+    [
+      "megabanks",
+      1
+    ],
+    [
+      "suspect",
+      1
+    ],
+    [
+      "other",
+      1
+    ],
+    [
+      "actors",
+      1
+    ],
+    [
+      "ai-fueled",
+      1
+    ],
+    [
+      "cyberattacks",
+      1
+    ],
+    [
+      "banks",
+      1
+    ],
+    [
+      "likely",
+      1
+    ],
+    [
+      "seeking",
+      1
+    ],
+    [
+      "system",
+      1
+    ],
+    [
+      "intel",
+      1
+    ],
+    [
+      "gina",
+      1
+    ],
+    [
+      "heeb",
+      1
+    ],
+    [
+      "inkling",
+      1
+    ],
+    [
+      "interaction",
+      1
+    ],
+    [
+      "model",
+      1
+    ],
+    [
+      "listen",
+      1
+    ],
+    [
+      "real",
+      1
+    ],
+    [
+      "time",
+      1
+    ],
+    [
+      "tools",
+      1
+    ],
+    [
+      "lab",
+      1
+    ],
+    [
+      "sues",
+      1
+    ],
+    [
+      "spacex",
+      1
+    ],
+    [
+      "alleging",
+      1
+    ],
+    [
+      "fueled",
+      1
+    ],
+    [
+      "betting",
+      1
+    ],
+    [
+      "addiction",
+      1
+    ],
+    [
+      "gave",
+      1
+    ],
+    [
+      "suicide",
+      1
+    ],
+    [
+      "instructions",
+      1
+    ],
+    [
+      "known",
+      1
+    ],
+    [
+      "wrongful",
+      1
+    ],
+    [
+      "suit",
+      1
+    ],
+    [
+      "julie",
+      1
+    ],
+    [
+      "jargon",
       1
     ],
     [
       "964m",
-      1
-    ],
-    [
-      "probe",
       1
     ],
     [
@@ -2165,15 +2425,7 @@
       1
     ],
     [
-      "laundering",
-      1
-    ],
-    [
       "effectively",
-      1
-    ],
-    [
-      "transactions",
       1
     ],
     [
@@ -2186,10 +2438,6 @@
     ],
     [
       "rule",
-      1
-    ],
-    [
-      "within",
       1
     ],
     [
@@ -2317,6 +2565,10 @@
       1
     ],
     [
+      "estimates",
+      1
+    ],
+    [
       "katie",
       1
     ],
@@ -2349,6 +2601,14 @@
       1
     ],
     [
+      "local",
+      1
+    ],
+    [
+      "cloud",
+      1
+    ],
+    [
       "environments",
       1
     ],
@@ -2361,11 +2621,19 @@
       1
     ],
     [
+      "models",
+      1
+    ],
+    [
       "mid-task",
       1
     ],
     [
       "deel",
+      1
+    ],
+    [
+      "backlash",
       1
     ],
     [
@@ -2425,7 +2693,7 @@
       1
     ],
     [
-      "state",
+      "allegations",
       1
     ],
     [
@@ -2458,18 +2726,6 @@
     ],
     [
       "schisgall",
-      1
-    ],
-    [
-      "wall",
-      1
-    ],
-    [
-      "street",
-      1
-    ],
-    [
-      "journal",
       1
     ],
     [
@@ -2521,6 +2777,10 @@
       1
     ],
     [
+      "video",
+      1
+    ],
+    [
       "hart",
       1
     ],
@@ -2534,10 +2794,6 @@
     ],
     [
       "memo",
-      1
-    ],
-    [
-      "chief",
       1
     ],
     [
@@ -2557,6 +2813,10 @@
       1
     ],
     [
+      "meta",
+      1
+    ],
+    [
       "agenda",
       1
     ],
@@ -2565,7 +2825,15 @@
       1
     ],
     [
+      "muse",
+      1
+    ],
+    [
       "large",
+      1
+    ],
+    [
+      "devices",
       1
     ],
     [
@@ -2586,6 +2854,10 @@
     ],
     [
       "closes",
+      1
+    ],
+    [
+      "best",
       1
     ],
     [
@@ -2613,6 +2885,10 @@
       1
     ],
     [
+      "scandal",
+      1
+    ],
+    [
       "matt",
       1
     ],
@@ -2637,15 +2913,7 @@
       1
     ],
     [
-      "beta",
-      1
-    ],
-    [
       "letting",
-      1
-    ],
-    [
-      "talk",
       1
     ],
     [
@@ -2654,6 +2922,10 @@
     ],
     [
       "type",
+      1
+    ],
+    [
+      "almost",
       1
     ],
     [
@@ -2673,223 +2945,103 @@
       1
     ],
     [
-      "preview",
+      "blanche",
       1
     ],
     [
-      "open-weight",
+      "interview",
       1
     ],
     [
-      "dubbed",
+      "legislation",
       1
     ],
     [
-      "nemochonks",
+      "post",
       1
     ],
     [
-      "developed",
+      "quit",
       1
     ],
     [
-      "claiming",
+      "chip",
       1
     ],
     [
-      "beats",
+      "smuggling",
       1
     ],
     [
-      "open",
+      "parents",
       1
     ],
     [
-      "blog",
+      "baby",
       1
     ],
     [
-      "sources",
+      "pet",
       1
     ],
     [
-      "non-us",
+      "raccoon",
       1
     ],
     [
-      "providers",
+      "daycare",
       1
     ],
     [
-      "involves",
+      "heartbroken",
       1
     ],
     [
-      "multi-year",
+      "ilhan",
       1
     ],
     [
-      "commitments",
+      "omar",
       1
     ],
     [
-      "rental",
+      "puzzling",
       1
     ],
     [
-      "fee",
+      "deflection",
       1
     ],
     [
-      "splitting",
+      "turns",
       1
     ],
     [
-      "bloomberg",
+      "tables",
       1
     ],
     [
-      "opens",
+      "admin",
       1
     ],
     [
-      "realtime",
+      "pressed",
       1
     ],
     [
-      "voice",
+      "sealed",
       1
     ],
     [
-      "speech-to-speech",
+      "docs",
       1
     ],
     [
-      "powering",
+      "fox",
       1
     ],
     [
-      "developers",
-      1
-    ],
-    [
-      "api",
-      1
-    ],
-    [
-      "ranks",
-      1
-    ],
-    [
-      "artificial",
-      1
-    ],
-    [
-      "index",
-      1
-    ],
-    [
-      "frederic",
-      1
-    ],
-    [
-      "lardinois",
-      1
-    ],
-    [
-      "stack",
-      1
-    ],
-    [
-      "pocket",
-      1
-    ],
-    [
-      "sold",
-      1
-    ],
-    [
-      "600k",
-      1
-    ],
-    [
-      "note-taking",
-      1
-    ],
-    [
-      "number",
-      1
-    ],
-    [
-      "shared",
-      1
-    ],
-    [
-      "june",
-      1
-    ],
-    [
-      "annualized",
-      1
-    ],
-    [
-      "run-rate",
-      1
-    ],
-    [
-      "100m",
-      1
-    ],
-    [
-      "earlier",
-      1
-    ],
-    [
-      "ivan",
-      1
-    ],
-    [
-      "mehta",
-      1
-    ],
-    [
-      "techcrunch",
-      1
-    ],
-    [
-      "american",
-      1
-    ],
-    [
-      "regulate",
-      1
-    ],
-    [
-      "operations",
-      1
-    ],
-    [
-      "politico",
-      1
-    ],
-    [
-      "npr",
-      1
-    ],
-    [
-      "bipartisan",
-      1
-    ],
-    [
-      "anger",
-      1
-    ],
-    [
-      "deflects",
-      1
-    ],
-    [
-      "weighs",
+      "releases",
       1
     ],
     [
@@ -2897,119 +3049,39 @@
       1
     ],
     [
-      "girl",
+      "arrested",
       1
     ],
     [
-      "abc7",
+      "nyc",
       1
     ],
     [
-      "plane",
+      "beating",
       1
     ],
     [
-      "hacked",
+      "jiecai",
       1
     ],
     [
-      "while",
+      "oklahoma",
       1
     ],
     [
-      "working",
+      "brink",
       1
     ],
     [
-      "massport",
+      "execution",
       1
     ],
     [
-      "wcvb",
+      "back",
       1
     ],
     [
-      "arkansas",
-      1
-    ],
-    [
-      "supreme",
-      1
-    ],
-    [
-      "court",
-      1
-    ],
-    [
-      "deep",
-      1
-    ],
-    [
-      "investigate",
-      1
-    ],
-    [
-      "olivia",
-      1
-    ],
-    [
-      "kim",
-      1
-    ],
-    [
-      "quinn",
-      1
-    ],
-    [
-      "shocking",
-      1
-    ],
-    [
-      "dash-cam",
-      1
-    ],
-    [
-      "sparks",
-      1
-    ],
-    [
-      "debate",
-      1
-    ],
-    [
-      "los",
-      1
-    ],
-    [
-      "angeles",
-      1
-    ],
-    [
-      "grew",
-      1
-    ],
-    [
-      "slowest",
-      1
-    ],
-    [
-      "rate",
-      1
-    ],
-    [
-      "ever",
-      1
-    ],
-    [
-      "recorded",
-      1
-    ],
-    [
-      "immigration",
-      1
-    ],
-    [
-      "crackdown",
+      "pivotal",
       1
     ],
     [
@@ -3033,7 +3105,7 @@
       1
     ],
     [
-      "security",
+      "national",
       1
     ],
     [
@@ -3041,47 +3113,83 @@
       1
     ],
     [
-      "source",
+      "census",
       1
     ],
     [
-      "fires",
+      "shows",
       1
     ],
     [
-      "tammy",
+      "lowest",
       1
     ],
     [
-      "bruce",
+      "migration",
       1
     ],
     [
-      "deputy",
+      "rate",
       1
     ],
     [
-      "following",
+      "deportation",
       1
     ],
     [
-      "turmoil",
+      "blitz",
       1
     ],
     [
-      "pbs",
+      "arkansas",
       1
     ],
     [
-      "burnham",
+      "supreme",
       1
     ],
     [
-      "sets",
+      "suspends",
       1
     ],
     [
-      "plan",
+      "irreparable",
+      1
+    ],
+    [
+      "harm",
+      1
+    ],
+    [
+      "plane",
+      1
+    ],
+    [
+      "hacked",
+      1
+    ],
+    [
+      "working",
+      1
+    ],
+    [
+      "massport",
+      1
+    ],
+    [
+      "wcvb",
+      1
+    ],
+    [
+      "leader",
+      1
+    ],
+    [
+      "vows",
+      1
+    ],
+    [
+      "abolish",
       1
     ],
     [
@@ -3089,35 +3197,35 @@
       1
     ],
     [
+      "elected",
+      1
+    ],
+    [
       "record",
       1
     ],
     [
-      "fine",
+      "harmful",
       1
     ],
     [
-      "impact",
+      "designs",
       1
     ],
     [
-      "slot",
+      "adopts",
       1
     ],
     [
-      "machine-like",
+      "targeting",
       1
     ],
     [
-      "guardian",
+      "crypto",
       1
     ],
     [
       "iran",
-      1
-    ],
-    [
-      "attacks",
       1
     ],
     [
@@ -3129,59 +3237,47 @@
       1
     ],
     [
-      "jazeera",
+      "safety",
       1
     ],
     [
-      "putin",
+      "regulating",
       1
     ],
     [
-      "envoys",
+      "deliveries",
       1
     ],
     [
-      "largest",
+      "sanjay",
       1
     ],
     [
-      "prisoner",
+      "mehrotra",
       1
     ],
     [
-      "swap",
+      "delivered",
       1
     ],
     [
-      "hill",
+      "fantastic",
       1
     ],
     [
-      "market",
+      "shareholders",
       1
     ],
     [
-      "today",
+      "anyway",
       1
     ],
     [
-      "dow",
+      "motley",
       1
     ],
     [
-      "nasdaq",
-      1
-    ],
-    [
-      "jump",
-      1
-    ],
-    [
-      "optimism",
-      1
-    ],
-    [
-      "wsj",
+      "fool",
       1
     ],
     [
@@ -3189,51 +3285,75 @@
       1
     ],
     [
-      "vehicles",
+      "chinese",
       1
     ],
     [
-      "heads",
+      "car",
       1
     ],
     [
-      "falls",
+      "sales",
       1
     ],
     [
-      "despite",
+      "until",
       1
     ],
     [
-      "handily",
+      "signs",
       1
     ],
     [
-      "topping",
+      "guardian",
       1
     ],
     [
-      "expectations",
+      "owner",
       1
     ],
     [
-      "finance",
+      "pays",
       1
     ],
     [
-      "let",
+      "nearly",
       1
     ],
     [
-      "schools",
+      "1bn",
       1
     ],
     [
-      "opt",
+      "money",
       1
     ],
     [
-      "gothamist",
+      "android",
+      1
+    ],
+    [
+      "rolling",
+      1
+    ],
+    [
+      "9to5google",
+      1
+    ],
+    [
+      "restricts",
+      1
+    ],
+    [
+      "results",
+      1
+    ],
+    [
+      "logged-out",
+      1
+    ],
+    [
+      "engadget",
       1
     ],
     [
@@ -3261,59 +3381,7 @@
       1
     ],
     [
-      "steam",
-      1
-    ],
-    [
-      "winter",
-      1
-    ],
-    [
-      "last",
-      1
-    ],
-    [
-      "good",
-      1
-    ],
-    [
-      "gaming",
-      1
-    ],
-    [
-      "polygon",
-      1
-    ],
-    [
-      "galaxy",
-      1
-    ],
-    [
-      "manager",
-      1
-    ],
-    [
-      "update",
-      1
-    ],
-    [
-      "brings",
-      1
-    ],
-    [
-      "redesigned",
-      1
-    ],
-    [
-      "sammobile",
-      1
-    ],
-    [
-      "picker",
-      1
-    ],
-    [
-      "finally",
+      "phones",
       1
     ],
     [
@@ -3321,19 +3389,7 @@
       1
     ],
     [
-      "material",
-      1
-    ],
-    [
-      "expressive",
-      1
-    ],
-    [
-      "redesign",
-      1
-    ],
-    [
-      "authority",
+      "bgr",
       1
     ],
     [
@@ -3345,31 +3401,23 @@
       1
     ],
     [
-      "abc",
+      "won",
       1
     ],
     [
-      "contract",
+      "late",
       1
     ],
     [
-      "renewal",
+      "twilight",
       1
     ],
     [
-      "without",
+      "variety",
       1
     ],
     [
-      "home",
-      1
-    ],
-    [
-      "independent",
-      1
-    ],
-    [
-      "defector",
+      "hbo",
       1
     ],
     [
@@ -3381,27 +3429,19 @@
       1
     ],
     [
-      "reactions",
+      "generation",
       1
     ],
     [
-      "hbo",
+      "stars",
       1
     ],
     [
-      "praised",
+      "magical",
       1
     ],
     [
-      "called",
-      1
-    ],
-    [
-      "excellent",
-      1
-    ],
-    [
-      "variety",
+      "rebuilt",
       1
     ],
     [
@@ -3429,23 +3469,131 @@
       1
     ],
     [
-      "player",
+      "alum",
       1
     ],
     [
-      "anymore",
+      "whitney",
       1
     ],
     [
-      "social",
+      "purvis",
       1
     ],
     [
-      "media",
+      "learns",
+      1
+    ],
+    [
+      "bars",
+      1
+    ],
+    [
+      "20-year",
+      1
+    ],
+    [
+      "prison",
+      1
+    ],
+    [
+      "sentence",
+      1
+    ],
+    [
+      "49ers",
+      1
+    ],
+    [
+      "chargers",
+      1
+    ],
+    [
+      "predictions",
+      1
+    ],
+    [
+      "odds",
+      1
+    ],
+    [
+      "thursday",
+      1
+    ],
+    [
+      "picks",
+      1
+    ],
+    [
+      "props",
+      1
+    ],
+    [
+      "inactives",
+      1
+    ],
+    [
+      "action",
+      1
+    ],
+    [
+      "network",
+      1
+    ],
+    [
+      "rory",
+      1
+    ],
+    [
+      "mcilroy",
+      1
+    ],
+    [
+      "hits",
+      1
+    ],
+    [
+      "unbelievable",
+      1
+    ],
+    [
+      "150-yard",
+      1
+    ],
+    [
+      "putter",
+      1
+    ],
+    [
+      "shot",
+      1
+    ],
+    [
+      "feet",
+      1
+    ],
+    [
+      "hole",
+      1
+    ],
+    [
+      "during",
+      1
+    ],
+    [
+      "skills",
+      1
+    ],
+    [
+      "challenge",
       1
     ],
     [
       "texas",
+      1
+    ],
+    [
+      "tech",
       1
     ],
     [
@@ -3465,103 +3613,95 @@
       1
     ],
     [
-      "fantasy",
+      "bucs",
       1
     ],
     [
-      "full",
+      "viewing",
       1
     ],
     [
-      "ppr",
+      "absence",
       1
     ],
     [
-      "rankings",
+      "mental",
       1
     ],
     [
-      "boone",
+      "health",
       1
     ],
     [
-      "top",
+      "situation",
       1
     ],
     [
-      "wide",
+      "retirement",
       1
     ],
     [
-      "receivers",
+      "nfl",
       1
     ],
     [
-      "picks",
+      "rumors",
       1
     ],
     [
-      "upset",
+      "profootballrumors",
       1
     ],
     [
-      "score",
+      "com",
       1
     ],
     [
-      "predictions",
+      "becomes",
       1
     ],
     [
-      "matchup",
+      "cairo",
       1
     ],
     [
-      "breakdowns",
+      "commerce",
       1
     ],
     [
-      "every",
+      "secretary",
       1
     ],
     [
-      "game",
+      "going",
       1
     ],
     [
-      "philippines",
+      "chaos",
       1
     ],
     [
-      "vice-president",
+      "cyber",
       1
     ],
     [
-      "banned",
+      "here",
       1
     ],
     [
-      "government",
+      "tool",
       1
     ],
     [
-      "condemned",
+      "supercharging",
       1
     ],
     [
-      "advancing",
+      "hacking",
       1
     ],
     [
-      "plans",
-      1
-    ],
-    [
-      "settler",
-      1
-    ],
-    [
-      "homes",
+      "five",
       1
     ],
     [
@@ -3585,23 +3725,7 @@
       1
     ],
     [
-      "rejects",
-      1
-    ],
-    [
-      "going",
-      1
-    ],
-    [
-      "fiery",
-      1
-    ],
-    [
       "sent",
-      1
-    ],
-    [
-      "spain",
       1
     ],
     [
@@ -3625,7 +3749,15 @@
       1
     ],
     [
-      "killed",
+      "philippines",
+      1
+    ],
+    [
+      "vice-president",
+      1
+    ],
+    [
+      "banned",
       1
     ],
     [
@@ -3653,6 +3785,10 @@
       1
     ],
     [
+      "young",
+      1
+    ],
+    [
       "leaving",
       1
     ],
@@ -3666,6 +3802,10 @@
     ],
     [
       "nonsense",
+      1
+    ],
+    [
+      "zelensky",
       1
     ],
     [
@@ -3717,10 +3857,6 @@
       1
     ],
     [
-      "florida",
-      1
-    ],
-    [
       "jet",
       1
     ],
@@ -3749,7 +3885,15 @@
       1
     ],
     [
+      "9bn",
+      1
+    ],
+    [
       "told",
+      1
+    ],
+    [
+      "features",
       1
     ],
     [
@@ -3777,7 +3921,7 @@
       1
     ],
     [
-      "nigeria",
+      "hit",
       1
     ],
     [
@@ -3801,7 +3945,7 @@
       1
     ],
     [
-      "extradited",
+      "face",
       1
     ],
     [
@@ -3861,30 +4005,6 @@
       1
     ],
     [
-      "india",
-      1
-    ],
-    [
-      "mother",
-      1
-    ],
-    [
-      "all",
-      1
-    ],
-    [
-      "deals",
-      1
-    ],
-    [
-      "reshapes",
-      1
-    ],
-    [
-      "trade",
-      1
-    ],
-    [
       "moment",
       1
     ],
@@ -3917,10 +4037,6 @@
       1
     ],
     [
-      "bbc",
-      1
-    ],
-    [
       "verify",
       1
     ],
@@ -3938,14 +4054,6 @@
     ],
     [
       "deadly",
-      1
-    ],
-    [
-      "subway",
-      1
-    ],
-    [
-      "attack",
       1
     ],
     [
@@ -3993,23 +4101,67 @@
       1
     ],
     [
-      "fresh",
+      "tragedy",
       1
     ],
     [
-      "republican",
+      "social",
       1
     ],
     [
-      "fury",
+      "media",
       1
     ],
     [
-      "erupts",
+      "moderator",
       1
     ],
     [
-      "again",
+      "versus",
+      1
+    ],
+    [
+      "walmart",
+      1
+    ],
+    [
+      "race",
+      1
+    ],
+    [
+      "faster",
+      1
+    ],
+    [
+      "still",
+      1
+    ],
+    [
+      "mind",
+      1
+    ],
+    [
+      "recount",
+      1
+    ],
+    [
+      "horror",
+      1
+    ],
+    [
+      "communal",
+      1
+    ],
+    [
+      "analysis",
+      1
+    ],
+    [
+      "onslaught",
+      1
+    ],
+    [
+      "come",
       1
     ],
     [
@@ -4033,83 +4185,23 @@
       1
     ],
     [
-      "africans",
-      1
-    ],
-    [
-      "hired",
-      1
-    ],
-    [
-      "play",
-      1
-    ],
-    [
-      "games",
-      1
-    ],
-    [
-      "players",
-      1
-    ],
-    [
-      "covid",
-      1
-    ],
-    [
-      "disrupted",
-      1
-    ],
-    [
-      "radhika",
-      1
-    ],
-    [
-      "schooling",
-      1
-    ],
-    [
-      "years",
-      1
-    ],
-    [
-      "built",
-      1
-    ],
-    [
-      "migrant",
-      1
-    ],
-    [
-      "bail",
-      1
-    ],
-    [
-      "empire",
-      1
-    ],
-    [
-      "now",
-      1
-    ],
-    [
-      "disturbing",
-      1
-    ],
-    [
-      "abuse",
-      1
-    ],
-    [
       "fines",
       1
     ],
     [
-      "billion",
+      "design",
       1
     ],
     [
-      "design",
+      "overwhelmingly",
+      1
+    ],
+    [
+      "passes",
+      1
+    ],
+    [
+      "second",
       1
     ],
     [
@@ -4133,6 +4225,10 @@
       1
     ],
     [
+      "population",
+      1
+    ],
+    [
       "growth",
       1
     ],
@@ -4145,11 +4241,11 @@
       1
     ],
     [
-      "washington",
+      "declines",
       1
     ],
     [
-      "declines",
+      "taking",
       1
     ],
     [
@@ -4213,6 +4309,10 @@
       1
     ],
     [
+      "senators",
+      1
+    ],
+    [
       "having",
       1
     ],
@@ -4237,10 +4337,6 @@
       1
     ],
     [
-      "athletes",
-      1
-    ],
-    [
       "field",
       1
     ],
@@ -4254,14 +4350,6 @@
     ],
     [
       "shock",
-      1
-    ],
-    [
-      "led",
-      1
-    ],
-    [
-      "mass",
       1
     ],
     [
@@ -4281,35 +4369,11 @@
       1
     ],
     [
-      "egypt",
-      1
-    ],
-    [
-      "train",
-      1
-    ],
-    [
-      "force",
-      1
-    ],
-    [
-      "gaza",
-      1
-    ],
-    [
-      "board",
-      1
-    ],
-    [
       "museveni",
       1
     ],
     [
       "son",
-      1
-    ],
-    [
-      "calls",
       1
     ],
     [
@@ -4389,6 +4453,10 @@
       1
     ],
     [
+      "ambassador",
+      1
+    ],
+    [
       "deepen",
       1
     ],
@@ -4426,10 +4494,6 @@
     ],
     [
       "lawyer",
-      1
-    ],
-    [
-      "urges",
       1
     ],
     [
@@ -4525,6 +4589,30 @@
       1
     ],
     [
+      "marines",
+      1
+    ],
+    [
+      "daniel",
+      1
+    ],
+    [
+      "duggan",
+      1
+    ],
+    [
+      "accused",
+      1
+    ],
+    [
+      "profound",
+      1
+    ],
+    [
+      "betrayal",
+      1
+    ],
+    [
       "convicts",
       1
     ],
@@ -4534,10 +4622,6 @@
     ],
     [
       "ends",
-      1
-    ],
-    [
-      "her",
       1
     ],
     [
@@ -4629,27 +4713,87 @@
       1
     ],
     [
-      "death",
+      "reasonable",
       1
     ],
     [
-      "earthquake",
+      "basis",
       1
     ],
     [
-      "rescuers",
+      "suggest",
       1
     ],
     [
-      "race",
+      "intelligence",
       1
     ],
     [
-      "sub-zero",
+      "failings",
       1
     ],
     [
-      "temperatures",
+      "bondi",
+      1
+    ],
+    [
+      "beach",
+      1
+    ],
+    [
+      "terror",
+      1
+    ],
+    [
+      "royal",
+      1
+    ],
+    [
+      "commission",
+      1
+    ],
+    [
+      "finds",
+      1
+    ],
+    [
+      "coles",
+      1
+    ],
+    [
+      "grocery",
+      1
+    ],
+    [
+      "shopping",
+      1
+    ],
+    [
+      "done",
+      1
+    ],
+    [
+      "monday",
+      1
+    ],
+    [
+      "fears",
+      1
+    ],
+    [
+      "already",
+      1
+    ],
+    [
+      "stretched",
+      1
+    ],
+    [
+      "supply",
+      1
+    ],
+    [
+      "lines",
       1
     ],
     [
@@ -4670,6 +4814,10 @@
     ],
     [
       "13-year-old",
+      1
+    ],
+    [
+      "has",
       1
     ],
     [
@@ -4698,14 +4846,6 @@
     ],
     [
       "fought",
-      1
-    ],
-    [
-      "keep",
-      1
-    ],
-    [
-      "him",
       1
     ],
     [
@@ -4742,78 +4882,6 @@
     ],
     [
       "seat",
-      1
-    ],
-    [
-      "great",
-      1
-    ],
-    [
-      "barrier",
-      1
-    ],
-    [
-      "reef",
-      1
-    ],
-    [
-      "severe",
-      1
-    ],
-    [
-      "coral",
-      1
-    ],
-    [
-      "bleaching",
-      1
-    ],
-    [
-      "fifth",
-      1
-    ],
-    [
-      "heat",
-      1
-    ],
-    [
-      "stress",
-      1
-    ],
-    [
-      "event",
-      1
-    ],
-    [
-      "australians",
-      1
-    ],
-    [
-      "urged",
-      1
-    ],
-    [
-      "only",
-      1
-    ],
-    [
-      "buy",
-      1
-    ],
-    [
-      "need",
-      1
-    ],
-    [
-      "resist",
-      1
-    ],
-    [
-      "panic-buying",
-      1
-    ],
-    [
-      "shortages",
       1
     ],
     [
@@ -4877,6 +4945,10 @@
       1
     ],
     [
+      "high",
+      1
+    ],
+    [
       "spanish",
       1
     ],
@@ -4885,7 +4957,7 @@
       1
     ],
     [
-      "christmas",
+      "music",
       1
     ],
     [
@@ -4901,14 +4973,6 @@
       1
     ],
     [
-      "sanctions",
-      1
-    ],
-    [
-      "package",
-      1
-    ],
-    [
       "zelenskyy",
       1
     ],
@@ -4918,6 +4982,10 @@
     ],
     [
       "brussels",
+      1
+    ],
+    [
+      "happened",
       1
     ],
     [
@@ -4937,11 +5005,39 @@
       1
     ],
     [
+      "iranian",
+      1
+    ],
+    [
+      "men",
+      1
+    ],
+    [
+      "jailed",
+      1
+    ],
+    [
+      "spying",
+      1
+    ],
+    [
+      "uk-based",
+      1
+    ],
+    [
+      "journalists",
+      1
+    ],
+    [
       "blair",
       1
     ],
     [
       "bush",
+      1
+    ],
+    [
+      "caught",
       1
     ],
     [
@@ -4966,6 +5062,10 @@
     ],
     [
       "inadvertently",
+      1
+    ],
+    [
+      "kills",
       1
     ],
     [
@@ -5005,10 +5105,6 @@
       1
     ],
     [
-      "family",
-      1
-    ],
-    [
       "kurdish",
       1
     ],
@@ -5025,10 +5121,6 @@
       1
     ],
     [
-      "fight",
-      1
-    ],
-    [
       "retrial",
       1
     ],
@@ -5038,34 +5130,6 @@
     ],
     [
       "conviction",
-      1
-    ],
-    [
-      "democratic",
-      1
-    ],
-    [
-      "lend",
-      1
-    ],
-    [
-      "support",
-      1
-    ],
-    [
-      "suit",
-      1
-    ],
-    [
-      "palestinians",
-      1
-    ],
-    [
-      "military",
-      1
-    ],
-    [
-      "aid",
       1
     ],
     [
@@ -5129,15 +5193,15 @@
       1
     ],
     [
-      "world",
-      1
-    ],
-    [
       "darts",
       1
     ],
     [
       "championship",
+      1
+    ],
+    [
+      "jacky",
       1
     ],
     [
@@ -5329,6 +5393,10 @@
       1
     ],
     [
+      "justin",
+      1
+    ],
+    [
       "timberlake",
       1
     ],
@@ -5421,6 +5489,10 @@
       1
     ],
     [
+      "file",
+      1
+    ],
+    [
       "traffic",
       1
     ],
@@ -5490,10 +5562,6 @@
     ],
     [
       "romijn",
-      1
-    ],
-    [
-      "phase",
       1
     ],
     [
@@ -5695,19 +5763,15 @@
       5
     ],
     [
-      "epstein bill",
+      "new york",
       4
     ],
     [
-      "overrides trump",
+      "wall street",
       3
     ],
     [
-      "trump veto",
-      3
-    ],
-    [
-      "new york",
+      "street journal",
       3
     ],
     [
@@ -5719,19 +5783,15 @@
       3
     ],
     [
-      "mistral nano",
-      2
-    ],
-    [
-      "nano flash",
-      2
+      "epstein bill",
+      3
     ],
     [
       "house lords",
       2
     ],
     [
-      "elected senate",
+      "thinking machines",
       2
     ],
     [
@@ -5739,7 +5799,7 @@
       2
     ],
     [
-      "revenue above",
+      "cash app",
       2
     ],
     [
@@ -5751,35 +5811,7 @@
       2
     ],
     [
-      "models mistral",
-      2
-    ],
-    [
-      "congress overwhelmingly",
-      2
-    ],
-    [
-      "overwhelmingly overrides",
-      2
-    ],
-    [
-      "veto passes",
-      2
-    ],
-    [
-      "passes second",
-      2
-    ],
-    [
-      "second epstein",
-      2
-    ],
-    [
-      "bill law",
-      2
-    ],
-    [
-      "commerce secretary",
+      "rejects blame",
       2
     ],
     [
@@ -5787,7 +5819,31 @@
       2
     ],
     [
-      "live updates",
+      "fiery hearing",
+      2
+    ],
+    [
+      "nbc news",
+      2
+    ],
+    [
+      "cbs news",
+      2
+    ],
+    [
+      "york times",
+      2
+    ],
+    [
+      "tiktok fined",
+      2
+    ],
+    [
+      "sanctions package",
+      2
+    ],
+    [
+      "bill law",
       2
     ],
     [
@@ -5796,6 +5852,30 @@
     ],
     [
       "bucky irving",
+      2
+    ],
+    [
+      "overrides trump",
+      2
+    ],
+    [
+      "trump veto",
+      2
+    ],
+    [
+      "board peace",
+      2
+    ],
+    [
+      "train new",
+      2
+    ],
+    [
+      "police force",
+      2
+    ],
+    [
+      "extradited australia",
       2
     ],
     [
@@ -5819,19 +5899,111 @@
       2
     ],
     [
-      "companies said",
+      "mathocalypse tracker",
       1
     ],
     [
-      "said quiet",
+      "expanding horizon",
       1
     ],
     [
-      "quiet part",
+      "horizon physical",
       1
     ],
     [
-      "part loud",
+      "physical autonomy",
+      1
+    ],
+    [
+      "show kitten",
+      1
+    ],
+    [
+      "kitten red",
+      1
+    ],
+    [
+      "red compression",
+      1
+    ],
+    [
+      "compression ratios",
+      1
+    ],
+    [
+      "ratios close",
+      1
+    ],
+    [
+      "close zlib",
+      1
+    ],
+    [
+      "zlib lz4-like",
+      1
+    ],
+    [
+      "lz4-like decode",
+      1
+    ],
+    [
+      "decode speed",
+      1
+    ],
+    [
+      "show deepseek",
+      1
+    ],
+    [
+      "deepseek harness",
+      1
+    ],
+    [
+      "harness plugins",
+      1
+    ],
+    [
+      "plugins kanban",
+      1
+    ],
+    [
+      "kanban handoff",
+      1
+    ],
+    [
+      "handoff sidecar",
+      1
+    ],
+    [
+      "sidecar yaml",
+      1
+    ],
+    [
+      "yaml workflows",
+      1
+    ],
+    [
+      "running inmates",
+      1
+    ],
+    [
+      "inmates cohort",
+      1
+    ],
+    [
+      "cohort nonreplacement",
+      1
+    ],
+    [
+      "nonreplacement end",
+      1
+    ],
+    [
+      "end mass",
+      1
+    ],
+    [
+      "mass incarceration",
       1
     ],
     [
@@ -5859,19 +6031,23 @@
       1
     ],
     [
-      "cve redhat",
+      "keycloak authentication",
       1
     ],
     [
-      "redhat keycloak",
+      "authentication bypass",
       1
     ],
     [
-      "keycloak actively",
+      "bypass account",
       1
     ],
     [
-      "actively exploited",
+      "account takeover",
+      1
+    ],
+    [
+      "takeover vulnerability",
       1
     ],
     [
@@ -5908,6 +6084,14 @@
     ],
     [
       "review 10k-line",
+      1
+    ],
+    [
+      "mistral nano",
+      1
+    ],
+    [
+      "nano flash",
       1
     ],
     [
@@ -5951,18 +6135,6 @@
       1
     ],
     [
-      "webkit features",
-      1
-    ],
-    [
-      "features safari",
-      1
-    ],
-    [
-      "usb lidar",
-      1
-    ],
-    [
       "goodbye electron",
       1
     ],
@@ -5980,34 +6152,6 @@
     ],
     [
       "web rune",
-      1
-    ],
-    [
-      "show compatible",
-      1
-    ],
-    [
-      "compatible mit-licensed",
-      1
-    ],
-    [
-      "mit-licensed cleanroom",
-      1
-    ],
-    [
-      "cleanroom implementation",
-      1
-    ],
-    [
-      "implementation apple",
-      1
-    ],
-    [
-      "apple iie",
-      1
-    ],
-    [
-      "iie rom",
       1
     ],
     [
@@ -6091,43 +6235,315 @@
       1
     ],
     [
-      "lords replaced",
+      "lords scrapped",
       1
     ],
     [
-      "replaced elected",
+      "scrapped burnham",
       1
     ],
     [
-      "tell opus5",
+      "burnham 10-year",
       1
     ],
     [
-      "opus5 safeguards",
+      "10-year plan",
       1
     ],
     [
-      "safeguards trigger",
+      "ftc doj",
       1
     ],
     [
-      "trigger asking",
+      "doj say",
       1
     ],
     [
-      "asking huawei",
+      "say reverse",
       1
     ],
     [
-      "huawei gpu",
+      "reverse acquihire",
       1
     ],
     [
-      "gpu local",
+      "acquihire transactions",
       1
     ],
     [
-      "local models",
+      "transactions subject",
+      1
+    ],
+    [
+      "subject mandatory",
+      1
+    ],
+    [
+      "mandatory antitrust",
+      1
+    ],
+    [
+      "antitrust review",
+      1
+    ],
+    [
+      "review companies",
+      1
+    ],
+    [
+      "companies must",
+      1
+    ],
+    [
+      "must notify",
+      1
+    ],
+    [
+      "notify federal",
+      1
+    ],
+    [
+      "federal government",
+      1
+    ],
+    [
+      "government leah",
+      1
+    ],
+    [
+      "leah nylen",
+      1
+    ],
+    [
+      "nylen bloomberg",
+      1
+    ],
+    [
+      "sources several",
+      1
+    ],
+    [
+      "several megabanks",
+      1
+    ],
+    [
+      "megabanks suspect",
+      1
+    ],
+    [
+      "suspect china",
+      1
+    ],
+    [
+      "china other",
+      1
+    ],
+    [
+      "other state",
+      1
+    ],
+    [
+      "state actors",
+      1
+    ],
+    [
+      "actors behind",
+      1
+    ],
+    [
+      "behind ai-fueled",
+      1
+    ],
+    [
+      "ai-fueled cyberattacks",
+      1
+    ],
+    [
+      "cyberattacks banks",
+      1
+    ],
+    [
+      "banks likely",
+      1
+    ],
+    [
+      "likely seeking",
+      1
+    ],
+    [
+      "seeking financial",
+      1
+    ],
+    [
+      "financial system",
+      1
+    ],
+    [
+      "system intel",
+      1
+    ],
+    [
+      "intel gina",
+      1
+    ],
+    [
+      "gina heeb",
+      1
+    ],
+    [
+      "heeb wall",
+      1
+    ],
+    [
+      "machines launches",
+      1
+    ],
+    [
+      "launches free",
+      1
+    ],
+    [
+      "free preview",
+      1
+    ],
+    [
+      "preview inkling",
+      1
+    ],
+    [
+      "inkling interaction",
+      1
+    ],
+    [
+      "interaction model",
+      1
+    ],
+    [
+      "model listen",
+      1
+    ],
+    [
+      "listen watch",
+      1
+    ],
+    [
+      "watch talk",
+      1
+    ],
+    [
+      "talk real",
+      1
+    ],
+    [
+      "real time",
+      1
+    ],
+    [
+      "time while",
+      1
+    ],
+    [
+      "while running",
+      1
+    ],
+    [
+      "running tools",
+      1
+    ],
+    [
+      "tools agents",
+      1
+    ],
+    [
+      "agents thinking",
+      1
+    ],
+    [
+      "machines lab",
+      1
+    ],
+    [
+      "family sues",
+      1
+    ],
+    [
+      "sues spacex",
+      1
+    ],
+    [
+      "spacex alleging",
+      1
+    ],
+    [
+      "alleging grok",
+      1
+    ],
+    [
+      "grok fueled",
+      1
+    ],
+    [
+      "fueled man",
+      1
+    ],
+    [
+      "man betting",
+      1
+    ],
+    [
+      "betting addiction",
+      1
+    ],
+    [
+      "addiction gave",
+      1
+    ],
+    [
+      "gave him",
+      1
+    ],
+    [
+      "him suicide",
+      1
+    ],
+    [
+      "suicide instructions",
+      1
+    ],
+    [
+      "instructions first",
+      1
+    ],
+    [
+      "first known",
+      1
+    ],
+    [
+      "known wrongful",
+      1
+    ],
+    [
+      "wrongful death",
+      1
+    ],
+    [
+      "death suit",
+      1
+    ],
+    [
+      "suit grok",
+      1
+    ],
+    [
+      "grok julie",
+      1
+    ],
+    [
+      "julie jargon",
+      1
+    ],
+    [
+      "jargon wall",
       1
     ],
     [
@@ -6192,10 +6608,6 @@
     ],
     [
       "its cash",
-      1
-    ],
-    [
-      "cash app",
       1
     ],
     [
@@ -6400,6 +6812,10 @@
     ],
     [
       "projects revenue",
+      1
+    ],
+    [
+      "revenue above",
       1
     ],
     [
@@ -6620,14 +7036,6 @@
     ],
     [
       "schisgall wall",
-      1
-    ],
-    [
-      "wall street",
-      1
-    ],
-    [
-      "street journal",
       1
     ],
     [
@@ -6943,383 +7351,171 @@
       1
     ],
     [
-      "mistral launches",
+      "blanche says",
       1
     ],
     [
-      "launches preview",
+      "says interview",
       1
     ],
     [
-      "preview open-weight",
+      "interview doj",
       1
     ],
     [
-      "open-weight models",
+      "doj fight",
       1
     ],
     [
-      "flash dubbed",
+      "fight epstein",
       1
     ],
     [
-      "dubbed nemochonks",
+      "epstein legislation",
       1
     ],
     [
-      "nemochonks developed",
+      "legislation court",
       1
     ],
     [
-      "developed nvidia",
+      "court washington",
       1
     ],
     [
-      "nvidia claiming",
+      "washington post",
       1
     ],
     [
-      "claiming flash",
+      "lutnick faces",
       1
     ],
     [
-      "flash beats",
+      "faces calls",
       1
     ],
     [
-      "beats open",
+      "calls quit",
       1
     ],
     [
-      "open models",
+      "quit rejects",
       1
     ],
     [
-      "mistral blog",
+      "nvidia chip",
       1
     ],
     [
-      "sources nvidia",
+      "chip smuggling",
       1
     ],
     [
-      "nvidia model",
+      "smuggling fiery",
       1
     ],
     [
-      "model non-us",
+      "hearing bbc",
       1
     ],
     [
-      "non-us cloud",
+      "parents baby",
       1
     ],
     [
-      "cloud providers",
+      "baby girl",
       1
     ],
     [
-      "providers involves",
+      "girl killed",
       1
     ],
     [
-      "involves multi-year",
+      "killed pet",
       1
     ],
     [
-      "multi-year commitments",
+      "pet raccoon",
       1
     ],
     [
-      "commitments taking",
+      "raccoon florida",
       1
     ],
     [
-      "taking first",
+      "florida daycare",
       1
     ],
     [
-      "first hour",
+      "daycare say",
       1
     ],
     [
-      "hour rental",
+      "say heartbroken",
       1
     ],
     [
-      "rental fee",
+      "heartbroken nbc",
       1
     ],
     [
-      "fee splitting",
+      "ilhan omar",
       1
     ],
     [
-      "splitting revenue",
+      "omar puzzling",
       1
     ],
     [
-      "above hour",
+      "puzzling deflection",
       1
     ],
     [
-      "hour bloomberg",
+      "deflection turns",
       1
     ],
     [
-      "meta opens",
+      "turns tables",
       1
     ],
     [
-      "opens muse",
+      "tables trump",
       1
     ],
     [
-      "muse realtime",
+      "trump admin",
       1
     ],
     [
-      "realtime voice",
+      "admin pressed",
       1
     ],
     [
-      "voice speech-to-speech",
+      "pressed sealed",
       1
     ],
     [
-      "speech-to-speech model",
+      "sealed docs",
       1
     ],
     [
-      "model powering",
+      "docs case",
       1
     ],
     [
-      "powering muse",
+      "case fox",
       1
     ],
     [
-      "muse developers",
+      "fox news",
       1
     ],
     [
-      "developers its",
+      "judge releases",
       1
     ],
     [
-      "its api",
-      1
-    ],
-    [
-      "api ranks",
-      1
-    ],
-    [
-      "ranks artificial",
-      1
-    ],
-    [
-      "artificial analysis",
-      1
-    ],
-    [
-      "analysis speech",
-      1
-    ],
-    [
-      "speech speech",
-      1
-    ],
-    [
-      "speech index",
-      1
-    ],
-    [
-      "index frederic",
-      1
-    ],
-    [
-      "frederic lardinois",
-      1
-    ],
-    [
-      "lardinois new",
-      1
-    ],
-    [
-      "new stack",
-      1
-    ],
-    [
-      "pocket says",
-      1
-    ],
-    [
-      "says sold",
-      1
-    ],
-    [
-      "sold 600k",
-      1
-    ],
-    [
-      "600k note-taking",
-      1
-    ],
-    [
-      "note-taking devices",
-      1
-    ],
-    [
-      "devices almost",
-      1
-    ],
-    [
-      "almost number",
-      1
-    ],
-    [
-      "number shared",
-      1
-    ],
-    [
-      "shared june",
-      1
-    ],
-    [
-      "june its",
-      1
-    ],
-    [
-      "its annualized",
-      1
-    ],
-    [
-      "annualized run-rate",
-      1
-    ],
-    [
-      "run-rate hit",
-      1
-    ],
-    [
-      "hit 200m",
-      1
-    ],
-    [
-      "200m 100m",
-      1
-    ],
-    [
-      "100m earlier",
-      1
-    ],
-    [
-      "earlier ivan",
-      1
-    ],
-    [
-      "ivan mehta",
-      1
-    ],
-    [
-      "mehta techcrunch",
-      1
-    ],
-    [
-      "nyc becomes",
-      1
-    ],
-    [
-      "becomes first",
-      1
-    ],
-    [
-      "first american",
-      1
-    ],
-    [
-      "american city",
-      1
-    ],
-    [
-      "city regulate",
-      1
-    ],
-    [
-      "regulate amazon",
-      1
-    ],
-    [
-      "amazon delivery",
-      1
-    ],
-    [
-      "delivery operations",
-      1
-    ],
-    [
-      "operations politico",
-      1
-    ],
-    [
-      "law npr",
-      1
-    ],
-    [
-      "secretary lutnick",
-      1
-    ],
-    [
-      "lutnick facing",
-      1
-    ],
-    [
-      "facing bipartisan",
-      1
-    ],
-    [
-      "bipartisan anger",
-      1
-    ],
-    [
-      "anger deflects",
-      1
-    ],
-    [
-      "deflects blame",
-      1
-    ],
-    [
-      "nvidia scandal",
-      1
-    ],
-    [
-      "scandal reuters",
-      1
-    ],
-    [
-      "jacky liang",
-      1
-    ],
-    [
-      "liang case",
-      1
-    ],
-    [
-      "case judge",
-      1
-    ],
-    [
-      "judge weighs",
-      1
-    ],
-    [
-      "weighs release",
-      1
-    ],
-    [
-      "release 15-year-old",
+      "releases 15-year-old",
       1
     ],
     [
@@ -7327,159 +7523,75 @@
       1
     ],
     [
-      "girl abc7",
+      "girl arrested",
       1
     ],
     [
-      "abc7 new",
+      "arrested after",
       1
     ],
     [
-      "pilot missing",
+      "after nyc",
       1
     ],
     [
-      "missing plane",
+      "nyc subway",
       1
     ],
     [
-      "plane hacked",
+      "subway beating",
       1
     ],
     [
-      "hacked company",
+      "beating killed",
       1
     ],
     [
-      "company while",
+      "killed liang",
       1
     ],
     [
-      "while working",
+      "liang jiecai",
       1
     ],
     [
-      "working massport",
+      "jiecai news",
       1
     ],
     [
-      "massport wcvb",
+      "oklahoma man",
       1
     ],
     [
-      "arkansas supreme",
+      "man brink",
       1
     ],
     [
-      "supreme court",
+      "brink execution",
       1
     ],
     [
-      "court deep",
+      "execution times",
       1
     ],
     [
-      "deep scandal",
+      "times back",
       1
     ],
     [
-      "scandal investigate",
+      "back court",
       1
     ],
     [
-      "investigate new",
+      "court pivotal",
       1
     ],
     [
-      "york times",
+      "pivotal hearing",
       1
     ],
     [
-      "killing olivia",
-      1
-    ],
-    [
-      "olivia kim",
-      1
-    ],
-    [
-      "kim quinn",
-      1
-    ],
-    [
-      "quinn shocking",
-      1
-    ],
-    [
-      "shocking dash-cam",
-      1
-    ],
-    [
-      "dash-cam video",
-      1
-    ],
-    [
-      "video sparks",
-      1
-    ],
-    [
-      "sparks national",
-      1
-    ],
-    [
-      "national debate",
-      1
-    ],
-    [
-      "debate los",
-      1
-    ],
-    [
-      "los angeles",
-      1
-    ],
-    [
-      "angeles times",
-      1
-    ],
-    [
-      "population grew",
-      1
-    ],
-    [
-      "grew slowest",
-      1
-    ],
-    [
-      "slowest rate",
-      1
-    ],
-    [
-      "rate ever",
-      1
-    ],
-    [
-      "ever recorded",
-      1
-    ],
-    [
-      "recorded amid",
-      1
-    ],
-    [
-      "amid trump",
-      1
-    ],
-    [
-      "trump immigration",
-      1
-    ],
-    [
-      "immigration crackdown",
-      1
-    ],
-    [
-      "crackdown news",
+      "hearing cbs",
       1
     ],
     [
@@ -7515,107 +7627,187 @@
       1
     ],
     [
-      "nbc news",
+      "census shows",
       1
     ],
     [
-      "source trump",
+      "shows lowest",
       1
     ],
     [
-      "trump fires",
+      "lowest migration",
       1
     ],
     [
-      "fires tammy",
+      "migration rate",
       1
     ],
     [
-      "tammy bruce",
+      "rate years",
       1
     ],
     [
-      "bruce his",
+      "years amid",
       1
     ],
     [
-      "his deputy",
+      "amid deportation",
       1
     ],
     [
-      "deputy ambassador",
+      "deportation blitz",
       1
     ],
     [
-      "ambassador following",
+      "blitz jazeera",
       1
     ],
     [
-      "following turmoil",
+      "arkansas supreme",
       1
     ],
     [
-      "turmoil pbs",
+      "supreme court",
       1
     ],
     [
-      "burnham sets",
+      "court suspends",
       1
     ],
     [
-      "sets plan",
+      "suspends chief",
       1
     ],
     [
-      "plan replace",
+      "chief justice",
       1
     ],
     [
-      "replace house",
+      "justice irreparable",
       1
     ],
     [
-      "lords elected",
+      "irreparable harm",
       1
     ],
     [
-      "senate reuters",
+      "harm new",
       1
     ],
     [
-      "tiktok hit",
+      "pilot missing",
       1
     ],
     [
-      "hit record",
+      "missing plane",
       1
     ],
     [
-      "record 9bn",
+      "plane hacked",
       1
     ],
     [
-      "9bn fine",
+      "hacked company",
       1
     ],
     [
-      "fine impact",
+      "company while",
       1
     ],
     [
-      "impact slot",
+      "while working",
       1
     ],
     [
-      "slot machine-like",
+      "working massport",
       1
     ],
     [
-      "machine-like app",
+      "massport wcvb",
       1
     ],
     [
-      "app guardian",
+      "leader burnham",
+      1
+    ],
+    [
+      "burnham vows",
+      1
+    ],
+    [
+      "vows abolish",
+      1
+    ],
+    [
+      "abolish house",
+      1
+    ],
+    [
+      "lords replace",
+      1
+    ],
+    [
+      "replace elected",
+      1
+    ],
+    [
+      "elected senate",
+      1
+    ],
+    [
+      "senate new",
+      1
+    ],
+    [
+      "fined record",
+      1
+    ],
+    [
+      "record billion",
+      1
+    ],
+    [
+      "billion harmful",
+      1
+    ],
+    [
+      "harmful addictive",
+      1
+    ],
+    [
+      "addictive designs",
+      1
+    ],
+    [
+      "designs reuters",
+      1
+    ],
+    [
+      "adopts new",
+      1
+    ],
+    [
+      "new russia",
+      1
+    ],
+    [
+      "russia sanctions",
+      1
+    ],
+    [
+      "package targeting",
+      1
+    ],
+    [
+      "targeting athletes",
+      1
+    ],
+    [
+      "athletes crypto",
+      1
+    ],
+    [
+      "crypto reuters",
       1
     ],
     [
@@ -7647,91 +7839,83 @@
       1
     ],
     [
-      "trump thanks",
+      "york city",
       1
     ],
     [
-      "thanks putin",
+      "city approves",
       1
     ],
     [
-      "putin zelensky",
+      "approves safety",
       1
     ],
     [
-      "zelensky envoys",
+      "safety bill",
       1
     ],
     [
-      "envoys largest",
+      "bill regulating",
       1
     ],
     [
-      "largest prisoner",
+      "regulating amazon",
       1
     ],
     [
-      "prisoner swap",
+      "amazon package",
       1
     ],
     [
-      "swap ukraine",
+      "package deliveries",
       1
     ],
     [
-      "ukraine war",
+      "deliveries reuters",
       1
     ],
     [
-      "war hill",
+      "micron ceo",
       1
     ],
     [
-      "stock market",
+      "ceo sanjay",
       1
     ],
     [
-      "market today",
+      "sanjay mehrotra",
       1
     ],
     [
-      "today dow",
+      "mehrotra delivered",
       1
     ],
     [
-      "dow nasdaq",
+      "delivered fantastic",
       1
     ],
     [
-      "nasdaq jump",
+      "fantastic news",
       1
     ],
     [
-      "jump tech",
+      "news shareholders",
       1
     ],
     [
-      "tech optimism",
+      "shareholders stock",
       1
     ],
     [
-      "optimism live",
+      "stock anyway",
       1
     ],
     [
-      "updates wsj",
+      "anyway motley",
       1
     ],
     [
-      "congress passes",
-      1
-    ],
-    [
-      "passes bill",
-      1
-    ],
-    [
-      "bill ban",
+      "motley fool",
       1
     ],
     [
@@ -7739,99 +7923,127 @@
       1
     ],
     [
-      "chinese vehicles",
+      "chinese car",
       1
     ],
     [
-      "vehicles heads",
+      "car sales",
       1
     ],
     [
-      "heads trump",
+      "sales until",
       1
     ],
     [
-      "trump cbs",
+      "until least",
       1
     ],
     [
-      "cbs news",
+      "least trump",
       1
     ],
     [
-      "micron stock",
+      "trump signs",
       1
     ],
     [
-      "stock falls",
+      "signs bill",
       1
     ],
     [
-      "falls despite",
+      "law guardian",
       1
     ],
     [
-      "despite handily",
+      "app owner",
       1
     ],
     [
-      "handily topping",
+      "owner block",
       1
     ],
     [
-      "topping estimates",
+      "block pays",
       1
     ],
     [
-      "estimates amid",
+      "pays nearly",
       1
     ],
     [
-      "amid high",
+      "nearly 1bn",
       1
     ],
     [
-      "high expectations",
+      "1bn settle",
       1
     ],
     [
-      "expectations yahoo",
+      "settle money",
       1
     ],
     [
-      "yahoo finance",
+      "money laundering",
       1
     ],
     [
-      "google let",
+      "laundering probe",
       1
     ],
     [
-      "let nyc",
+      "probe financial",
       1
     ],
     [
-      "nyc schools",
+      "financial times",
       1
     ],
     [
-      "schools opt",
+      "android beta",
       1
     ],
     [
-      "opt search",
+      "beta pixel",
       1
     ],
     [
-      "search features",
+      "pixel rolling",
       1
     ],
     [
-      "features settlement",
+      "rolling 9to5google",
       1
     ],
     [
-      "settlement gothamist",
+      "google restricts",
+      1
+    ],
+    [
+      "restricts search",
+      1
+    ],
+    [
+      "search results",
+      1
+    ],
+    [
+      "results logged-out",
+      1
+    ],
+    [
+      "logged-out users",
+      1
+    ],
+    [
+      "users see",
+      1
+    ],
+    [
+      "see desktop",
+      1
+    ],
+    [
+      "desktop engadget",
       1
     ],
     [
@@ -7863,103 +8075,27 @@
       1
     ],
     [
-      "steam winter",
+      "google pixel",
       1
     ],
     [
-      "winter sale",
+      "pixel phones",
       1
     ],
     [
-      "sale live",
+      "phones stop",
       1
     ],
     [
-      "live last",
+      "stop getting",
       1
     ],
     [
-      "last good",
+      "getting updates",
       1
     ],
     [
-      "good gaming",
-      1
-    ],
-    [
-      "gaming sale",
-      1
-    ],
-    [
-      "sale polygon",
-      1
-    ],
-    [
-      "polygon com",
-      1
-    ],
-    [
-      "new galaxy",
-      1
-    ],
-    [
-      "galaxy watch",
-      1
-    ],
-    [
-      "watch manager",
-      1
-    ],
-    [
-      "manager update",
-      1
-    ],
-    [
-      "update brings",
-      1
-    ],
-    [
-      "brings redesigned",
-      1
-    ],
-    [
-      "redesigned sammobile",
-      1
-    ],
-    [
-      "android file",
-      1
-    ],
-    [
-      "file picker",
-      1
-    ],
-    [
-      "picker finally",
-      1
-    ],
-    [
-      "finally getting",
-      1
-    ],
-    [
-      "getting material",
-      1
-    ],
-    [
-      "material expressive",
-      1
-    ],
-    [
-      "expressive redesign",
-      1
-    ],
-    [
-      "redesign android",
-      1
-    ],
-    [
-      "android authority",
+      "updates bgr",
       1
     ],
     [
@@ -7967,43 +8103,51 @@
       1
     ],
     [
-      "kimmel thanks",
+      "kimmel new",
       1
     ],
     [
-      "thanks trump",
+      "new deal",
       1
     ],
     [
-      "trump abc",
+      "deal won",
       1
     ],
     [
-      "abc contract",
+      "won keep",
       1
     ],
     [
-      "contract renewal",
+      "keep late",
       1
     ],
     [
-      "renewal without",
+      "late night",
       1
     ],
     [
-      "without home",
+      "night facing",
       1
     ],
     [
-      "home independent",
+      "facing twilight",
       1
     ],
     [
-      "best music",
+      "twilight years",
       1
     ],
     [
-      "music defector",
+      "years variety",
+      1
+    ],
+    [
+      "hbo new",
+      1
+    ],
+    [
+      "new harry",
       1
     ],
     [
@@ -8011,35 +8155,35 @@
       1
     ],
     [
-      "potter first",
+      "potter series",
       1
     ],
     [
-      "first reactions",
+      "series new",
       1
     ],
     [
-      "reactions hbo",
+      "new generation",
       1
     ],
     [
-      "hbo series",
+      "generation stars",
       1
     ],
     [
-      "series praised",
+      "stars magical",
       1
     ],
     [
-      "praised called",
+      "magical world",
       1
     ],
     [
-      "called excellent",
+      "world rebuilt",
       1
     ],
     [
-      "excellent variety",
+      "rebuilt cbs",
       1
     ],
     [
@@ -8075,35 +8219,151 @@
       1
     ],
     [
-      "irving says",
+      "pregnant alum",
       1
     ],
     [
-      "says football",
+      "alum whitney",
       1
     ],
     [
-      "football player",
+      "whitney purvis",
       1
     ],
     [
-      "player anymore",
+      "purvis learns",
       1
     ],
     [
-      "anymore social",
+      "learns pregnant",
       1
     ],
     [
-      "social media",
+      "pregnant behind",
       1
     ],
     [
-      "media nbc",
+      "behind bars",
       1
     ],
     [
-      "nbc sports",
+      "bars after",
+      1
+    ],
+    [
+      "after 20-year",
+      1
+    ],
+    [
+      "20-year prison",
+      1
+    ],
+    [
+      "prison sentence",
+      1
+    ],
+    [
+      "sentence yahoo",
+      1
+    ],
+    [
+      "49ers chargers",
+      1
+    ],
+    [
+      "chargers predictions",
+      1
+    ],
+    [
+      "predictions odds",
+      1
+    ],
+    [
+      "odds thursday",
+      1
+    ],
+    [
+      "thursday night",
+      1
+    ],
+    [
+      "night football",
+      1
+    ],
+    [
+      "football picks",
+      1
+    ],
+    [
+      "picks props",
+      1
+    ],
+    [
+      "props inactives",
+      1
+    ],
+    [
+      "inactives action",
+      1
+    ],
+    [
+      "action network",
+      1
+    ],
+    [
+      "rory mcilroy",
+      1
+    ],
+    [
+      "mcilroy hits",
+      1
+    ],
+    [
+      "hits unbelievable",
+      1
+    ],
+    [
+      "unbelievable 150-yard",
+      1
+    ],
+    [
+      "150-yard putter",
+      1
+    ],
+    [
+      "putter shot",
+      1
+    ],
+    [
+      "shot within",
+      1
+    ],
+    [
+      "within feet",
+      1
+    ],
+    [
+      "feet hole",
+      1
+    ],
+    [
+      "hole during",
+      1
+    ],
+    [
+      "during skills",
+      1
+    ],
+    [
+      "skills challenge",
+      1
+    ],
+    [
+      "challenge yahoo",
+      1
+    ],
+    [
+      "yahoo sports",
       1
     ],
     [
@@ -8124,6 +8384,10 @@
     ],
     [
       "castellanos live",
+      1
+    ],
+    [
+      "live updates",
       1
     ],
     [
@@ -8155,95 +8419,47 @@
       1
     ],
     [
-      "week fantasy",
+      "bucs viewing",
       1
     ],
     [
-      "fantasy football",
+      "viewing bucky",
       1
     ],
     [
-      "football full",
+      "irving absence",
       1
     ],
     [
-      "full ppr",
+      "absence mental",
       1
     ],
     [
-      "ppr rankings",
+      "mental health",
       1
     ],
     [
-      "rankings justin",
+      "health situation",
       1
     ],
     [
-      "justin boone",
+      "situation retirement",
       1
     ],
     [
-      "boone top",
+      "retirement nfl",
       1
     ],
     [
-      "top wide",
+      "nfl rumors",
       1
     ],
     [
-      "wide receivers",
+      "rumors profootballrumors",
       1
     ],
     [
-      "receivers yahoo",
-      1
-    ],
-    [
-      "yahoo sports",
-      1
-    ],
-    [
-      "nfl week",
-      1
-    ],
-    [
-      "week picks",
-      1
-    ],
-    [
-      "picks upset",
-      1
-    ],
-    [
-      "upset score",
-      1
-    ],
-    [
-      "score predictions",
-      1
-    ],
-    [
-      "predictions matchup",
-      1
-    ],
-    [
-      "matchup breakdowns",
-      1
-    ],
-    [
-      "breakdowns every",
-      1
-    ],
-    [
-      "every game",
-      1
-    ],
-    [
-      "game nfl",
-      1
-    ],
-    [
-      "nfl com",
+      "profootballrumors com",
       1
     ],
     [
@@ -8279,51 +8495,87 @@
       1
     ],
     [
-      "duterte ousted",
+      "peace cairo",
       1
     ],
     [
-      "ousted philippines",
+      "cairo sign",
       1
     ],
     [
-      "philippines vice-president",
+      "sign deal",
       1
     ],
     [
-      "vice-president banned",
+      "deal train",
       1
     ],
     [
-      "banned politics",
+      "new gaza",
       1
     ],
     [
-      "israel new",
+      "gaza police",
       1
     ],
     [
-      "new government",
+      "force egypt",
       1
     ],
     [
-      "government condemned",
+      "commerce secretary",
       1
     ],
     [
-      "condemned advancing",
+      "secretary rejects",
       1
     ],
     [
-      "advancing plans",
+      "nvidia chips",
       1
     ],
     [
-      "plans settler",
+      "chips going",
       1
     ],
     [
-      "settler homes",
+      "going china",
+      1
+    ],
+    [
+      "china fiery",
+      1
+    ],
+    [
+      "chaos phase",
+      1
+    ],
+    [
+      "phase cyber",
+      1
+    ],
+    [
+      "cyber security",
+      1
+    ],
+    [
+      "security here",
+      1
+    ],
+    [
+      "here one",
+      1
+    ],
+    [
+      "one tool",
+      1
+    ],
+    [
+      "tool supercharging",
+      1
+    ],
+    [
+      "supercharging hacking",
       1
     ],
     [
@@ -8359,34 +8611,6 @@
       1
     ],
     [
-      "secretary rejects",
-      1
-    ],
-    [
-      "rejects blame",
-      1
-    ],
-    [
-      "nvidia chips",
-      1
-    ],
-    [
-      "chips going",
-      1
-    ],
-    [
-      "going china",
-      1
-    ],
-    [
-      "china fiery",
-      1
-    ],
-    [
-      "fiery hearing",
-      1
-    ],
-    [
       "police sent",
       1
     ],
@@ -8412,6 +8636,26 @@
     ],
     [
       "fraud inquiry",
+      1
+    ],
+    [
+      "duterte ousted",
+      1
+    ],
+    [
+      "ousted philippines",
+      1
+    ],
+    [
+      "philippines vice-president",
+      1
+    ],
+    [
+      "vice-president banned",
+      1
+    ],
+    [
+      "banned politics",
       1
     ],
     [
@@ -8579,10 +8823,6 @@
       1
     ],
     [
-      "tiktok fined",
-      1
-    ],
-    [
       "fined 9bn",
       1
     ],
@@ -8675,10 +8915,6 @@
       1
     ],
     [
-      "extradited australia",
-      1
-    ],
-    [
       "australia face",
       1
     ],
@@ -8748,38 +8984,6 @@
     ],
     [
       "strangling wife",
-      1
-    ],
-    [
-      "india sign",
-      1
-    ],
-    [
-      "sign mother",
-      1
-    ],
-    [
-      "mother all",
-      1
-    ],
-    [
-      "all deals",
-      1
-    ],
-    [
-      "deals trump",
-      1
-    ],
-    [
-      "trump reshapes",
-      1
-    ],
-    [
-      "reshapes global",
-      1
-    ],
-    [
-      "global trade",
       1
     ],
     [
@@ -8935,6 +9139,94 @@
       1
     ],
     [
+      "tragedy social",
+      1
+    ],
+    [
+      "social media",
+      1
+    ],
+    [
+      "media moderator",
+      1
+    ],
+    [
+      "moderator spain",
+      1
+    ],
+    [
+      "spain her",
+      1
+    ],
+    [
+      "her family",
+      1
+    ],
+    [
+      "family fight",
+      1
+    ],
+    [
+      "fight justice",
+      1
+    ],
+    [
+      "amazon versus",
+      1
+    ],
+    [
+      "versus walmart",
+      1
+    ],
+    [
+      "walmart race",
+      1
+    ],
+    [
+      "race faster",
+      1
+    ],
+    [
+      "faster delivery",
+      1
+    ],
+    [
+      "his death",
+      1
+    ],
+    [
+      "death still",
+      1
+    ],
+    [
+      "still mind",
+      1
+    ],
+    [
+      "mind survivors",
+      1
+    ],
+    [
+      "survivors recount",
+      1
+    ],
+    [
+      "recount horror",
+      1
+    ],
+    [
+      "horror nigeria",
+      1
+    ],
+    [
+      "nigeria communal",
+      1
+    ],
+    [
+      "communal attacks",
+      1
+    ],
+    [
       "analysis trump",
       1
     ],
@@ -8943,31 +9235,19 @@
       1
     ],
     [
-      "faces fresh",
+      "faces onslaught",
       1
     ],
     [
-      "fresh republican",
+      "onslaught congress",
       1
     ],
     [
-      "republican fury",
+      "congress preview",
       1
     ],
     [
-      "fury epstein",
-      1
-    ],
-    [
-      "epstein backlash",
-      1
-    ],
-    [
-      "backlash erupts",
-      1
-    ],
-    [
-      "erupts again",
+      "preview come",
       1
     ],
     [
@@ -8995,98 +9275,6 @@
       1
     ],
     [
-      "young africans",
-      1
-    ],
-    [
-      "africans hired",
-      1
-    ],
-    [
-      "hired play",
-      1
-    ],
-    [
-      "play video",
-      1
-    ],
-    [
-      "video games",
-      1
-    ],
-    [
-      "games chinese",
-      1
-    ],
-    [
-      "chinese players",
-      1
-    ],
-    [
-      "covid disrupted",
-      1
-    ],
-    [
-      "disrupted radhika",
-      1
-    ],
-    [
-      "radhika schooling",
-      1
-    ],
-    [
-      "schooling five",
-      1
-    ],
-    [
-      "five years",
-      1
-    ],
-    [
-      "years has",
-      1
-    ],
-    [
-      "has caught",
-      1
-    ],
-    [
-      "built 200m",
-      1
-    ],
-    [
-      "200m migrant",
-      1
-    ],
-    [
-      "migrant bail",
-      1
-    ],
-    [
-      "bail empire",
-      1
-    ],
-    [
-      "empire now",
-      1
-    ],
-    [
-      "now face",
-      1
-    ],
-    [
-      "face disturbing",
-      1
-    ],
-    [
-      "disturbing allegations",
-      1
-    ],
-    [
-      "allegations abuse",
-      1
-    ],
-    [
       "fines tiktok",
       1
     ],
@@ -9104,6 +9292,26 @@
     ],
     [
       "addictive design",
+      1
+    ],
+    [
+      "congress overwhelmingly",
+      1
+    ],
+    [
+      "overwhelmingly overrides",
+      1
+    ],
+    [
+      "veto passes",
+      1
+    ],
+    [
+      "passes second",
+      1
+    ],
+    [
+      "second epstein",
       1
     ],
     [
@@ -9339,15 +9547,7 @@
       1
     ],
     [
-      "train new",
-      1
-    ],
-    [
       "new police",
-      1
-    ],
-    [
-      "police force",
       1
     ],
     [
@@ -9368,10 +9568,6 @@
     ],
     [
       "trump board",
-      1
-    ],
-    [
-      "board peace",
       1
     ],
     [
@@ -9651,6 +9847,38 @@
       1
     ],
     [
+      "former marines",
+      1
+    ],
+    [
+      "marines pilot",
+      1
+    ],
+    [
+      "pilot daniel",
+      1
+    ],
+    [
+      "daniel duggan",
+      1
+    ],
+    [
+      "duggan accused",
+      1
+    ],
+    [
+      "accused profound",
+      1
+    ],
+    [
+      "profound betrayal",
+      1
+    ],
+    [
+      "betrayal extradited",
+      1
+    ],
+    [
       "philippine senate",
       1
     ],
@@ -9783,39 +10011,99 @@
       1
     ],
     [
-      "china earthquake",
+      "reasonable basis",
       1
     ],
     [
-      "earthquake kills",
+      "basis suggest",
       1
     ],
     [
-      "kills least",
+      "suggest intelligence",
       1
     ],
     [
-      "least rescuers",
+      "intelligence failings",
       1
     ],
     [
-      "rescuers race",
+      "failings led",
       1
     ],
     [
-      "race find",
+      "led bondi",
       1
     ],
     [
-      "find survivors",
+      "bondi beach",
       1
     ],
     [
-      "survivors sub-zero",
+      "beach terror",
       1
     ],
     [
-      "sub-zero temperatures",
+      "terror attack",
+      1
+    ],
+    [
+      "attack royal",
+      1
+    ],
+    [
+      "royal commission",
+      1
+    ],
+    [
+      "commission finds",
+      1
+    ],
+    [
+      "coles urges",
+      1
+    ],
+    [
+      "urges christmas",
+      1
+    ],
+    [
+      "christmas grocery",
+      1
+    ],
+    [
+      "grocery shopping",
+      1
+    ],
+    [
+      "shopping done",
+      1
+    ],
+    [
+      "done monday",
+      1
+    ],
+    [
+      "monday amid",
+      1
+    ],
+    [
+      "amid fears",
+      1
+    ],
+    [
+      "fears already",
+      1
+    ],
+    [
+      "already stretched",
+      1
+    ],
+    [
+      "stretched supply",
+      1
+    ],
+    [
+      "supply lines",
       1
     ],
     [
@@ -9943,94 +10231,6 @@
       1
     ],
     [
-      "great barrier",
-      1
-    ],
-    [
-      "barrier reef",
-      1
-    ],
-    [
-      "reef faces",
-      1
-    ],
-    [
-      "faces severe",
-      1
-    ],
-    [
-      "severe coral",
-      1
-    ],
-    [
-      "coral bleaching",
-      1
-    ],
-    [
-      "bleaching amid",
-      1
-    ],
-    [
-      "amid fifth",
-      1
-    ],
-    [
-      "fifth global",
-      1
-    ],
-    [
-      "global heat",
-      1
-    ],
-    [
-      "heat stress",
-      1
-    ],
-    [
-      "stress event",
-      1
-    ],
-    [
-      "australians urged",
-      1
-    ],
-    [
-      "urged only",
-      1
-    ],
-    [
-      "only buy",
-      1
-    ],
-    [
-      "buy need",
-      1
-    ],
-    [
-      "need resist",
-      1
-    ],
-    [
-      "resist panic-buying",
-      1
-    ],
-    [
-      "panic-buying amid",
-      1
-    ],
-    [
-      "amid challenging",
-      1
-    ],
-    [
-      "challenging shortages",
-      1
-    ],
-    [
-      "shortages happened",
-      1
-    ],
-    [
       "macron condemns",
       1
     ],
@@ -10127,10 +10327,6 @@
       1
     ],
     [
-      "sanctions package",
-      1
-    ],
-    [
       "package against",
       1
     ],
@@ -10172,6 +10368,30 @@
     ],
     [
       "customer accounts",
+      1
+    ],
+    [
+      "two iranian",
+      1
+    ],
+    [
+      "iranian men",
+      1
+    ],
+    [
+      "men jailed",
+      1
+    ],
+    [
+      "jailed spying",
+      1
+    ],
+    [
+      "spying uk-based",
+      1
+    ],
+    [
+      "uk-based journalists",
       1
     ],
     [
@@ -10292,42 +10512,6 @@
     ],
     [
       "murder conviction",
-      1
-    ],
-    [
-      "democratic senators",
-      1
-    ],
-    [
-      "senators lend",
-      1
-    ],
-    [
-      "lend support",
-      1
-    ],
-    [
-      "support suit",
-      1
-    ],
-    [
-      "suit palestinians",
-      1
-    ],
-    [
-      "palestinians challenging",
-      1
-    ],
-    [
-      "challenging military",
-      1
-    ],
-    [
-      "military aid",
-      1
-    ],
-    [
-      "aid israel",
       1
     ],
     [
@@ -10829,75 +11013,11 @@
   ],
   "keyword_velocity": [
     {
-      "keyword": "trump",
-      "delta": 5
+      "keyword": "news",
+      "delta": 4
     },
     {
-      "keyword": "models",
-      "delta": 3
-    },
-    {
-      "keyword": "app",
-      "delta": 3
-    },
-    {
-      "keyword": "live",
-      "delta": 3
-    },
-    {
-      "keyword": "congress",
-      "delta": 3
-    },
-    {
-      "keyword": "veto",
-      "delta": 3
-    },
-    {
-      "keyword": "show",
-      "delta": 3
-    },
-    {
-      "keyword": "police",
-      "delta": 3
-    },
-    {
-      "keyword": "delivery",
-      "delta": 3
-    },
-    {
-      "keyword": "revenue",
-      "delta": 3
-    },
-    {
-      "keyword": "above",
-      "delta": 3
-    },
-    {
-      "keyword": "perplexity",
-      "delta": 3
-    },
-    {
-      "keyword": "muse",
-      "delta": 3
-    },
-    {
-      "keyword": "stock",
-      "delta": 3
-    },
-    {
-      "keyword": "overrides",
-      "delta": 3
-    },
-    {
-      "keyword": "law",
-      "delta": 3
-    },
-    {
-      "keyword": "nbc",
-      "delta": 3
-    },
-    {
-      "keyword": "sports",
+      "keyword": "new",
       "delta": 3
     },
     {
@@ -10905,167 +11025,7 @@
       "delta": 2
     },
     {
-      "keyword": "nvidia",
-      "delta": 2
-    },
-    {
-      "keyword": "epstein",
-      "delta": 2
-    },
-    {
-      "keyword": "part",
-      "delta": 2
-    },
-    {
-      "keyword": "mistral",
-      "delta": 2
-    },
-    {
-      "keyword": "senate",
-      "delta": 2
-    },
-    {
-      "keyword": "two",
-      "delta": 2
-    },
-    {
-      "keyword": "city",
-      "delta": 2
-    },
-    {
-      "keyword": "launches",
-      "delta": 2
-    },
-    {
-      "keyword": "video",
-      "delta": 2
-    },
-    {
-      "keyword": "day",
-      "delta": 2
-    },
-    {
-      "keyword": "scandal",
-      "delta": 2
-    },
-    {
-      "keyword": "passes",
-      "delta": 2
-    },
-    {
-      "keyword": "football",
-      "delta": 2
-    },
-    {
-      "keyword": "companies",
-      "delta": 2
-    },
-    {
-      "keyword": "desktop",
-      "delta": 2
-    },
-    {
-      "keyword": "elected",
-      "delta": 2
-    },
-    {
-      "keyword": "agrees",
-      "delta": 2
-    },
-    {
-      "keyword": "pay",
-      "delta": 2
-    },
-    {
-      "keyword": "settle",
-      "delta": 2
-    },
-    {
-      "keyword": "yoy",
-      "delta": 2
-    },
-    {
-      "keyword": "estimates",
-      "delta": 2
-    },
-    {
-      "keyword": "cloud",
-      "delta": 2
-    },
-    {
-      "keyword": "breach",
-      "delta": 2
-    },
-    {
-      "keyword": "meta",
-      "delta": 2
-    },
-    {
-      "keyword": "best",
-      "delta": 2
-    },
-    {
-      "keyword": "since",
-      "delta": 2
-    },
-    {
-      "keyword": "model",
-      "delta": 2
-    },
-    {
-      "keyword": "hour",
-      "delta": 2
-    },
-    {
-      "keyword": "analysis",
-      "delta": 2
-    },
-    {
-      "keyword": "speech",
-      "delta": 2
-    },
-    {
-      "keyword": "becomes",
-      "delta": 2
-    },
-    {
-      "keyword": "overwhelmingly",
-      "delta": 2
-    },
-    {
-      "keyword": "blame",
-      "delta": 2
-    },
-    {
-      "keyword": "national",
-      "delta": 2
-    },
-    {
-      "keyword": "start",
-      "delta": 2
-    },
-    {
-      "keyword": "updates",
-      "delta": 2
-    },
-    {
-      "keyword": "yahoo",
-      "delta": 2
-    },
-    {
-      "keyword": "sale",
-      "delta": 2
-    },
-    {
-      "keyword": "com",
-      "delta": 2
-    },
-    {
-      "keyword": "android",
-      "delta": 2
-    },
-    {
-      "keyword": "nfl",
+      "keyword": "doj",
       "delta": 2
     },
     {
@@ -11073,39 +11033,111 @@
       "delta": 2
     },
     {
-      "keyword": "amid",
+      "keyword": "times",
+      "delta": 2
+    },
+    {
+      "keyword": "deal",
+      "delta": 2
+    },
+    {
+      "keyword": "wall",
+      "delta": 2
+    },
+    {
+      "keyword": "street",
+      "delta": 2
+    },
+    {
+      "keyword": "journal",
+      "delta": 2
+    },
+    {
+      "keyword": "family",
+      "delta": 2
+    },
+    {
+      "keyword": "death",
+      "delta": 2
+    },
+    {
+      "keyword": "fight",
+      "delta": 2
+    },
+    {
+      "keyword": "court",
+      "delta": 2
+    },
+    {
+      "keyword": "killed",
+      "delta": 2
+    },
+    {
+      "keyword": "package",
+      "delta": 2
+    },
+    {
+      "keyword": "running",
+      "delta": 2
+    },
+    {
+      "keyword": "say",
+      "delta": 2
+    },
+    {
+      "keyword": "behind",
+      "delta": 2
+    },
+    {
+      "keyword": "financial",
+      "delta": 2
+    },
+    {
+      "keyword": "thinking",
+      "delta": 2
+    },
+    {
+      "keyword": "machines",
+      "delta": 2
+    },
+    {
+      "keyword": "grok",
+      "delta": 2
+    },
+    {
+      "keyword": "man",
+      "delta": 2
+    },
+    {
+      "keyword": "justice",
+      "delta": 2
+    },
+    {
+      "keyword": "pixel",
+      "delta": 2
+    },
+    {
+      "keyword": "night",
+      "delta": 2
+    },
+    {
+      "keyword": "pregnant",
+      "delta": 2
+    },
+    {
+      "keyword": "reuters",
       "delta": 1
     },
     {
-      "keyword": "dune",
+      "keyword": "two",
       "delta": 1
     },
     {
-      "keyword": "house",
+      "keyword": "show",
       "delta": 1
     },
     {
-      "keyword": "people",
-      "delta": 1
-    },
-    {
-      "keyword": "killing",
-      "delta": 1
-    },
-    {
-      "keyword": "war",
-      "delta": 1
-    },
-    {
-      "keyword": "flash",
-      "delta": 1
-    },
-    {
-      "keyword": "release",
-      "delta": 1
-    },
-    {
-      "keyword": "company",
+      "keyword": "police",
       "delta": 1
     },
     {
@@ -11113,23 +11145,15 @@
       "delta": 1
     },
     {
-      "keyword": "faces",
+      "keyword": "york",
       "delta": 1
     },
     {
-      "keyword": "settlement",
+      "keyword": "fined",
       "delta": 1
     },
     {
-      "keyword": "chris",
-      "delta": 1
-    },
-    {
-      "keyword": "hit",
-      "delta": 1
-    },
-    {
-      "keyword": "tiktok",
+      "keyword": "russia",
       "delta": 1
     },
     {
@@ -11137,31 +11161,23 @@
       "delta": 1
     },
     {
-      "keyword": "nano",
+      "keyword": "australia",
       "delta": 1
     },
     {
-      "keyword": "lords",
+      "keyword": "desktop",
       "delta": 1
     },
     {
-      "keyword": "local",
+      "keyword": "google",
       "delta": 1
     },
     {
-      "keyword": "doj",
+      "keyword": "agents",
       "delta": 1
     },
     {
-      "keyword": "claims",
-      "delta": 1
-    },
-    {
-      "keyword": "laws",
-      "delta": 1
-    },
-    {
-      "keyword": "failing",
+      "keyword": "settle",
       "delta": 1
     },
     {
@@ -11173,39 +11189,7 @@
       "delta": 1
     },
     {
-      "keyword": "micron",
-      "delta": 1
-    },
-    {
-      "keyword": "remote",
-      "delta": 1
-    },
-    {
-      "keyword": "backlash",
-      "delta": 1
-    },
-    {
-      "keyword": "allegations",
-      "delta": 1
-    },
-    {
-      "keyword": "failed",
-      "delta": 1
-    },
-    {
-      "keyword": "read",
-      "delta": 1
-    },
-    {
-      "keyword": "footage",
-      "delta": 1
-    },
-    {
-      "keyword": "robert",
-      "delta": 1
-    },
-    {
-      "keyword": "jensen",
+      "keyword": "users",
       "delta": 1
     },
     {
@@ -11213,31 +11197,7 @@
       "delta": 1
     },
     {
-      "keyword": "almost",
-      "delta": 1
-    },
-    {
-      "keyword": "taking",
-      "delta": 1
-    },
-    {
-      "keyword": "nyc",
-      "delta": 1
-    },
-    {
-      "keyword": "second",
-      "delta": 1
-    },
-    {
-      "keyword": "facing",
-      "delta": 1
-    },
-    {
-      "keyword": "case",
-      "delta": 1
-    },
-    {
-      "keyword": "judge",
+      "keyword": "cbs",
       "delta": 1
     },
     {
@@ -11245,87 +11205,23 @@
       "delta": 1
     },
     {
-      "keyword": "missing",
-      "delta": 1
-    },
-    {
-      "keyword": "ambassador",
-      "delta": 1
-    },
-    {
-      "keyword": "9bn",
-      "delta": 1
-    },
-    {
-      "keyword": "thanks",
-      "delta": 1
-    },
-    {
-      "keyword": "cbs",
-      "delta": 1
-    },
-    {
-      "keyword": "high",
-      "delta": 1
-    },
-    {
-      "keyword": "file",
-      "delta": 1
-    },
-    {
-      "keyword": "bucky",
-      "delta": 1
-    },
-    {
-      "keyword": "irving",
-      "delta": 1
-    },
-    {
-      "keyword": "miami",
-      "delta": 1
-    },
-    {
-      "keyword": "week",
-      "delta": 1
-    },
-    {
-      "keyword": "justin",
-      "delta": 1
-    },
-    {
-      "keyword": "files",
-      "delta": 1
-    },
-    {
-      "keyword": "deal",
-      "delta": 1
-    },
-    {
       "keyword": "addictive",
       "delta": 1
     },
     {
-      "keyword": "venezuelan",
+      "keyword": "see",
       "delta": 1
     },
     {
-      "keyword": "said",
+      "keyword": "stop",
       "delta": 1
     },
     {
-      "keyword": "quiet",
+      "keyword": "one",
       "delta": 1
     },
     {
-      "keyword": "loud",
-      "delta": 1
-    },
-    {
-      "keyword": "sprites",
-      "delta": 1
-    },
-    {
-      "keyword": "w22",
+      "keyword": "former",
       "delta": 1
     },
     {
@@ -11333,59 +11229,15 @@
       "delta": 1
     },
     {
-      "keyword": "engineer",
+      "keyword": "mass",
       "delta": 1
     },
     {
-      "keyword": "san",
+      "keyword": "bypass",
       "delta": 1
     },
     {
-      "keyword": "francisco",
-      "delta": 1
-    },
-    {
-      "keyword": "cve",
-      "delta": 1
-    },
-    {
-      "keyword": "redhat",
-      "delta": 1
-    },
-    {
-      "keyword": "keycloak",
-      "delta": 1
-    },
-    {
-      "keyword": "actively",
-      "delta": 1
-    },
-    {
-      "keyword": "exploited",
-      "delta": 1
-    },
-    {
-      "keyword": "magnolia",
-      "delta": 1
-    },
-    {
-      "keyword": "post-quantum",
-      "delta": 1
-    },
-    {
-      "keyword": "operated",
-      "delta": 1
-    },
-    {
-      "keyword": "whiteboard",
-      "delta": 1
-    },
-    {
-      "keyword": "w26",
-      "delta": 1
-    },
-    {
-      "keyword": "code",
+      "keyword": "free",
       "delta": 1
     },
     {
@@ -11393,123 +11245,7 @@
       "delta": 1
     },
     {
-      "keyword": "10k-line",
-      "delta": 1
-    },
-    {
-      "keyword": "mojo",
-      "delta": 1
-    },
-    {
-      "keyword": "partial",
-      "delta": 1
-    },
-    {
-      "keyword": "numbers",
-      "delta": 1
-    },
-    {
-      "keyword": "goodbye",
-      "delta": 1
-    },
-    {
-      "keyword": "web",
-      "delta": 1
-    },
-    {
-      "keyword": "rune",
-      "delta": 1
-    },
-    {
-      "keyword": "compatible",
-      "delta": 1
-    },
-    {
-      "keyword": "mit-licensed",
-      "delta": 1
-    },
-    {
-      "keyword": "cleanroom",
-      "delta": 1
-    },
-    {
-      "keyword": "implementation",
-      "delta": 1
-    },
-    {
-      "keyword": "iie",
-      "delta": 1
-    },
-    {
-      "keyword": "rom",
-      "delta": 1
-    },
-    {
-      "keyword": "bx3d",
-      "delta": 1
-    },
-    {
-      "keyword": "engine",
-      "delta": 1
-    },
-    {
-      "keyword": "nes",
-      "delta": 1
-    },
-    {
-      "keyword": "replaced",
-      "delta": 1
-    },
-    {
-      "keyword": "tell",
-      "delta": 1
-    },
-    {
-      "keyword": "opus5",
-      "delta": 1
-    },
-    {
-      "keyword": "safeguards",
-      "delta": 1
-    },
-    {
-      "keyword": "trigger",
-      "delta": 1
-    },
-    {
-      "keyword": "asking",
-      "delta": 1
-    },
-    {
-      "keyword": "huawei",
-      "delta": 1
-    },
-    {
-      "keyword": "gpu",
-      "delta": 1
-    },
-    {
-      "keyword": "964m",
-      "delta": 1
-    },
-    {
-      "keyword": "probe",
-      "delta": 1
-    },
-    {
-      "keyword": "violated",
-      "delta": 1
-    },
-    {
-      "keyword": "anti-money",
-      "delta": 1
-    },
-    {
-      "keyword": "laundering",
-      "delta": 1
-    },
-    {
-      "keyword": "effectively",
+      "keyword": "burnham",
       "delta": 1
     },
     {
@@ -11517,423 +11253,7 @@
       "delta": 1
     },
     {
-      "keyword": "rule",
-      "delta": 1
-    },
-    {
-      "keyword": "within",
-      "delta": 1
-    },
-    {
-      "keyword": "weeks",
-      "delta": 1
-    },
-    {
-      "keyword": "requiring",
-      "delta": 1
-    },
-    {
-      "keyword": "chipmakers",
-      "delta": 1
-    },
-    {
-      "keyword": "add",
-      "delta": 1
-    },
-    {
-      "keyword": "location",
-      "delta": 1
-    },
-    {
-      "keyword": "verification",
-      "delta": 1
-    },
-    {
-      "keyword": "software",
-      "delta": 1
-    },
-    {
-      "keyword": "shut",
-      "delta": 1
-    },
-    {
-      "keyword": "council",
-      "delta": 1
-    },
-    {
-      "keyword": "protection",
-      "delta": 1
-    },
-    {
-      "keyword": "act",
-      "delta": 1
-    },
-    {
-      "keyword": "regulates",
-      "delta": 1
-    },
-    {
-      "keyword": "hires",
-      "delta": 1
-    },
-    {
-      "keyword": "workers",
-      "delta": 1
-    },
-    {
-      "keyword": "changes",
-      "delta": 1
-    },
-    {
-      "keyword": "take",
-      "delta": 1
-    },
-    {
-      "keyword": "days",
-      "delta": 1
-    },
-    {
-      "keyword": "enactment",
-      "delta": 1
-    },
-    {
-      "keyword": "brent",
-      "delta": 1
-    },
-    {
-      "keyword": "griffiths",
-      "delta": 1
-    },
-    {
-      "keyword": "business",
-      "delta": 1
-    },
-    {
-      "keyword": "insider",
-      "delta": 1
-    },
-    {
-      "keyword": "reports",
-      "delta": 1
-    },
-    {
-      "keyword": "61b",
-      "delta": 1
-    },
-    {
-      "keyword": "12b",
-      "delta": 1
-    },
-    {
-      "keyword": "est",
-      "delta": 1
-    },
-    {
-      "keyword": "net",
-      "delta": 1
-    },
-    {
-      "keyword": "income",
-      "delta": 1
-    },
-    {
-      "keyword": "projects",
-      "delta": 1
-    },
-    {
-      "keyword": "katie",
-      "delta": 1
-    },
-    {
-      "keyword": "tarasov",
-      "delta": 1
-    },
-    {
-      "keyword": "engineering",
-      "delta": 1
-    },
-    {
-      "keyword": "coding",
-      "delta": 1
-    },
-    {
-      "keyword": "works",
-      "delta": 1
-    },
-    {
-      "keyword": "environments",
-      "delta": 1
-    },
-    {
-      "keyword": "switch",
-      "delta": 1
-    },
-    {
-      "keyword": "mid-task",
-      "delta": 1
-    },
-    {
-      "keyword": "deel",
-      "delta": 1
-    },
-    {
-      "keyword": "service",
-      "delta": 1
-    },
-    {
-      "keyword": "negotiates",
-      "delta": 1
-    },
-    {
-      "keyword": "staff",
-      "delta": 1
-    },
-    {
-      "keyword": "exits",
-      "delta": 1
-    },
-    {
-      "keyword": "covers",
-      "delta": 1
-    },
-    {
-      "keyword": "75k",
-      "delta": 1
-    },
-    {
-      "keyword": "per",
-      "delta": 1
-    },
-    {
-      "keyword": "worker",
-      "delta": 1
-    },
-    {
-      "keyword": "legal",
-      "delta": 1
-    },
-    {
-      "keyword": "costs",
-      "delta": 1
-    },
-    {
-      "keyword": "employer-of-record",
-      "delta": 1
-    },
-    {
-      "keyword": "clients",
-      "delta": 1
-    },
-    {
-      "keyword": "ctech",
-      "delta": 1
-    },
-    {
-      "keyword": "59m",
-      "delta": 1
-    },
-    {
       "keyword": "state",
-      "delta": 1
-    },
-    {
-      "keyword": "ags",
-      "delta": 1
-    },
-    {
-      "keyword": "protect",
-      "delta": 1
-    },
-    {
-      "keyword": "2019-2020",
-      "delta": 1
-    },
-    {
-      "keyword": "records",
-      "delta": 1
-    },
-    {
-      "keyword": "elias",
-      "delta": 1
-    },
-    {
-      "keyword": "schisgall",
-      "delta": 1
-    },
-    {
-      "keyword": "wall",
-      "delta": 1
-    },
-    {
-      "keyword": "street",
-      "delta": 1
-    },
-    {
-      "keyword": "journal",
-      "delta": 1
-    },
-    {
-      "keyword": "viral",
-      "delta": 1
-    },
-    {
-      "keyword": "clips",
-      "delta": 1
-    },
-    {
-      "keyword": "gpt-6",
-      "delta": 1
-    },
-    {
-      "keyword": "astra",
-      "delta": 1
-    },
-    {
-      "keyword": "reassemble",
-      "delta": 1
-    },
-    {
-      "keyword": "shredded",
-      "delta": 1
-    },
-    {
-      "keyword": "documents",
-      "delta": 1
-    },
-    {
-      "keyword": "guess",
-      "delta": 1
-    },
-    {
-      "keyword": "passwords",
-      "delta": 1
-    },
-    {
-      "keyword": "lips",
-      "delta": 1
-    },
-    {
-      "keyword": "hart",
-      "delta": 1
-    },
-    {
-      "keyword": "memo",
-      "delta": 1
-    },
-    {
-      "keyword": "product",
-      "delta": 1
-    },
-    {
-      "keyword": "officer",
-      "delta": 1
-    },
-    {
-      "keyword": "cox",
-      "delta": 1
-    },
-    {
-      "keyword": "lays",
-      "delta": 1
-    },
-    {
-      "keyword": "agenda",
-      "delta": 1
-    },
-    {
-      "keyword": "including",
-      "delta": 1
-    },
-    {
-      "keyword": "large",
-      "delta": 1
-    },
-    {
-      "keyword": "whatsapp",
-      "delta": 1
-    },
-    {
-      "keyword": "jyoti",
-      "delta": 1
-    },
-    {
-      "keyword": "mann",
-      "delta": 1
-    },
-    {
-      "keyword": "closes",
-      "delta": 1
-    },
-    {
-      "keyword": "reinstated",
-      "delta": 1
-    },
-    {
-      "keyword": "traders",
-      "delta": 1
-    },
-    {
-      "keyword": "conclude",
-      "delta": 1
-    },
-    {
-      "keyword": "testimony",
-      "delta": 1
-    },
-    {
-      "keyword": "did",
-      "delta": 1
-    },
-    {
-      "keyword": "intensify",
-      "delta": 1
-    },
-    {
-      "keyword": "matt",
-      "delta": 1
-    },
-    {
-      "keyword": "egan",
-      "delta": 1
-    },
-    {
-      "keyword": "cnn",
-      "delta": 1
-    },
-    {
-      "keyword": "quick",
-      "delta": 1
-    },
-    {
-      "keyword": "write",
-      "delta": 1
-    },
-    {
-      "keyword": "beta",
-      "delta": 1
-    },
-    {
-      "keyword": "letting",
-      "delta": 1
-    },
-    {
-      "keyword": "talk",
-      "delta": 1
-    },
-    {
-      "keyword": "type",
-      "delta": 1
-    },
-    {
-      "keyword": "any",
-      "delta": 1
-    },
-    {
-      "keyword": "translation",
-      "delta": 1
-    },
-    {
-      "keyword": "mobile",
       "delta": 1
     },
     {
@@ -11941,591 +11261,47 @@
       "delta": 1
     },
     {
-      "keyword": "open-weight",
+      "keyword": "talk",
       "delta": 1
     },
     {
-      "keyword": "dubbed",
+      "keyword": "while",
       "delta": 1
     },
     {
-      "keyword": "nemochonks",
+      "keyword": "him",
       "delta": 1
     },
     {
-      "keyword": "developed",
+      "keyword": "block",
       "delta": 1
     },
     {
-      "keyword": "claiming",
+      "keyword": "probe",
       "delta": 1
     },
     {
-      "keyword": "beats",
+      "keyword": "laundering",
       "delta": 1
     },
     {
-      "keyword": "blog",
+      "keyword": "within",
       "delta": 1
     },
     {
-      "keyword": "non-us",
+      "keyword": "chief",
       "delta": 1
     },
     {
-      "keyword": "providers",
+      "keyword": "beta",
       "delta": 1
     },
     {
-      "keyword": "involves",
+      "keyword": "washington",
       "delta": 1
     },
     {
-      "keyword": "multi-year",
-      "delta": 1
-    },
-    {
-      "keyword": "commitments",
-      "delta": 1
-    },
-    {
-      "keyword": "rental",
-      "delta": 1
-    },
-    {
-      "keyword": "fee",
-      "delta": 1
-    },
-    {
-      "keyword": "splitting",
-      "delta": 1
-    },
-    {
-      "keyword": "opens",
-      "delta": 1
-    },
-    {
-      "keyword": "realtime",
-      "delta": 1
-    },
-    {
-      "keyword": "speech-to-speech",
-      "delta": 1
-    },
-    {
-      "keyword": "powering",
-      "delta": 1
-    },
-    {
-      "keyword": "developers",
-      "delta": 1
-    },
-    {
-      "keyword": "api",
-      "delta": 1
-    },
-    {
-      "keyword": "ranks",
-      "delta": 1
-    },
-    {
-      "keyword": "artificial",
-      "delta": 1
-    },
-    {
-      "keyword": "index",
-      "delta": 1
-    },
-    {
-      "keyword": "frederic",
-      "delta": 1
-    },
-    {
-      "keyword": "lardinois",
-      "delta": 1
-    },
-    {
-      "keyword": "stack",
-      "delta": 1
-    },
-    {
-      "keyword": "american",
-      "delta": 1
-    },
-    {
-      "keyword": "regulate",
-      "delta": 1
-    },
-    {
-      "keyword": "operations",
-      "delta": 1
-    },
-    {
-      "keyword": "politico",
-      "delta": 1
-    },
-    {
-      "keyword": "bipartisan",
-      "delta": 1
-    },
-    {
-      "keyword": "anger",
-      "delta": 1
-    },
-    {
-      "keyword": "weighs",
-      "delta": 1
-    },
-    {
-      "keyword": "15-year-old",
-      "delta": 1
-    },
-    {
-      "keyword": "girl",
-      "delta": 1
-    },
-    {
-      "keyword": "abc7",
-      "delta": 1
-    },
-    {
-      "keyword": "plane",
-      "delta": 1
-    },
-    {
-      "keyword": "hacked",
-      "delta": 1
-    },
-    {
-      "keyword": "working",
-      "delta": 1
-    },
-    {
-      "keyword": "massport",
-      "delta": 1
-    },
-    {
-      "keyword": "wcvb",
-      "delta": 1
-    },
-    {
-      "keyword": "arkansas",
-      "delta": 1
-    },
-    {
-      "keyword": "supreme",
-      "delta": 1
-    },
-    {
-      "keyword": "deep",
-      "delta": 1
-    },
-    {
-      "keyword": "investigate",
-      "delta": 1
-    },
-    {
-      "keyword": "shocking",
-      "delta": 1
-    },
-    {
-      "keyword": "dash-cam",
-      "delta": 1
-    },
-    {
-      "keyword": "sparks",
-      "delta": 1
-    },
-    {
-      "keyword": "debate",
-      "delta": 1
-    },
-    {
-      "keyword": "los",
-      "delta": 1
-    },
-    {
-      "keyword": "angeles",
-      "delta": 1
-    },
-    {
-      "keyword": "grew",
-      "delta": 1
-    },
-    {
-      "keyword": "slowest",
-      "delta": 1
-    },
-    {
-      "keyword": "rate",
-      "delta": 1
-    },
-    {
-      "keyword": "ever",
-      "delta": 1
-    },
-    {
-      "keyword": "recorded",
-      "delta": 1
-    },
-    {
-      "keyword": "immigration",
-      "delta": 1
-    },
-    {
-      "keyword": "crackdown",
-      "delta": 1
-    },
-    {
-      "keyword": "charged",
-      "delta": 1
-    },
-    {
-      "keyword": "massive",
-      "delta": 1
-    },
-    {
-      "keyword": "scheme",
-      "delta": 1
-    },
-    {
-      "keyword": "sell",
-      "delta": 1
-    },
-    {
-      "keyword": "access",
-      "delta": 1
-    },
-    {
-      "keyword": "security",
-      "delta": 1
-    },
-    {
-      "keyword": "clearances",
-      "delta": 1
-    },
-    {
-      "keyword": "fires",
-      "delta": 1
-    },
-    {
-      "keyword": "tammy",
-      "delta": 1
-    },
-    {
-      "keyword": "bruce",
-      "delta": 1
-    },
-    {
-      "keyword": "deputy",
-      "delta": 1
-    },
-    {
-      "keyword": "following",
-      "delta": 1
-    },
-    {
-      "keyword": "turmoil",
-      "delta": 1
-    },
-    {
-      "keyword": "sets",
-      "delta": 1
-    },
-    {
-      "keyword": "replace",
-      "delta": 1
-    },
-    {
-      "keyword": "fine",
-      "delta": 1
-    },
-    {
-      "keyword": "impact",
-      "delta": 1
-    },
-    {
-      "keyword": "slot",
-      "delta": 1
-    },
-    {
-      "keyword": "machine-like",
-      "delta": 1
-    },
-    {
-      "keyword": "single",
-      "delta": 1
-    },
-    {
-      "keyword": "jazeera",
-      "delta": 1
-    },
-    {
-      "keyword": "market",
-      "delta": 1
-    },
-    {
-      "keyword": "dow",
-      "delta": 1
-    },
-    {
-      "keyword": "nasdaq",
-      "delta": 1
-    },
-    {
-      "keyword": "jump",
-      "delta": 1
-    },
-    {
-      "keyword": "optimism",
-      "delta": 1
-    },
-    {
-      "keyword": "ban",
-      "delta": 1
-    },
-    {
-      "keyword": "heads",
-      "delta": 1
-    },
-    {
-      "keyword": "falls",
-      "delta": 1
-    },
-    {
-      "keyword": "despite",
-      "delta": 1
-    },
-    {
-      "keyword": "handily",
-      "delta": 1
-    },
-    {
-      "keyword": "topping",
-      "delta": 1
-    },
-    {
-      "keyword": "expectations",
-      "delta": 1
-    },
-    {
-      "keyword": "finance",
-      "delta": 1
-    },
-    {
-      "keyword": "icloud",
-      "delta": 1
-    },
-    {
-      "keyword": "subscribers",
-      "delta": 1
-    },
-    {
-      "keyword": "benefits",
-      "delta": 1
-    },
-    {
-      "keyword": "steam",
-      "delta": 1
-    },
-    {
-      "keyword": "winter",
-      "delta": 1
-    },
-    {
-      "keyword": "good",
-      "delta": 1
-    },
-    {
-      "keyword": "gaming",
-      "delta": 1
-    },
-    {
-      "keyword": "polygon",
-      "delta": 1
-    },
-    {
-      "keyword": "galaxy",
-      "delta": 1
-    },
-    {
-      "keyword": "manager",
-      "delta": 1
-    },
-    {
-      "keyword": "update",
-      "delta": 1
-    },
-    {
-      "keyword": "brings",
-      "delta": 1
-    },
-    {
-      "keyword": "redesigned",
-      "delta": 1
-    },
-    {
-      "keyword": "sammobile",
-      "delta": 1
-    },
-    {
-      "keyword": "picker",
-      "delta": 1
-    },
-    {
-      "keyword": "finally",
-      "delta": 1
-    },
-    {
-      "keyword": "getting",
-      "delta": 1
-    },
-    {
-      "keyword": "material",
-      "delta": 1
-    },
-    {
-      "keyword": "expressive",
-      "delta": 1
-    },
-    {
-      "keyword": "redesign",
-      "delta": 1
-    },
-    {
-      "keyword": "authority",
-      "delta": 1
-    },
-    {
-      "keyword": "jimmy",
-      "delta": 1
-    },
-    {
-      "keyword": "kimmel",
-      "delta": 1
-    },
-    {
-      "keyword": "abc",
-      "delta": 1
-    },
-    {
-      "keyword": "contract",
-      "delta": 1
-    },
-    {
-      "keyword": "renewal",
-      "delta": 1
-    },
-    {
-      "keyword": "home",
-      "delta": 1
-    },
-    {
-      "keyword": "independent",
-      "delta": 1
-    },
-    {
-      "keyword": "defector",
-      "delta": 1
-    },
-    {
-      "keyword": "praised",
-      "delta": 1
-    },
-    {
-      "keyword": "called",
-      "delta": 1
-    },
-    {
-      "keyword": "worth",
-      "delta": 1
-    },
-    {
-      "keyword": "hype",
-      "delta": 1
-    },
-    {
-      "keyword": "richard",
-      "delta": 1
-    },
-    {
-      "keyword": "roeper",
-      "delta": 1
-    },
-    {
-      "keyword": "reviews",
-      "delta": 1
-    },
-    {
-      "keyword": "chicago",
-      "delta": 1
-    },
-    {
-      "keyword": "player",
-      "delta": 1
-    },
-    {
-      "keyword": "anymore",
-      "delta": 1
-    },
-    {
-      "keyword": "status",
-      "delta": 1
-    },
-    {
-      "keyword": "full",
-      "delta": 1
-    },
-    {
-      "keyword": "ppr",
-      "delta": 1
-    },
-    {
-      "keyword": "rankings",
-      "delta": 1
-    },
-    {
-      "keyword": "boone",
-      "delta": 1
-    },
-    {
-      "keyword": "top",
-      "delta": 1
-    },
-    {
-      "keyword": "wide",
-      "delta": 1
-    },
-    {
-      "keyword": "receivers",
-      "delta": 1
-    },
-    {
-      "keyword": "picks",
-      "delta": 1
-    },
-    {
-      "keyword": "upset",
-      "delta": 1
-    },
-    {
-      "keyword": "score",
-      "delta": 1
-    },
-    {
-      "keyword": "predictions",
-      "delta": 1
-    },
-    {
-      "keyword": "matchup",
-      "delta": 1
-    },
-    {
-      "keyword": "breakdowns",
-      "delta": 1
-    },
-    {
-      "keyword": "every",
+      "keyword": "calls",
       "delta": 1
     },
     {
@@ -12537,71 +11313,31 @@
       "delta": 1
     },
     {
-      "keyword": "sent",
+      "keyword": "bbc",
       "delta": 1
     },
     {
-      "keyword": "spain",
+      "keyword": "girl",
       "delta": 1
     },
     {
-      "keyword": "far-right",
+      "keyword": "florida",
       "delta": 1
     },
     {
-      "keyword": "vox",
+      "keyword": "subway",
       "delta": 1
     },
     {
-      "keyword": "party",
+      "keyword": "security",
       "delta": 1
     },
     {
-      "keyword": "fraud",
+      "keyword": "years",
       "delta": 1
     },
     {
-      "keyword": "inquiry",
-      "delta": 1
-    },
-    {
-      "keyword": "killed",
-      "delta": 1
-    },
-    {
-      "keyword": "mudslide",
-      "delta": 1
-    },
-    {
-      "keyword": "peruvian",
-      "delta": 1
-    },
-    {
-      "keyword": "andes",
-      "delta": 1
-    },
-    {
-      "keyword": "fresh",
-      "delta": 1
-    },
-    {
-      "keyword": "republican",
-      "delta": 1
-    },
-    {
-      "keyword": "fury",
-      "delta": 1
-    },
-    {
-      "keyword": "erupts",
-      "delta": 1
-    },
-    {
-      "keyword": "again",
-      "delta": 1
-    },
-    {
-      "keyword": "fines",
+      "keyword": "jazeera",
       "delta": 1
     },
     {
@@ -12609,39 +11345,23 @@
       "delta": 1
     },
     {
-      "keyword": "design",
+      "keyword": "sanctions",
       "delta": 1
     },
     {
-      "keyword": "combative",
+      "keyword": "athletes",
       "delta": 1
     },
     {
-      "keyword": "banking",
+      "keyword": "attacks",
       "delta": 1
     },
     {
-      "keyword": "committee",
+      "keyword": "keep",
       "delta": 1
     },
     {
-      "keyword": "approach",
-      "delta": 1
-    },
-    {
-      "keyword": "egypt",
-      "delta": 1
-    },
-    {
-      "keyword": "train",
-      "delta": 1
-    },
-    {
-      "keyword": "force",
-      "delta": 1
-    },
-    {
-      "keyword": "gaza",
+      "keyword": "world",
       "delta": 1
     },
     {
@@ -12649,51 +11369,1167 @@
       "delta": 1
     },
     {
-      "keyword": "icc",
+      "keyword": "train",
       "delta": 1
     },
     {
-      "keyword": "seeks",
+      "keyword": "gaza",
       "delta": 1
     },
     {
-      "keyword": "arrest",
+      "keyword": "force",
       "delta": 1
     },
     {
-      "keyword": "officials",
+      "keyword": "egypt",
       "delta": 1
     },
     {
-      "keyword": "crimes",
+      "keyword": "phase",
       "delta": 1
     },
     {
-      "keyword": "humanity",
+      "keyword": "spain",
       "delta": 1
     },
     {
-      "keyword": "first",
+      "keyword": "nigeria",
+      "delta": 1
+    },
+    {
+      "keyword": "extradited",
+      "delta": 1
+    },
+    {
+      "keyword": "attack",
+      "delta": 1
+    },
+    {
+      "keyword": "her",
+      "delta": 1
+    },
+    {
+      "keyword": "led",
+      "delta": 1
+    },
+    {
+      "keyword": "urges",
+      "delta": 1
+    },
+    {
+      "keyword": "christmas",
+      "delta": 1
+    },
+    {
+      "keyword": "mathocalypse",
+      "delta": 1
+    },
+    {
+      "keyword": "tracker",
+      "delta": 1
+    },
+    {
+      "keyword": "expanding",
+      "delta": 1
+    },
+    {
+      "keyword": "horizon",
+      "delta": 1
+    },
+    {
+      "keyword": "physical",
+      "delta": 1
+    },
+    {
+      "keyword": "autonomy",
+      "delta": 1
+    },
+    {
+      "keyword": "kitten",
+      "delta": 1
+    },
+    {
+      "keyword": "red",
+      "delta": 1
+    },
+    {
+      "keyword": "compression",
+      "delta": 1
+    },
+    {
+      "keyword": "ratios",
+      "delta": 1
+    },
+    {
+      "keyword": "close",
+      "delta": 1
+    },
+    {
+      "keyword": "zlib",
+      "delta": 1
+    },
+    {
+      "keyword": "lz4-like",
+      "delta": 1
+    },
+    {
+      "keyword": "decode",
+      "delta": 1
+    },
+    {
+      "keyword": "speed",
+      "delta": 1
+    },
+    {
+      "keyword": "deepseek",
+      "delta": 1
+    },
+    {
+      "keyword": "plugins",
+      "delta": 1
+    },
+    {
+      "keyword": "kanban",
+      "delta": 1
+    },
+    {
+      "keyword": "handoff",
+      "delta": 1
+    },
+    {
+      "keyword": "sidecar",
+      "delta": 1
+    },
+    {
+      "keyword": "yaml",
+      "delta": 1
+    },
+    {
+      "keyword": "workflows",
+      "delta": 1
+    },
+    {
+      "keyword": "inmates",
+      "delta": 1
+    },
+    {
+      "keyword": "cohort",
+      "delta": 1
+    },
+    {
+      "keyword": "nonreplacement",
+      "delta": 1
+    },
+    {
+      "keyword": "end",
+      "delta": 1
+    },
+    {
+      "keyword": "incarceration",
+      "delta": 1
+    },
+    {
+      "keyword": "authentication",
+      "delta": 1
+    },
+    {
+      "keyword": "account",
+      "delta": 1
+    },
+    {
+      "keyword": "takeover",
+      "delta": 1
+    },
+    {
+      "keyword": "vulnerability",
+      "delta": 1
+    },
+    {
+      "keyword": "scrapped",
+      "delta": 1
+    },
+    {
+      "keyword": "10-year",
+      "delta": 1
+    },
+    {
+      "keyword": "ftc",
+      "delta": 1
+    },
+    {
+      "keyword": "reverse",
+      "delta": 1
+    },
+    {
+      "keyword": "acquihire",
+      "delta": 1
+    },
+    {
+      "keyword": "subject",
+      "delta": 1
+    },
+    {
+      "keyword": "mandatory",
+      "delta": 1
+    },
+    {
+      "keyword": "antitrust",
+      "delta": 1
+    },
+    {
+      "keyword": "must",
+      "delta": 1
+    },
+    {
+      "keyword": "notify",
+      "delta": 1
+    },
+    {
+      "keyword": "federal",
+      "delta": 1
+    },
+    {
+      "keyword": "leah",
+      "delta": 1
+    },
+    {
+      "keyword": "nylen",
+      "delta": 1
+    },
+    {
+      "keyword": "several",
+      "delta": 1
+    },
+    {
+      "keyword": "megabanks",
+      "delta": 1
+    },
+    {
+      "keyword": "suspect",
+      "delta": 1
+    },
+    {
+      "keyword": "other",
+      "delta": 1
+    },
+    {
+      "keyword": "actors",
+      "delta": 1
+    },
+    {
+      "keyword": "ai-fueled",
+      "delta": 1
+    },
+    {
+      "keyword": "cyberattacks",
+      "delta": 1
+    },
+    {
+      "keyword": "banks",
+      "delta": 1
+    },
+    {
+      "keyword": "likely",
+      "delta": 1
+    },
+    {
+      "keyword": "seeking",
+      "delta": 1
+    },
+    {
+      "keyword": "system",
+      "delta": 1
+    },
+    {
+      "keyword": "intel",
+      "delta": 1
+    },
+    {
+      "keyword": "gina",
+      "delta": 1
+    },
+    {
+      "keyword": "heeb",
+      "delta": 1
+    },
+    {
+      "keyword": "inkling",
+      "delta": 1
+    },
+    {
+      "keyword": "interaction",
+      "delta": 1
+    },
+    {
+      "keyword": "listen",
+      "delta": 1
+    },
+    {
+      "keyword": "real",
+      "delta": 1
+    },
+    {
+      "keyword": "time",
+      "delta": 1
+    },
+    {
+      "keyword": "tools",
+      "delta": 1
+    },
+    {
+      "keyword": "lab",
+      "delta": 1
+    },
+    {
+      "keyword": "sues",
+      "delta": 1
+    },
+    {
+      "keyword": "spacex",
+      "delta": 1
+    },
+    {
+      "keyword": "alleging",
+      "delta": 1
+    },
+    {
+      "keyword": "fueled",
+      "delta": 1
+    },
+    {
+      "keyword": "betting",
+      "delta": 1
+    },
+    {
+      "keyword": "addiction",
+      "delta": 1
+    },
+    {
+      "keyword": "gave",
+      "delta": 1
+    },
+    {
+      "keyword": "suicide",
+      "delta": 1
+    },
+    {
+      "keyword": "instructions",
+      "delta": 1
+    },
+    {
+      "keyword": "known",
+      "delta": 1
+    },
+    {
+      "keyword": "wrongful",
+      "delta": 1
+    },
+    {
+      "keyword": "julie",
+      "delta": 1
+    },
+    {
+      "keyword": "jargon",
+      "delta": 1
+    },
+    {
+      "keyword": "blanche",
+      "delta": 1
+    },
+    {
+      "keyword": "interview",
+      "delta": 1
+    },
+    {
+      "keyword": "legislation",
+      "delta": 1
+    },
+    {
+      "keyword": "post",
+      "delta": 1
+    },
+    {
+      "keyword": "quit",
+      "delta": 1
+    },
+    {
+      "keyword": "chip",
+      "delta": 1
+    },
+    {
+      "keyword": "smuggling",
+      "delta": 1
+    },
+    {
+      "keyword": "parents",
+      "delta": 1
+    },
+    {
+      "keyword": "baby",
+      "delta": 1
+    },
+    {
+      "keyword": "pet",
+      "delta": 1
+    },
+    {
+      "keyword": "raccoon",
+      "delta": 1
+    },
+    {
+      "keyword": "daycare",
+      "delta": 1
+    },
+    {
+      "keyword": "heartbroken",
+      "delta": 1
+    },
+    {
+      "keyword": "ilhan",
+      "delta": 1
+    },
+    {
+      "keyword": "omar",
+      "delta": 1
+    },
+    {
+      "keyword": "puzzling",
+      "delta": 1
+    },
+    {
+      "keyword": "deflection",
+      "delta": 1
+    },
+    {
+      "keyword": "turns",
+      "delta": 1
+    },
+    {
+      "keyword": "tables",
+      "delta": 1
+    },
+    {
+      "keyword": "admin",
+      "delta": 1
+    },
+    {
+      "keyword": "pressed",
+      "delta": 1
+    },
+    {
+      "keyword": "sealed",
+      "delta": 1
+    },
+    {
+      "keyword": "docs",
+      "delta": 1
+    },
+    {
+      "keyword": "fox",
+      "delta": 1
+    },
+    {
+      "keyword": "releases",
+      "delta": 1
+    },
+    {
+      "keyword": "arrested",
+      "delta": 1
+    },
+    {
+      "keyword": "beating",
+      "delta": 1
+    },
+    {
+      "keyword": "jiecai",
+      "delta": 1
+    },
+    {
+      "keyword": "oklahoma",
+      "delta": 1
+    },
+    {
+      "keyword": "brink",
+      "delta": 1
+    },
+    {
+      "keyword": "execution",
+      "delta": 1
+    },
+    {
+      "keyword": "back",
+      "delta": 1
+    },
+    {
+      "keyword": "pivotal",
+      "delta": 1
+    },
+    {
+      "keyword": "census",
+      "delta": 1
+    },
+    {
+      "keyword": "shows",
+      "delta": 1
+    },
+    {
+      "keyword": "lowest",
+      "delta": 1
+    },
+    {
+      "keyword": "migration",
+      "delta": 1
+    },
+    {
+      "keyword": "deportation",
+      "delta": 1
+    },
+    {
+      "keyword": "blitz",
+      "delta": 1
+    },
+    {
+      "keyword": "suspends",
+      "delta": 1
+    },
+    {
+      "keyword": "irreparable",
+      "delta": 1
+    },
+    {
+      "keyword": "harm",
+      "delta": 1
+    },
+    {
+      "keyword": "leader",
+      "delta": 1
+    },
+    {
+      "keyword": "vows",
+      "delta": 1
+    },
+    {
+      "keyword": "abolish",
+      "delta": 1
+    },
+    {
+      "keyword": "harmful",
+      "delta": 1
+    },
+    {
+      "keyword": "designs",
+      "delta": 1
+    },
+    {
+      "keyword": "adopts",
+      "delta": 1
+    },
+    {
+      "keyword": "targeting",
+      "delta": 1
+    },
+    {
+      "keyword": "crypto",
+      "delta": 1
+    },
+    {
+      "keyword": "safety",
+      "delta": 1
+    },
+    {
+      "keyword": "regulating",
+      "delta": 1
+    },
+    {
+      "keyword": "deliveries",
+      "delta": 1
+    },
+    {
+      "keyword": "sanjay",
+      "delta": 1
+    },
+    {
+      "keyword": "mehrotra",
+      "delta": 1
+    },
+    {
+      "keyword": "delivered",
+      "delta": 1
+    },
+    {
+      "keyword": "fantastic",
+      "delta": 1
+    },
+    {
+      "keyword": "shareholders",
+      "delta": 1
+    },
+    {
+      "keyword": "anyway",
+      "delta": 1
+    },
+    {
+      "keyword": "motley",
+      "delta": 1
+    },
+    {
+      "keyword": "fool",
+      "delta": 1
+    },
+    {
+      "keyword": "car",
+      "delta": 1
+    },
+    {
+      "keyword": "sales",
+      "delta": 1
+    },
+    {
+      "keyword": "until",
+      "delta": 1
+    },
+    {
+      "keyword": "signs",
+      "delta": 1
+    },
+    {
+      "keyword": "owner",
+      "delta": 1
+    },
+    {
+      "keyword": "pays",
+      "delta": 1
+    },
+    {
+      "keyword": "nearly",
+      "delta": 1
+    },
+    {
+      "keyword": "1bn",
+      "delta": 1
+    },
+    {
+      "keyword": "money",
+      "delta": 1
+    },
+    {
+      "keyword": "rolling",
+      "delta": 1
+    },
+    {
+      "keyword": "9to5google",
+      "delta": 1
+    },
+    {
+      "keyword": "restricts",
+      "delta": 1
+    },
+    {
+      "keyword": "results",
+      "delta": 1
+    },
+    {
+      "keyword": "logged-out",
+      "delta": 1
+    },
+    {
+      "keyword": "engadget",
+      "delta": 1
+    },
+    {
+      "keyword": "phones",
+      "delta": 1
+    },
+    {
+      "keyword": "bgr",
+      "delta": 1
+    },
+    {
+      "keyword": "won",
+      "delta": 1
+    },
+    {
+      "keyword": "late",
+      "delta": 1
+    },
+    {
+      "keyword": "twilight",
+      "delta": 1
+    },
+    {
+      "keyword": "generation",
+      "delta": 1
+    },
+    {
+      "keyword": "stars",
+      "delta": 1
+    },
+    {
+      "keyword": "magical",
+      "delta": 1
+    },
+    {
+      "keyword": "rebuilt",
+      "delta": 1
+    },
+    {
+      "keyword": "alum",
+      "delta": 1
+    },
+    {
+      "keyword": "whitney",
+      "delta": 1
+    },
+    {
+      "keyword": "purvis",
+      "delta": 1
+    },
+    {
+      "keyword": "learns",
+      "delta": 1
+    },
+    {
+      "keyword": "bars",
+      "delta": 1
+    },
+    {
+      "keyword": "20-year",
+      "delta": 1
+    },
+    {
+      "keyword": "prison",
+      "delta": 1
+    },
+    {
+      "keyword": "sentence",
+      "delta": 1
+    },
+    {
+      "keyword": "49ers",
+      "delta": 1
+    },
+    {
+      "keyword": "chargers",
+      "delta": 1
+    },
+    {
+      "keyword": "odds",
+      "delta": 1
+    },
+    {
+      "keyword": "thursday",
+      "delta": 1
+    },
+    {
+      "keyword": "props",
+      "delta": 1
+    },
+    {
+      "keyword": "inactives",
+      "delta": 1
+    },
+    {
+      "keyword": "action",
+      "delta": 1
+    },
+    {
+      "keyword": "network",
+      "delta": 1
+    },
+    {
+      "keyword": "rory",
+      "delta": 1
+    },
+    {
+      "keyword": "mcilroy",
+      "delta": 1
+    },
+    {
+      "keyword": "hits",
+      "delta": 1
+    },
+    {
+      "keyword": "unbelievable",
+      "delta": 1
+    },
+    {
+      "keyword": "150-yard",
+      "delta": 1
+    },
+    {
+      "keyword": "putter",
+      "delta": 1
+    },
+    {
+      "keyword": "shot",
+      "delta": 1
+    },
+    {
+      "keyword": "feet",
+      "delta": 1
+    },
+    {
+      "keyword": "hole",
+      "delta": 1
+    },
+    {
+      "keyword": "during",
+      "delta": 1
+    },
+    {
+      "keyword": "skills",
+      "delta": 1
+    },
+    {
+      "keyword": "challenge",
+      "delta": 1
+    },
+    {
+      "keyword": "bucs",
+      "delta": 1
+    },
+    {
+      "keyword": "viewing",
+      "delta": 1
+    },
+    {
+      "keyword": "absence",
+      "delta": 1
+    },
+    {
+      "keyword": "mental",
+      "delta": 1
+    },
+    {
+      "keyword": "health",
+      "delta": 1
+    },
+    {
+      "keyword": "situation",
+      "delta": 1
+    },
+    {
+      "keyword": "retirement",
+      "delta": 1
+    },
+    {
+      "keyword": "rumors",
+      "delta": 1
+    },
+    {
+      "keyword": "profootballrumors",
+      "delta": 1
+    },
+    {
+      "keyword": "cairo",
+      "delta": 1
+    },
+    {
+      "keyword": "chaos",
+      "delta": 1
+    },
+    {
+      "keyword": "cyber",
+      "delta": 1
+    },
+    {
+      "keyword": "here",
+      "delta": 1
+    },
+    {
+      "keyword": "tool",
+      "delta": 1
+    },
+    {
+      "keyword": "supercharging",
+      "delta": 1
+    },
+    {
+      "keyword": "hacking",
+      "delta": 1
+    },
+    {
+      "keyword": "tragedy",
+      "delta": 1
+    },
+    {
+      "keyword": "moderator",
+      "delta": 1
+    },
+    {
+      "keyword": "versus",
+      "delta": 1
+    },
+    {
+      "keyword": "walmart",
+      "delta": 1
+    },
+    {
+      "keyword": "faster",
+      "delta": 1
+    },
+    {
+      "keyword": "still",
+      "delta": 1
+    },
+    {
+      "keyword": "mind",
+      "delta": 1
+    },
+    {
+      "keyword": "recount",
+      "delta": 1
+    },
+    {
+      "keyword": "horror",
+      "delta": 1
+    },
+    {
+      "keyword": "communal",
+      "delta": 1
+    },
+    {
+      "keyword": "onslaught",
+      "delta": 1
+    },
+    {
+      "keyword": "come",
+      "delta": 1
+    },
+    {
+      "keyword": "marines",
+      "delta": 1
+    },
+    {
+      "keyword": "daniel",
+      "delta": 1
+    },
+    {
+      "keyword": "duggan",
+      "delta": 1
+    },
+    {
+      "keyword": "accused",
+      "delta": 1
+    },
+    {
+      "keyword": "profound",
+      "delta": 1
+    },
+    {
+      "keyword": "betrayal",
+      "delta": 1
+    },
+    {
+      "keyword": "reasonable",
+      "delta": 1
+    },
+    {
+      "keyword": "basis",
+      "delta": 1
+    },
+    {
+      "keyword": "suggest",
+      "delta": 1
+    },
+    {
+      "keyword": "intelligence",
+      "delta": 1
+    },
+    {
+      "keyword": "failings",
+      "delta": 1
+    },
+    {
+      "keyword": "bondi",
+      "delta": 1
+    },
+    {
+      "keyword": "beach",
+      "delta": 1
+    },
+    {
+      "keyword": "terror",
+      "delta": 1
+    },
+    {
+      "keyword": "royal",
+      "delta": 1
+    },
+    {
+      "keyword": "commission",
+      "delta": 1
+    },
+    {
+      "keyword": "finds",
+      "delta": 1
+    },
+    {
+      "keyword": "coles",
+      "delta": 1
+    },
+    {
+      "keyword": "grocery",
+      "delta": 1
+    },
+    {
+      "keyword": "shopping",
+      "delta": 1
+    },
+    {
+      "keyword": "done",
+      "delta": 1
+    },
+    {
+      "keyword": "monday",
+      "delta": 1
+    },
+    {
+      "keyword": "fears",
+      "delta": 1
+    },
+    {
+      "keyword": "already",
+      "delta": 1
+    },
+    {
+      "keyword": "stretched",
+      "delta": 1
+    },
+    {
+      "keyword": "supply",
+      "delta": 1
+    },
+    {
+      "keyword": "lines",
+      "delta": 1
+    },
+    {
+      "keyword": "iranian",
+      "delta": 1
+    },
+    {
+      "keyword": "men",
+      "delta": 1
+    },
+    {
+      "keyword": "jailed",
+      "delta": 1
+    },
+    {
+      "keyword": "spying",
+      "delta": 1
+    },
+    {
+      "keyword": "uk-based",
+      "delta": 1
+    },
+    {
+      "keyword": "journalists",
+      "delta": 1
+    },
+    {
+      "keyword": "epstein",
       "delta": -1
     },
     {
-      "keyword": "reuters",
+      "keyword": "says",
       "delta": -1
     },
     {
-      "keyword": "china",
+      "keyword": "senate",
       "delta": -1
     },
     {
-      "keyword": "sara",
+      "keyword": "war",
       "delta": -1
     },
     {
-      "keyword": "duterte",
+      "keyword": "part",
       "delta": -1
     },
     {
-      "keyword": "russia",
+      "keyword": "congress",
+      "delta": -1
+    },
+    {
+      "keyword": "veto",
+      "delta": -1
+    },
+    {
+      "keyword": "killing",
+      "delta": -1
+    },
+    {
+      "keyword": "release",
+      "delta": -1
+    },
+    {
+      "keyword": "revenue",
+      "delta": -1
+    },
+    {
+      "keyword": "above",
+      "delta": -1
+    },
+    {
+      "keyword": "settlement",
+      "delta": -1
+    },
+    {
+      "keyword": "stock",
+      "delta": -1
+    },
+    {
+      "keyword": "football",
+      "delta": -1
+    },
+    {
+      "keyword": "sports",
+      "delta": -1
+    },
+    {
+      "keyword": "overrides",
+      "delta": -1
+    },
+    {
+      "keyword": "ukraine",
+      "delta": -1
+    },
+    {
+      "keyword": "find",
+      "delta": -1
+    },
+    {
+      "keyword": "nano",
+      "delta": -1
+    },
+    {
+      "keyword": "model",
+      "delta": -1
+    },
+    {
+      "keyword": "estimates",
+      "delta": -1
+    },
+    {
+      "keyword": "local",
+      "delta": -1
+    },
+    {
+      "keyword": "cloud",
+      "delta": -1
+    },
+    {
+      "keyword": "backlash",
+      "delta": -1
+    },
+    {
+      "keyword": "allegations",
+      "delta": -1
+    },
+    {
+      "keyword": "meta",
       "delta": -1
     },
     {
@@ -12701,11 +12537,51 @@
       "delta": -1
     },
     {
-      "keyword": "agents",
+      "keyword": "best",
       "delta": -1
     },
     {
-      "keyword": "huang",
+      "keyword": "almost",
+      "delta": -1
+    },
+    {
+      "keyword": "nyc",
+      "delta": -1
+    },
+    {
+      "keyword": "national",
+      "delta": -1
+    },
+    {
+      "keyword": "elected",
+      "delta": -1
+    },
+    {
+      "keyword": "chinese",
+      "delta": -1
+    },
+    {
+      "keyword": "android",
+      "delta": -1
+    },
+    {
+      "keyword": "tech",
+      "delta": -1
+    },
+    {
+      "keyword": "nfl",
+      "delta": -1
+    },
+    {
+      "keyword": "com",
+      "delta": -1
+    },
+    {
+      "keyword": "becomes",
+      "delta": -1
+    },
+    {
+      "keyword": "commerce",
       "delta": -1
     },
     {
@@ -12713,7 +12589,35 @@
       "delta": -1
     },
     {
-      "keyword": "times",
+      "keyword": "five",
+      "delta": -1
+    },
+    {
+      "keyword": "young",
+      "delta": -1
+    },
+    {
+      "keyword": "zelensky",
+      "delta": -1
+    },
+    {
+      "keyword": "9bn",
+      "delta": -1
+    },
+    {
+      "keyword": "face",
+      "delta": -1
+    },
+    {
+      "keyword": "analysis",
+      "delta": -1
+    },
+    {
+      "keyword": "overwhelmingly",
+      "delta": -1
+    },
+    {
+      "keyword": "second",
       "delta": -1
     },
     {
@@ -12721,23 +12625,27 @@
       "delta": -1
     },
     {
-      "keyword": "one",
+      "keyword": "taking",
       "delta": -1
     },
     {
-      "keyword": "states",
+      "keyword": "senators",
       "delta": -1
     },
     {
-      "keyword": "see",
+      "keyword": "ambassador",
       "delta": -1
     },
     {
-      "keyword": "philippine",
+      "keyword": "has",
       "delta": -1
     },
     {
-      "keyword": "report",
+      "keyword": "high",
+      "delta": -1
+    },
+    {
+      "keyword": "music",
       "delta": -1
     },
     {
@@ -12745,315 +12653,87 @@
       "delta": -1
     },
     {
-      "keyword": "free",
+      "keyword": "caught",
       "delta": -1
     },
     {
-      "keyword": "1password",
+      "keyword": "kills",
       "delta": -1
     },
     {
-      "keyword": "conjectures",
+      "keyword": "jacky",
       "delta": -1
     },
     {
-      "keyword": "c-22",
+      "keyword": "justin",
       "delta": -1
     },
     {
-      "keyword": "block",
+      "keyword": "file",
       "delta": -1
     },
     {
-      "keyword": "across",
-      "delta": -1
-    },
-    {
-      "keyword": "lets",
-      "delta": -1
-    },
-    {
-      "keyword": "data",
-      "delta": -1
-    },
-    {
-      "keyword": "using",
-      "delta": -1
-    },
-    {
-      "keyword": "information",
-      "delta": -1
-    },
-    {
-      "keyword": "anthropic",
-      "delta": -1
-    },
-    {
-      "keyword": "npr",
-      "delta": -1
-    },
-    {
-      "keyword": "olivia",
-      "delta": -1
-    },
-    {
-      "keyword": "plan",
-      "delta": -1
-    },
-    {
-      "keyword": "record",
-      "delta": -1
-    },
-    {
-      "keyword": "iran",
-      "delta": -1
-    },
-    {
-      "keyword": "attacks",
-      "delta": -1
-    },
-    {
-      "keyword": "media",
-      "delta": -1
-    },
-    {
-      "keyword": "plans",
-      "delta": -1
-    },
-    {
-      "keyword": "fund",
-      "delta": -1
-    },
-    {
-      "keyword": "saying",
-      "delta": -1
-    },
-    {
-      "keyword": "off",
-      "delta": -1
-    },
-    {
-      "keyword": "charges",
-      "delta": -1
-    },
-    {
-      "keyword": "trade",
-      "delta": -1
-    },
-    {
-      "keyword": "bbc",
-      "delta": -1
-    },
-    {
-      "keyword": "give",
-      "delta": -1
-    },
-    {
-      "keyword": "between",
-      "delta": -1
-    },
-    {
-      "keyword": "years",
-      "delta": -1
-    },
-    {
-      "keyword": "slows",
-      "delta": -1
-    },
-    {
-      "keyword": "washington",
-      "delta": -1
-    },
-    {
-      "keyword": "declines",
-      "delta": -1
-    },
-    {
-      "keyword": "athletes",
-      "delta": -1
-    },
-    {
-      "keyword": "maduro",
-      "delta": -1
-    },
-    {
-      "keyword": "immunity",
-      "delta": -1
-    },
-    {
-      "keyword": "begin",
-      "delta": -1
-    },
-    {
-      "keyword": "her",
-      "delta": -1
-    },
-    {
-      "keyword": "have",
-      "delta": -1
-    },
-    {
-      "keyword": "win",
-      "delta": -1
-    },
-    {
-      "keyword": "store",
-      "delta": -1
-    },
-    {
-      "keyword": "sanctions",
-      "delta": -1
-    },
-    {
-      "keyword": "package",
-      "delta": -1
-    },
-    {
-      "keyword": "visits",
-      "delta": -1
-    },
-    {
-      "keyword": "conviction",
-      "delta": -1
-    },
-    {
-      "keyword": "three",
-      "delta": -1
-    },
-    {
-      "keyword": "pretti",
-      "delta": -1
-    },
-    {
-      "keyword": "scott",
-      "delta": -1
-    },
-    {
-      "keyword": "shooting",
-      "delta": -1
-    },
-    {
-      "keyword": "miss",
-      "delta": -1
-    },
-    {
-      "keyword": "holmes",
-      "delta": -1
-    },
-    {
-      "keyword": "six",
-      "delta": -1
-    },
-    {
-      "keyword": "alan",
-      "delta": -1
-    },
-    {
-      "keyword": "series",
+      "keyword": "its",
       "delta": -2
     },
     {
-      "keyword": "york",
+      "keyword": "nvidia",
       "delta": -2
     },
     {
-      "keyword": "google",
+      "keyword": "first",
       "delta": -2
     },
     {
-      "keyword": "commerce",
+      "keyword": "amid",
       "delta": -2
     },
     {
-      "keyword": "tech",
+      "keyword": "israel",
       "delta": -2
     },
     {
-      "keyword": "before",
+      "keyword": "live",
       "delta": -2
     },
     {
-      "keyword": "doctor",
+      "keyword": "flash",
       "delta": -2
     },
     {
-      "keyword": "senators",
+      "keyword": "video",
       "delta": -2
     },
     {
-      "keyword": "list",
+      "keyword": "muse",
       "delta": -2
     },
     {
-      "keyword": "bloomberg",
+      "keyword": "scandal",
       "delta": -2
     },
     {
-      "keyword": "number",
+      "keyword": "features",
       "delta": -2
     },
     {
-      "keyword": "100m",
+      "keyword": "hit",
       "delta": -2
     },
     {
-      "keyword": "techcrunch",
+      "keyword": "passes",
       "delta": -2
     },
     {
-      "keyword": "court",
-      "delta": -2
-    },
-    {
-      "keyword": "threat",
-      "delta": -2
-    },
-    {
-      "keyword": "now",
-      "delta": -2
-    },
-    {
-      "keyword": "sharply",
-      "delta": -2
-    },
-    {
-      "keyword": "led",
-      "delta": -2
-    },
-    {
-      "keyword": "president",
-      "delta": -2
-    },
-    {
-      "keyword": "energy",
-      "delta": -2
-    },
-    {
-      "keyword": "death",
-      "delta": -2
-    },
-    {
-      "keyword": "lutnick",
+      "keyword": "mistral",
       "delta": -3
     },
     {
-      "keyword": "growth",
+      "keyword": "models",
       "delta": -3
     },
     {
-      "keyword": "own",
-      "delta": -3
-    },
-    {
-      "keyword": "has",
-      "delta": -4
-    },
-    {
-      "keyword": "howard",
-      "delta": -4
-    },
-    {
-      "keyword": "says",
+      "keyword": "trump",
       "delta": -5
     }
   ]
