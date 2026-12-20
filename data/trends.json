@@ -1,24 +1,48 @@
 {
-  "generated_at": "2026-12-20T06:15:02.386953Z",
+  "generated_at": "2026-12-20T13:16:02.805259Z",
   "sources": {
     "google_trends": [],
     "reddit": [],
     "tech": [
       {
+        "title": "Block Anthropic traffic from your websites",
+        "url": "https://github.com/LEXUGE/robotic"
+      },
+      {
+        "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+        "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+      },
+      {
+        "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+        "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+      },
+      {
+        "title": "40C3 – Schedule Calendar",
+        "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+      },
+      {
+        "title": "Google confirms sign-in requirement for extensive search results",
+        "url": "https://www.androidauthority.com/google-search-account-comment-3747661/"
+      },
+      {
+        "title": "Show HN: A web browser for going down rabbit holes",
+        "url": "https://news.ycombinator.com/item?id=50975131"
+      },
+      {
+        "title": "Can Archives Remain Open in the Age of AI?",
+        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/"
+      },
+      {
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers"
+      },
+      {
         "title": "AMD's Venice SoC: Navigating the Data Canals",
         "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
       },
       {
-        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-        "url": "https://compute.cheap/models/deepseek-v4-1-flash"
-      },
-      {
         "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
         "url": "https://github.com/gianklug/esp-dect"
-      },
-      {
-        "title": "Claudnt: A chatbot that refuses every request",
-        "url": "https://www.daniellitt.com/research-preview/"
       },
       {
         "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
@@ -29,20 +53,8 @@
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
       },
       {
-        "title": "SSHush – a policy-aware SSH agent",
-        "url": "https://sshu.sh/"
-      },
-      {
-        "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-        "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
-      },
-      {
         "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
         "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
-      },
-      {
-        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-        "url": "https://news.ycombinator.com/item?id=50968901"
       },
       {
         "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
@@ -51,10 +63,6 @@
       {
         "title": "Brilliant computer chip Diné weaving",
         "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
-      },
-      {
-        "title": "Precision Clock XL",
-        "url": "https://mitxela.com/projects/precision_clock_xl"
       },
       {
         "title": "MIT + NO CLAUDE License (MITNC-1.0)",
@@ -77,12 +85,32 @@
         "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
       },
       {
-        "title": "Digital Watercolors Postcards",
-        "url": "https://postcards.olup.me/windward-point"
+        "title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+        "url": "https://www.techmeme.com/261220/p10#a261220p10"
       },
       {
-        "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-        "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133"
+        "title": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)",
+        "url": "https://www.techmeme.com/261220/p9#a261220p9"
+      },
+      {
+        "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+        "url": "https://www.techmeme.com/261220/p8#a261220p8"
+      },
+      {
+        "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+        "url": "https://www.techmeme.com/261220/p7#a261220p7"
+      },
+      {
+        "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+        "url": "https://www.techmeme.com/261220/p6#a261220p6"
+      },
+      {
+        "title": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
+        "url": "https://www.techmeme.com/261220/p5#a261220p5"
+      },
+      {
+        "title": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)",
+        "url": "https://www.techmeme.com/261220/p4#a261220p4"
       },
       {
         "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech)",
@@ -115,159 +143,131 @@
       {
         "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
         "url": "https://www.techmeme.com/261219/p13#a261219p13"
-      },
-      {
-        "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
-        "url": "https://www.techmeme.com/261219/p12#a261219p12"
-      },
-      {
-        "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
-        "url": "https://www.techmeme.com/261219/p11#a261219p11"
-      },
-      {
-        "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
-        "url": "https://www.techmeme.com/261219/p10#a261219p10"
-      },
-      {
-        "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
-        "url": "https://www.techmeme.com/261219/p9#a261219p9"
-      },
-      {
-        "title": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)",
-        "url": "https://www.techmeme.com/261219/p8#a261219p8"
-      },
-      {
-        "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
-        "url": "https://www.techmeme.com/261219/p7#a261219p7"
-      },
-      {
-        "title": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M (Josh Scott/BetaKit)",
-        "url": "https://www.techmeme.com/261219/p6#a261219p6"
       }
     ],
     "major_outlets": [
       {
-        "title": "Thousands join Israel’s biggest protest yet against new government - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm8yWkVOd2RUcFNyOV9OSGpUN2hNMjNwUzJCYXEzUzF2WGk3ZUpxYlZqbU5aV2tpWGVuZS1WMldyT1l6RVNKVDBEb1RXZ3NuTnBXTUg2d25TVEFNS3JaWXcxMVkzb1lXYUVrNDhwTmJMUjdwQXFta2NJZHN4dzRzM2ZXUzBQY2swRDZzcU5obi1McHRhYTNFal9CXy1qVFdYYjgxZmM1U0RlYTTSAbABQVVfeXFMT1AzMFNuVUpuVVE5aU1lX3NubndwN1NlZE1oc3paUTJIOTE3cU80bXloU1ZOUjgxbmVQeVY3MHVPYXE2enVqMjJpbndoYlVfa1Q2dFJrcTVfUDNmQUY5a0dLQ3oyaEEtSExwemhGYXZ4QmZ4RXV2WHJUdzJkZWtyU013UHlCUjVpOVJnWC1MY1Z6enJXMjFWOHJPRVpKODUxd0hwTWVmWHA3SW1JQmJPRks?oc=5"
+        "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
       },
       {
         "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention - The Guardian",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjVjMnRhckh5V0dCQzQ0d2ZMNlhZQVdkal91eFUwS3dHSERoV1lxSTdJTjNiX2pHR1RRN1doWWhFZWZleGRCZTJLaUVadUtZTFdFczh3Q2llLXpqMmh5X3dwRWtvcnp5ZUc1VzdrTHMwOVo4MFN3MEVOdnl4RlVVTUdIUWZVVEdT?oc=5"
       },
       {
-        "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5"
+        "title": "4 million Americans have no vote in Congress. Who represents them? - NPR",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5"
       },
       {
-        "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept. - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2xtOWpKekNWbFhKcGVGXzNhZ0V2a3dPMzdMTVV4dVJ6TGdWcDRVVFB0VlFMejhMSjM0eGFHYU5QVC1jbS1falNiX0xCUmlaT3RNX0hncTdqNnkzT1ZBTXFteUdvcWF1OHZYRzhzUDk4emxEbm16WkNVSnhzUktGVVpmNGtDNGJmamZTMzVR?oc=5"
+        "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5"
       },
       {
-        "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5"
+        "title": "Huge storm threatening Christmas travel on US East Coast: What to know - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5"
       },
       {
-        "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMFVLdmR5R2VENmVSejZhSEo2MTRrTU1qa2RncmJ1MjhucnRBcTNFMzB5Y3VmOFNQZUI4MGZmVVhNYmhBY0dVenBpb1BnYWk3NHR1SE1JMnNpR01uTmdDN0hWbGVDS21PZHRvc05tSG10MjZIclI4UW8temllbVRkUGVkYU42dDlTallySF9USF95VUIzRS1fUGVR?oc=5"
+        "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know - NPR",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0ZBWXNkci1KUy16dTFELUxXRndzSWJsZlBrWnhIQ2ZTU0V0d0RSZEdYQjZHeU1XNTBxYXdoWnVaYk5MWFhVaWxJc2c3UjBlTmIyT3BiVkU0bzNOejdadV85VkhPVWZ6ZWdFS015S29RS1hMdE1BVG5NeUhOSjhCcG16Rl8?oc=5"
       },
       {
-        "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlY2WGFRLU5VRmpCc08tNlZZQVphUkJzZ3cwMklVbXlIRjFOS2l6WDdvNmhXMFZXTWYtdThMLTZiTEFGWWxsQXNlMmttTmt2MjdwS3VfLXk4Y2d2bW16VmZEaGhwVVpKRnZYYm4xVVF3Z2ZpeE9waXlzNGk4bVFzNXJDbEhrTHJCSXdJNm1SS0o2cWNnam90Mklob09mMDZlb1VPTFZvd2VnV1VZRzIxcE1zZHNBdw?oc=5"
+        "title": "US strike on alleged drug boat kills four people in Caribbean - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5"
       },
       {
-        "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean, Pentagon says - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVdSTzhCMTg5MkpyWGVqMkhRb21GeWdFNXdxZTZKWkNXUFZYY1pGTTVwdk1GUGV1eFBEa19iNVhkd3ZHR2ZOeTNhZFl0bi1XeWNCSGpSellEREVKUUhuVTEzNTJ6a1FUQ2xBamZJZ3pUV25qcjBRV2lRcENzcTFsdndTNXFrby1Wd0c2dlM0UQ?oc=5"
+        "title": "4 charged in deadly campsite shooting of Florida State student - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGFWMnZqUFhrNm1rRWlrR1BDdEl4Nzg2Yy14RWY0OXdOLVZxWGY4Vk42YV9zcG54VFNUcEE3NUdHTTRyWVFyTTFuNnFhd2EzdnZCS1NWUmZfQlpreEVKU2puUE5DVUctTmZTaWxBRWd0b0pPaFR0czM1blR4azVMc3ZmdnBLTm41dEl0eXIzRmZ6QllwVnJrcW9EbWk0SDlnVk5hTQ?oc=5"
       },
       {
-        "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands - NPR",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaa1lCdGpIZDdhZGhWWHZ4djROZTdSeHFkb0tfQzlxQXRxb3Y5WGxJYnI3QVE3cUc1dU1iSm1ta01WeW9DM3VTbnQ4WDV4V28tZDhaS21FRVU1bWJvOGQ5ZEdZU09jVzJMSzQ3elBrV2pNVnNwd1dtT1dKaTVUQQ?oc=5"
+        "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYlpDSk9ab1FQd3BrQ1VoV0tGZFRKcHZsRExJTHhKUEw2UnhNU2NVM2VWcDM2SGVsaFR4SEV3X1VxM3FtWWl6NlVUcXB6Zm1mZU50dFdDVEF6T2pVcjdyQktHTGp1U0VNQlJZODZCaENubWRWVDBxYV9EMHkzWmt3ZQ?oc=5"
       },
       {
-        "title": "Trump officials approve $6B arms sale to Israel over Democratic objections - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5"
+        "title": "Why Alex Pretti’s Killer’s Case Could Be Decided by the Supreme Court - Slate",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FWc3N6NXRQYTlCU2ZURVN4NVU4V0ZzZVBIV1ZFcjJlZnp0b0JFNm44MXVUMlNsNk1WZmRka3hDbzl6QXVlaGJ0eWFjSmsySm1WR21TX252RUNPQWRTaFJpOXRkcW94cENwcUt1ZVBZRExyMVVxMGZhTmFWcDkzN21DZkFOb2ZvS0FzeklDamxBcnF2RlpGZw?oc=5"
       },
       {
-        "title": "Jordan to execute three men for deadly church attack, state media say - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5"
+        "title": "Serbia seeks international help investigating factory blast amid reports of Russian involvement - CNN",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5"
       },
       {
-        "title": "France deploys 70,000 police to stanch protests over high costs - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5"
+        "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0dJX3d3NDRLb09PRkprMXQtUVB3Y2paOTByVWlJdTNDaU5kdzEyTnIwZ1MxaXpxcjkxR1RqTWUyaVlxSkpBMUoyMXhQN000azZCbG5iZ0NMeG5PSHJWRFh5cXhuQnJFa1RoVjdfVDdWZG11alJ6V2JRTzg5Z09lX0g1Umgzazdz?oc=5"
       },
       {
-        "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The Seattle Times",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUTMtWFU5OF9pVzdMcTFlc3dzN2NBRUx0Z2xCYVV3Y2V4c2N4TlBleUY3LWFQME1Ea1pIYVBIMk81TWRJR3VJVWFtOUdWMXR0R0gtNklWN1N0SGk5elU0ODdzYjVlRHhOaTRKcVE3MFhfazJ1VEJFc2F5NVZRRzVGT05CZ2I0Q0xqSkZzOFNZbVE5bURJWlhkc1FwclBWWHNYOTU0U2pMTnVnZThPY0xSWHFDY1FsUQ?oc=5"
+        "title": "Hezbollah stages massive Beirut rally, supporters call Lebanese PM a 'Zionist' | Live - Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pYnlodkpQVTRSWTJMMF9hNzlySFE2ZmxNeEs5bmcteUZWYllsTTRaQktrQm9jVTZERFpPV1pnT3JTcXZjQjFCWERaX3Q5X1dtcTE1NXR3?oc=5"
       },
       {
-        "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation - AP News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEF0ZV9tci13T1RwQ0ZwbGlPMUhrU2d3eGk2bnk5aWhrYW5GMkpzLV9VdG1POVJXV1BaMFlPUkNiSU1LN3BQdkFFcGhTbVNibG83U1lxSFZZX1RTZW5HLXpfMTk2eXZxYUtGNDUtaGlfVG1Ed2lwZWpDZWluTDhBU2szaGJHRnZBNjhzTEYwUk01VEt5YU1kLVp2ZEg0NFNUNDdCZDA0bG9sM2pjdDh6SkstX29WVDh6bHVxOVln?oc=5"
+        "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiU3FiQmoxVHlYamtpRDlnMmpPa3puMUFEVkZ3UHh5elhhazFJT09tSEpjYkEtTVpQR1hOazk2dmtTZS1BbTNibDhPZWQwNXVzZ3NoRm5KczhEVW1CSnNJdUZBc3NRaXpvRGE2dkQyMnVhd29qZDhSclQxaw?oc=5"
       },
       {
-        "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday - WRAL",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzVFYnk4bUFHSGdNQ1BDTFV4Y2hsY2ZfY0IyeUtpRE9YXzhOOXpDem9mS0ozRXVSYmZEU3N0a1BrVEl6LXJlcDNndEhDdklwR2xxQVNRQ0h2UnVOS0NMVmMwQkxXZkJQT25tZzRobnZtWF9ETGhJclNJQmxwOWpWTjJJOE16NGhPaWhNM3QyNlk?oc=5"
-      },
-      {
-        "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement - MS NOW",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5"
-      },
-      {
-        "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order - NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVFyOXhHM0ZiN2F5XzAtNHZvQVM3RjV0THBhVHVEcHVpQk8ySzJBUGY5ajFScjkzR1UyMkxjTXVIdWt5QzNmd3BLa3hXUTFTbGVCaUNzaU8tT09KWjVjekt4elJsekFNdE9ELUFoUHM1alF4UXJtQVlMbFNmQ1RjcnRST2Jld0JvdmfSAY8BQVVfeXFMTlFSNmpmcm5USkpVaVRWa0ZEUnNkdjBDdXdOWE90QVhSdTZCSjVsVzAxd0dnYlQxaWR0Q2VoWU5sbWdRUjRocnlWd0VRSFl5aWpMTV9rNDZyOEtCbXZuQU5UeFZBcXNIODFCQzZIQ1Fqd3dwNS1rTXlZWWgzTkJDdE5uWWxxdkZDamp2Qk9PbWs?oc=5"
+        "title": "What to know about Trump Accounts — and its $1,000 gift - NPR",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2I3NS05RjFhd3JOV05LbE5ISWIzc04xVmxMYjlTNEZRakpvdFZvNGV5OFF2YWJoUGFMa0xqbDBWeEE0X1V1ZUhva0EzLUw2bG9EcndSU2F5VTFKdjc1SjJYeWdJZjBoY0l5QkotaVI3UGxFYzNFamlLZDRhXzhLNzA1R0lncWF1TG5SendwWjA4UXRjYUNJWVdXdUl5dw?oc=5"
       },
       {
         "title": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027 (SPY) - Seeking Alpha",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHEwY2RrNGdPcUE4ZU1UOEZjVzJmNTIwWDRCSHRsaHRGUWpCbldmWWRKek53Y2d0MFNMVmVqZmpXeVR3VWRBM2QxSllHcENvN1FRV3ptZ0VfcWstRFJ3dHNOSTEwRzA0ODdBSFllQUFGTWdUd0wyaTNZOHhNUzNPMldhU1Y5MkRFZG1fRWVoZUxieGIwOU9HOWxvd0w4SEk2UU9aT0lHcWJjWmFiV0U3MDVCeUlNYmJ0WHJ6OTdB?oc=5"
       },
       {
-        "title": "Christmas Countdown 19 – Wallpapers from Astartes II - Warhammer Community",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDFhcG5BSU1fUjd4WGZkX1VLLU5uNlJuTjB4Yi1CRzY5cy1LM05VemNPcmtRYVg5Wmp4RDBBRFRlckVZYkVWWUdQVGVPTDdxal95REtZTnJfNkMtUXMxTlpDQUZOLUF6NE1NTG16dkRidWhNeHNaM1dLbzJJc1lJa29VSlhIZWxGZWstdmdLdGh3emMtVzJuc1pQem5PSERmWHhycEZfZktMQ2YyLVdkWA?oc=5"
+        "title": "iPhone owners can claim up to $95 by Monday in the Apple smartphone settlement - Yahoo Tech",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMEZYY2gtNGd2bkx5d05rRFRnQmZ6VE1IOC1vUWNYbGo2Ni1XWC1hS0RmNUJJRERBalFXWUxLLTI5X2drYzUyRU83TWFsMDI3dXZFUF93bG40MFRRb1VYYjQ5a0p2a2JlUXhZVnhFeTRsUlVZSEZEcks5eDFsUFlpQ2xUcmNJMGlHQWxaWlh6UFY3OGxyYlVlb1B3dmNSR2VlQV9MTHFqcGpvTkRRSDBoNFVoVzFaYUV1YlBSTzZBbUhla3U0ZzQ3QTlhWTRpV1BTS0VsR2NNeFpSMVBU?oc=5"
       },
       {
-        "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdk95MXpWN29fTUNmenBQWl9tSXdnWUdLbzYwMTZEdlhHRkpSMW1DWVlZUTZEcmRUdUpYbmtfbFBNSDU0VWpFS3ZBdHg0aG93QjR5RWpNTFBJaXg5OEc0SVA3QTNqZDJ2S2ZMSDRCUjd1WTJjUGtxRXRuOXdTbVdoclJseHNFU0VQTUZBdDI2MVFpSm12cmVqaTJPY0VGbG8?oc=5"
+        "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday - WRAL",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzVFYnk4bUFHSGdNQ1BDTFV4Y2hsY2ZfY0IyeUtpRE9YXzhOOXpDem9mS0ozRXVSYmZEU3N0a1BrVEl6LXJlcDNndEhDdklwR2xxQVNRQ0h2UnVOS0NMVmMwQkxXZkJQT25tZzRobnZtWF9ETGhJclNJQmxwOWpWTjJJOE16NGhPaWhNM3QyNlk?oc=5"
       },
       {
-        "title": "GTA 6 Online Year-End Bet Sits at 1% as 77% of Market Volume Lands in 24 Hours - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWdFMXRsOG9tWWM1YzVyM3RsMzdYbnJ0QTB4LU9JYnU3d3F5VDEtT2pqdldTU0xSaXg5dDZWNkhMUDZ6RW9lalEwQU5BdkR5ZWFGV3JyempYSnV3LTRjRkJjOVluREVoYXYtbVVmeXZEQkxZcUlDa1hJNGhSbDVmcGs4c1pNdFhPTVJEcllR?oc=5"
+        "title": "The security nightmare hiding inside OpenAI's Skydive - Axios",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5"
       },
       {
-        "title": "James Bond Will Return In a ‘007 First Light’ Sequel - Gizmodo",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZm95YUZSZXZqWXIyT2l6bFoyTEZyeEVRQkQxZU04R1NTaU1pUXZEaVJTUmpXLXVndEN2eHlNZU9rRDlJd3ZWS0VlaHRpRWNwaWhwSXJUcldlZzZGLTZCcWtMVng1Q1R3RW1NTHFSaEtGQ21zWmR5aWhDSlVQTzZnaXdXZ1lvakdK?oc=5"
+        "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More - MacRumors",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uQXBQMVZlVXZHRlk2dXZfcjJYMVlZZHc0LU1WR29sd05rTHE1M3o0M3duNTFMMVVqcXczNDFURlB0NGR2Y1Y0U1JfakNIY050aTA5NkVlYzFHZFZqc29SN2duVFNfcEQwYVQxRVhZUDNSYk5mWnc?oc=5"
+      },
+      {
+        "title": "Apple is building Siri AI agents to run on your device - 9to5Mac",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRnd6cWFtRHN6YTNEWUlOR2taZW5TTHZCa29kd2djeVJPdEdxUmY5WUdxSmRyNUxmRkhnMVdxVU1fT0lFZXhKbXl1dDg0eDZ5RjAtYnQ5TlRCem9xRFNsXzk5bm83cm5VZS1Cb1RZZw?oc=5"
+      },
+      {
+        "title": "Galaxy S27 Ultra Release Date: Samsung’s Price Problem Gets Worse - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUtWQklaYm5ZOU1WYjdZVUxsZm5ZcUoxR0R3QXdhNFJNa25NZ3BtRHpiWmUzYmx1QzJXa3BvbGpPUmlxaTQxY29YdUJTcFM0R0VWRmRmUTVCVnVxMFg1V1A0ZGxLbDdRNWhuSUlHV2pFTzhNZVdnVUFqWEpva0tVaEVtQVp4MEhaQ0VuSUNQdHBmQ0p4bE1YdTA0WDRZeUtuakI5dzJHak9VY1hzcUdudUVyVW9kTWJTLXc?oc=5"
+      },
+      {
+        "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’ - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5"
       },
       {
         "title": "EARLY WEEKEND ESTIMATES: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track to $377M, DUNE: PART THREE to $79M Debuts - Boxoffice Pro",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWkRzUjhZSy1IYWFlN0ltTl9nekJXZk5aNjlIaU01SGpMdjE3Wlp4TlhCZzI5bFp2WF9tX3ZobzBJc1R2dFZwN3lfVEF3SkE5UmI2LWZFZWNyamNzSGpiU3dOYm11VVNSeFFXc1ZhQ1A2UnZvT0Z3M1REUmdjd2VvUElIM1JUb2RlckVPNWgwOE9Rc19lazN1UDd5ZENZeDlGOHpjRE5oclNyWHY0b0pWOHRLVDV0Y1lSYS0zRU1sQWVNcVZqWTdFaGVfdHFjd2llS2thM0dfQ3hvM0FvYlFWOXNRdTkycHV3SS1WUHBuREFFZFo2NmdteUln?oc=5"
       },
       {
-        "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV1JBWEtrb2VFZkFidWV3a1A5MVptaWo1UkRwRE44ZldGVWJoNTRDczBKTEp5YnUzeU5NSkJGNmNFV0xudm16dXFjc3ZJSTVaYkJWSnNvSk5GcFgyWWVZSzlGeVZtZTRyV1BUN2cyNnhRRGJOeUluWFBuVUczUHpZQXQybw?oc=5"
+        "title": "Horoscope for Sunday, December 20, 2026 - Chicago Sun-Times",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXdTZUhYSW85dE5EcXhkS1lNbmhKZXlyX2hyWl9RTkltM2t3Xzc5VUlNUy1hbmFJRVRzdEZubi1PS1c0X2NpczB5ZmlMbDJnaUZlTDNmbm1rUkUyQ3Q1dWMwRXhyalJOMzFYcFBfZjV6MXBWcVctZS0xa2ZUVkhBdjQ1UnVCWGVoMHhZZGpEWnVxYklIclE?oc=5"
       },
       {
-        "title": "'SNL' reveals host, musical guest ahead of Christmas show. Guess who? - USA Today",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFNXdXF2SEtWRlJCd2VfMHVPNkhNQlRZRFNwelZGdlo4LUFMd25VdnB0cF9fUTMzY3NUOVh2X1pxaHlrMUFZRDJDUE1RVFk0Q2JjVUs2Mk44UXJoMVZGRXhqS3NsT1BMVk5pNFROSWMtUDJrUlFKUFdHRHlfNG1BOG9oV0xwUlVSaGFBLTU3WkdJM21XeGZtX1hiWHl0UW5acFdTdWRINHdUaFpRT1NWcWxMLTF1UGRGZlpkOHJqejBid3NsMWI3WXZnc3NNZw?oc=5"
+        "title": "Emilie Kiser Gives Birth, Welcomes Baby No. 3 With Husband Nearly 2 Years After Son Trigg’s Death - E! News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmJLNm9scDJVOUZvUDFzVlo0V2tTcDVLLXpSLXFpem83RkYyNnNKMHdUbXJMMmtOeXdCMGhuSTR6bzdUYjJEZUt0dnVtdG9USWdHU1ZMSU5qSERqLXYwS1R5SU81blVpOFpBWXZVVjNQb1VBay1LVlpBNW9aZnlqZzVDVjlBVl8wU2t1WDJrTFpaaER3dFRyOENvT2VRZHVYUmV4MlF3?oc=5"
       },
       {
-        "title": "Rae Sremmurd's DJ Jay Sremm Shot Outside Waffle House - TMZ",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SWTZ0TmZNUFBoNXJCY2tCRG5oTExxYjVLMHR6SEdzQlpUQ0tQMTRQalhEa1dFWF8wOWhxZml1NC1oZXZLUkdMUXBvNjhVdHF4WmF0RFJjSUEwcVN0enNuaGFySmMyaGFqcktn?oc=5"
+        "title": "Thomas Castellanos, Texas Tech suffer CFP heartbreak in 2OT loss to Miami - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQenJaRVM5ZHNBQy00a0N2Y2dVWml0eE5VYzI5TEpRTXVldXZpOUxSVUhpMjZXRC1LSjZwdENsRF9YVTN6RG5rSXVFZmFWUmhITGI5VWVMOWtQYTVsNWRlVzRLUGZRTWhIdjRhNHhkMUc2UEVtM1ByNDFzVE51OUFrOTB3RnhiUWJKdXFfQ1dtNGhzQjJkZjlwd0hPLV9ZSC1wTnZPMFVSSTByZW5ob1pJMzhocW1oUGM1QjRVWg?oc=5"
       },
       {
-        "title": "Mensah, Miami complete comeback to stun Texas Tech in 2OT - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMjNadDdOS3lBWEh4aldyTDN4QktEY041LW9CTTQ0SFVua1h1MElXTEVpWE1MSTdZRVpER0FOQzM1SG5Fdi1uYUprazVPSWdpUTY2bFhraGZMdkV2Q0xnR2kwMnE4R0pqZVFKeThRbGQ2eHpGWnFWS0ptUTloaEpxMEEzMzVuWDV5ZGdERUFZYW9WRnp4a1cyajA0eVRDVlppLXlNQWFveF9UajBW?oc=5"
+        "title": "Braylon Staley posts heartbreaking message on Instagram after drop vs Iowa - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdFY1MF9mZ0tIeHU0LWczU1FweFhGZENYOGdLU0hidXhsYW1NVFd5LVRXeUNfYV9GNUE0VHlLX1FOS1NmODJxOUFyNkphRjhRX25ENWI5a3JSS0I1V2F6bkVGRTJ5Y3dJTVBzRmFyQnpINVpKQU1LcWlkQ1k2ODA4STh6QWZJZEZxTVB6TExPM2Y2czQzUjgtUVBXYUdtWHJ1VDFjeHNvaFB0T2ZVUXk0T1N1dnBwUU9NZnItOExZS1hkZlNucjhNeXd2YzIxYldRdVE?oc=5"
       },
       {
-        "title": "Chicago Bears vs. Buffalo Bills Live Score and Stats - December 19, 2026 Gametracker - CBS Sports",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11ckJWc3dOWlBlMnpVRWJNN1Y3ZV9Yd21YdTlfX0lLcmxCZDNEMi1RajVPSUx2UXJvd1JlUzJQYkhxYnNuS2xFQTUxRjZOdGswM1lBT3NzTWhHVXIwQmRKZEQ2OWFlSHpVbnVIX3FtZGJlREFQaUE4QQ?oc=5"
+        "title": "NFL playoff picture: What Bills win over Bears means in Week 15 - SB Nation",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkFobXJudWdJQ1l0TVlTbnIzRzRKUTdYd2ZtVEN6ZkJoOWktMTJRcVNZdEs5TEFUYkp0QzZTTWhyYVhvQWgtdUUxYncxU1dNNmxrTFNrUHBGVHBlQUtDdE5vbS1LaGltakR4aWRkRzhmWEo3Wkd6b241T3ZwSjZWZy1aOFlCOFplUXV3YzdoT0tPZkhvZUs4NnRuRQ?oc=5"
       },
       {
-        "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary cap circumvention - The Athletic - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3b25XaWx4VGVQejczUGdRMjd4VmtvS0E0QWk2aUdBenI1RXdCcGh6YmJVTkJjeHpKMzRPdTl4aEl5YThSOVhNTnVPTDVBOGExdFptckQxemNDTUlZTUJLeS15azlYcGZtU3hCdzF4RjVTWkdYQzI1aUxfcUxUSnd2SlJPYkFqQjJUaVprUWt2b3oy?oc=5"
+        "title": "Texas took Boise State’s ‘Run the d*** ball’ hats personally - Burnt Orange Nation",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVFdvVzdLdFVOZzQ2azNrMzNNUXFSTG5JVG9SU0R1RW9lOUMwVFlaa052NzUtVWZMbTRyT2FYRS04alc1NkxQcmpHQjRhR05sQmo4anRBT1Foa01DdG45OXQxMzBHN2dWcUlVX2cwQU8wMVVtS2tyRTBnZUZYcFRPZ3VMRmRLMThCVnNFMXhQOG41TGpVM3lrbF9yX0ZvcTdGczk0WG5fOGwwcWZDeVZMTFZOWQ?oc=5"
       },
       {
-        "title": "College Football Playoff: No. 11 Iowa beats No. 6 Tennessee 25-24 after Hank Brown recovers his own fumble for the game-winning TD - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTTQ5c1JhN2pqak5QMUZrcXRtbjNPeENoSUMyS1pTSGhjdzhXYUtHMHRfcV9BNllic2J3RTBGZThIUjZxb3VJdV9OQU1wa25nRjBSUWdaX2VtQjR5eHNzazdDYy1iWEdMLWZRR3VQX1M2WTExdll4UW11QjBZWThLSXRyanp3MG9hZDBaRDlzcEFGaEE1X0JTTkRCeEpyejVZZVFlX2hxc3N2cXRSeHQ3WHBIM0hjdEFYbmZDS0RFMWliS3AzYnBrRERDM0RPU2JSSDNfUE5raWlESUZ4NDcxWDB3ellxTjNNX0lqVjNQcXJabkk0OHpzYzRCV0lMeEpodVZ3Yl91NzJ1VXZDWVVOTnkzN3R0RjdW?oc=5"
-      },
-      {
-        "title": "Dozens injured as Israel anti-government protests turn violent",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
         "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
       },
       {
@@ -275,16 +275,28 @@
         "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-        "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        "title": "Jordan executes three men over deadly church shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Vance calls out hecklers as he's booed at conservative conference",
         "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
       },
       {
+        "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Iran bans sale of GTA 6 over violence and nudity",
+        "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
         "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -299,24 +311,16 @@
         "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
       },
       {
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "title": "US says thousands of Somali refugees could be deported",
         "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Fiji extends state of disaster as El Niño fuels severe drought",
         "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-        "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
@@ -355,8 +359,24 @@
         "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-        "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss"
+        "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+        "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "What to know about Trump Accounts — and its $1,000 gift",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift"
+      },
+      {
+        "title": "4 million Americans have no vote in Congress. Who represents them?",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress"
+      },
+      {
+        "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+      },
+      {
+        "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
       },
       {
         "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
@@ -383,22 +403,6 @@
         "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
       },
       {
-        "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-        "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed"
-      },
-      {
-        "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
-      },
-      {
-        "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
-      },
-      {
-        "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
-      },
-      {
         "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
         "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
       },
@@ -419,6 +423,10 @@
         "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
       },
       {
+        "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida"
+      },
+      {
         "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
         "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
       },
@@ -433,10 +441,6 @@
       {
         "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
         "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
-      },
-      {
-        "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-        "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
       },
       {
         "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -499,6 +503,14 @@
         "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk"
       },
       {
+        "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+        "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+      },
+      {
+        "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+        "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+      },
+      {
         "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
         "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
       },
@@ -509,14 +521,6 @@
       {
         "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
         "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
-      },
-      {
-        "title": "Miliband warns US against renewing hostilities against Iran",
-        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
-      },
-      {
-        "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-        "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians"
       }
     ],
     "wikipedia": [
@@ -923,7 +927,7 @@
     "google_trends": 0,
     "reddit": 0,
     "tech": 35,
-    "major_outlets": 93,
+    "major_outlets": 94,
     "wikipedia": 99,
     "youtube": 0
   },
@@ -934,26 +938,22 @@
     ],
     [
       "new",
-      12
-    ],
-    [
-      "times",
-      10
-    ],
-    [
-      "dune",
-      9
-    ],
-    [
-      "says",
       8
     ],
     [
       "trump",
-      7
+      8
     ],
     [
-      "york",
+      "dune",
+      8
+    ],
+    [
+      "times",
+      6
+    ],
+    [
+      "says",
       6
     ],
     [
@@ -961,27 +961,51 @@
       6
     ],
     [
-      "israel",
+      "protests",
       6
     ],
     [
-      "thousands",
-      5
-    ],
-    [
       "police",
+      6
+    ],
+    [
+      "led",
       5
     ],
     [
-      "first",
+      "state",
       5
     ],
     [
-      "part",
+      "series",
+      5
+    ],
+    [
+      "its",
+      5
+    ],
+    [
+      "calls",
+      5
+    ],
+    [
+      "government",
+      5
+    ],
+    [
+      "have",
+      5
+    ],
+    [
+      "know",
       5
     ],
     [
       "australia",
+      5
+    ],
+    [
+      "israel",
       5
     ],
     [
@@ -993,51 +1017,19 @@
       4
     ],
     [
-      "state",
-      4
-    ],
-    [
       "years",
       4
     ],
     [
-      "financial",
+      "israeli",
       4
     ],
     [
-      "bill",
+      "tech",
       4
     ],
     [
-      "russian",
-      4
-    ],
-    [
-      "china",
-      4
-    ],
-    [
-      "its",
-      4
-    ],
-    [
-      "his",
-      4
-    ],
-    [
-      "against",
-      4
-    ],
-    [
-      "government",
-      4
-    ],
-    [
-      "christmas",
-      4
-    ],
-    [
-      "warns",
+      "eisenkot",
       4
     ],
     [
@@ -1045,11 +1037,7 @@
       4
     ],
     [
-      "say",
-      4
-    ],
-    [
-      "protests",
+      "watch",
       4
     ],
     [
@@ -1057,7 +1045,15 @@
       4
     ],
     [
-      "ukraine",
+      "part",
+      4
+    ],
+    [
+      "first",
+      4
+    ],
+    [
+      "thousands",
       4
     ],
     [
@@ -1065,15 +1061,7 @@
       4
     ],
     [
-      "series",
-      4
-    ],
-    [
-      "chip",
-      3
-    ],
-    [
-      "claude",
+      "data",
       3
     ],
     [
@@ -1081,19 +1069,19 @@
       3
     ],
     [
-      "israeli",
+      "released",
       3
     ],
     [
-      "tech",
+      "research",
       3
     ],
     [
-      "reportedly",
+      "india",
       3
     ],
     [
-      "has",
+      "asia",
       3
     ],
     [
@@ -1101,15 +1089,75 @@
       3
     ],
     [
-      "across",
+      "financial",
       3
     ],
     [
-      "amazon",
+      "raised",
       3
     ],
     [
-      "record",
+      "agents",
+      3
+    ],
+    [
+      "two",
+      3
+    ],
+    [
+      "amid",
+      3
+    ],
+    [
+      "security",
+      3
+    ],
+    [
+      "reportedly",
+      3
+    ],
+    [
+      "bill",
+      3
+    ],
+    [
+      "york",
+      3
+    ],
+    [
+      "has",
+      3
+    ],
+    [
+      "reuters",
+      3
+    ],
+    [
+      "russian",
+      3
+    ],
+    [
+      "china",
+      3
+    ],
+    [
+      "tel",
+      3
+    ],
+    [
+      "aviv",
+      3
+    ],
+    [
+      "congress",
+      3
+    ],
+    [
+      "npr",
+      3
+    ],
+    [
+      "christmas",
       3
     ],
     [
@@ -1117,35 +1165,7 @@
       3
     ],
     [
-      "josh",
-      3
-    ],
-    [
-      "jazeera",
-      3
-    ],
-    [
-      "holiday",
-      3
-    ],
-    [
-      "severe",
-      3
-    ],
-    [
-      "cbs",
-      3
-    ],
-    [
-      "threat",
-      3
-    ],
-    [
-      "killed",
-      3
-    ],
-    [
-      "latest",
+      "florida",
       3
     ],
     [
@@ -1157,19 +1177,15 @@
       3
     ],
     [
-      "moves",
+      "accuses",
       3
     ],
     [
-      "post",
+      "safety",
       3
     ],
     [
-      "host",
-      3
-    ],
-    [
-      "house",
+      "apple",
       3
     ],
     [
@@ -1177,23 +1193,23 @@
       3
     ],
     [
+      "latest",
+      3
+    ],
+    [
       "cyber-attacks",
       3
     ],
     [
-      "calls",
+      "violence",
+      3
+    ],
+    [
+      "ukraine",
       3
     ],
     [
       "deported",
-      3
-    ],
-    [
-      "watch",
-      3
-    ],
-    [
-      "have",
       3
     ],
     [
@@ -1245,7 +1261,43 @@
       3
     ],
     [
+      "users",
+      2
+    ],
+    [
+      "avoid",
+      2
+    ],
+    [
+      "found",
+      2
+    ],
+    [
+      "sewage",
+      2
+    ],
+    [
+      "search",
+      2
+    ],
+    [
+      "results",
+      2
+    ],
+    [
       "show",
+      2
+    ],
+    [
+      "going",
+      2
+    ],
+    [
+      "api",
+      2
+    ],
+    [
+      "deal",
       2
     ],
     [
@@ -1253,7 +1305,7 @@
       2
     ],
     [
-      "refuses",
+      "chip",
       2
     ],
     [
@@ -1261,15 +1313,7 @@
       2
     ],
     [
-      "tell",
-      2
-    ],
-    [
-      "fraud",
-      2
-    ],
-    [
-      "using",
+      "claude",
       2
     ],
     [
@@ -1281,7 +1325,55 @@
       2
     ],
     [
-      "designer",
+      "look",
+      2
+    ],
+    [
+      "world",
+      2
+    ],
+    [
+      "ai-driven",
+      2
+    ],
+    [
+      "market",
+      2
+    ],
+    [
+      "drug",
+      2
+    ],
+    [
+      "michael",
+      2
+    ],
+    [
+      "environmental",
+      2
+    ],
+    [
+      "enmacc",
+      2
+    ],
+    [
+      "street",
+      2
+    ],
+    [
+      "japanese",
+      2
+    ],
+    [
+      "releases",
+      2
+    ],
+    [
+      "nikkei",
+      2
+    ],
+    [
+      "axios",
       2
     ],
     [
@@ -1290,6 +1382,10 @@
     ],
     [
       "acquire",
+      2
+    ],
+    [
+      "plant",
       2
     ],
     [
@@ -1305,7 +1401,7 @@
       2
     ],
     [
-      "national",
+      "gets",
       2
     ],
     [
@@ -1317,11 +1413,7 @@
       2
     ],
     [
-      "group",
-      2
-    ],
-    [
-      "look",
+      "across",
       2
     ],
     [
@@ -1329,67 +1421,23 @@
       2
     ],
     [
+      "amazon",
+      2
+    ],
+    [
       "smart",
       2
     ],
     [
-      "plans",
+      "netanyahu",
       2
     ],
     [
-      "research",
+      "turn",
       2
     ],
     [
-      "plan",
-      2
-    ],
-    [
-      "endgame",
-      2
-    ],
-    [
-      "ceo",
-      2
-    ],
-    [
-      "thomas",
-      2
-    ],
-    [
-      "insurance",
-      2
-    ],
-    [
-      "hit",
-      2
-    ],
-    [
-      "despite",
-      2
-    ],
-    [
-      "rob",
-      2
-    ],
-    [
-      "software",
-      2
-    ],
-    [
-      "jobs",
-      2
-    ],
-    [
-      "offer",
-      2
-    ],
-    [
-      "firm",
-      2
-    ],
-    [
-      "take",
+      "violent",
       2
     ],
     [
@@ -1405,55 +1453,19 @@
       2
     ],
     [
-      "travel",
+      "million",
       2
     ],
     [
-      "storms",
+      "americans",
       2
     ],
     [
-      "court",
+      "vote",
       2
     ],
     [
-      "memo",
-      2
-    ],
-    [
-      "battle",
-      2
-    ],
-    [
-      "diplomats",
-      2
-    ],
-    [
-      "months",
-      2
-    ],
-    [
-      "suspect",
-      2
-    ],
-    [
-      "rubio",
-      2
-    ],
-    [
-      "deport",
-      2
-    ],
-    [
-      "arms",
-      2
-    ],
-    [
-      "washington",
-      2
-    ],
-    [
-      "deadly",
+      "represents",
       2
     ],
     [
@@ -1461,11 +1473,83 @@
       2
     ],
     [
-      "costs",
+      "travel",
       2
     ],
     [
-      "said",
+      "jazeera",
+      2
+    ],
+    [
+      "soldier",
+      2
+    ],
+    [
+      "convicted",
+      2
+    ],
+    [
+      "fraud",
+      2
+    ],
+    [
+      "maduro",
+      2
+    ],
+    [
+      "raid",
+      2
+    ],
+    [
+      "bets",
+      2
+    ],
+    [
+      "here",
+      2
+    ],
+    [
+      "kills",
+      2
+    ],
+    [
+      "four",
+      2
+    ],
+    [
+      "deadly",
+      2
+    ],
+    [
+      "shooting",
+      2
+    ],
+    [
+      "nbc",
+      2
+    ],
+    [
+      "rubio",
+      2
+    ],
+    [
+      "threat",
+      2
+    ],
+    [
+      "serbia",
+      2
+    ],
+    [
+      "seeks",
+      2
+    ],
+    [
+      "international",
+      2
+    ],
+    [
+      "help",
       2
     ],
     [
@@ -1473,7 +1557,39 @@
       2
     ],
     [
-      "online",
+      "blast",
+      2
+    ],
+    [
+      "romania",
+      2
+    ],
+    [
+      "russia",
+      2
+    ],
+    [
+      "ships",
+      2
+    ],
+    [
+      "nato",
+      2
+    ],
+    [
+      "call",
+      2
+    ],
+    [
+      "mine",
+      2
+    ],
+    [
+      "accounts",
+      2
+    ],
+    [
+      "gift",
       2
     ],
     [
@@ -1485,47 +1601,15 @@
       2
     ],
     [
-      "administration",
+      "holiday",
       2
     ],
     [
-      "role",
+      "inside",
       2
     ],
     [
-      "market",
-      2
-    ],
-    [
-      "weekend",
-      2
-    ],
-    [
-      "doomsday",
-      2
-    ],
-    [
-      "dalai",
-      2
-    ],
-    [
-      "lama",
-      2
-    ],
-    [
-      "sports",
-      2
-    ],
-    [
-      "deal",
-      2
-    ],
-    [
-      "injured",
-      2
-    ],
-    [
-      "affairs",
+      "openai",
       2
     ],
     [
@@ -1533,11 +1617,67 @@
       2
     ],
     [
-      "accuses",
+      "ios",
       2
     ],
     [
-      "russia",
+      "run",
+      2
+    ],
+    [
+      "release",
+      2
+    ],
+    [
+      "timoth",
+      2
+    ],
+    [
+      "chalamet",
+      2
+    ],
+    [
+      "weekend",
+      2
+    ],
+    [
+      "office",
+      2
+    ],
+    [
+      "record",
+      2
+    ],
+    [
+      "doomsday",
+      2
+    ],
+    [
+      "son",
+      2
+    ],
+    [
+      "thomas",
+      2
+    ],
+    [
+      "texas",
+      2
+    ],
+    [
+      "nation",
+      2
+    ],
+    [
+      "took",
+      2
+    ],
+    [
+      "affairs",
+      2
+    ],
+    [
+      "epstein",
       2
     ],
     [
@@ -1553,15 +1693,19 @@
       2
     ],
     [
+      "killed",
+      2
+    ],
+    [
       "general",
       2
     ],
     [
-      "epstein",
+      "sydney",
       2
     ],
     [
-      "sydney",
+      "host",
       2
     ],
     [
@@ -1577,11 +1721,7 @@
       2
     ],
     [
-      "tel",
-      2
-    ],
-    [
-      "aviv",
+      "protesters",
       2
     ],
     [
@@ -1605,15 +1745,15 @@
       2
     ],
     [
-      "safety",
+      "say",
       2
     ],
     [
-      "special",
+      "minister",
       2
     ],
     [
-      "congress",
+      "moves",
       2
     ],
     [
@@ -1622,6 +1762,14 @@
     ],
     [
       "back",
+      2
+    ],
+    [
+      "board",
+      2
+    ],
+    [
+      "doctor",
       2
     ],
     [
@@ -1649,11 +1797,15 @@
       2
     ],
     [
-      "far",
+      "chaos",
       2
     ],
     [
-      "two",
+      "josh",
+      2
+    ],
+    [
+      "injured",
       2
     ],
     [
@@ -1677,6 +1829,142 @@
       2
     ],
     [
+      "block",
+      1
+    ],
+    [
+      "traffic",
+      1
+    ],
+    [
+      "websites",
+      1
+    ],
+    [
+      "cloudflare",
+      1
+    ],
+    [
+      "blocks",
+      1
+    ],
+    [
+      "try",
+      1
+    ],
+    [
+      "fingerprinted",
+      1
+    ],
+    [
+      "forever",
+      1
+    ],
+    [
+      "chemicals",
+      1
+    ],
+    [
+      "sludge",
+      1
+    ],
+    [
+      "milk",
+      1
+    ],
+    [
+      "beef",
+      1
+    ],
+    [
+      "downplayed",
+      1
+    ],
+    [
+      "risk",
+      1
+    ],
+    [
+      "40c3",
+      1
+    ],
+    [
+      "schedule",
+      1
+    ],
+    [
+      "calendar",
+      1
+    ],
+    [
+      "google",
+      1
+    ],
+    [
+      "confirms",
+      1
+    ],
+    [
+      "sign-in",
+      1
+    ],
+    [
+      "requirement",
+      1
+    ],
+    [
+      "extensive",
+      1
+    ],
+    [
+      "web",
+      1
+    ],
+    [
+      "browser",
+      1
+    ],
+    [
+      "rabbit",
+      1
+    ],
+    [
+      "holes",
+      1
+    ],
+    [
+      "archives",
+      1
+    ],
+    [
+      "remain",
+      1
+    ],
+    [
+      "open",
+      1
+    ],
+    [
+      "age",
+      1
+    ],
+    [
+      "typescript",
+      1
+    ],
+    [
+      "content",
+      1
+    ],
+    [
+      "mapper",
+      1
+    ],
+    [
+      "big",
+      1
+    ],
+    [
       "amd",
       1
     ],
@@ -1693,35 +1981,7 @@
       1
     ],
     [
-      "data",
-      1
-    ],
-    [
       "canals",
-      1
-    ],
-    [
-      "cheapest",
-      1
-    ],
-    [
-      "fastest",
-      1
-    ],
-    [
-      "uncensored",
-      1
-    ],
-    [
-      "deepseek",
-      1
-    ],
-    [
-      "flash",
-      1
-    ],
-    [
-      "token",
       1
     ],
     [
@@ -1738,22 +1998,6 @@
     ],
     [
       "esp32-s3",
-      1
-    ],
-    [
-      "claudnt",
-      1
-    ],
-    [
-      "chatbot",
-      1
-    ],
-    [
-      "every",
-      1
-    ],
-    [
-      "request",
       1
     ],
     [
@@ -1785,55 +2029,7 @@
       1
     ],
     [
-      "api",
-      1
-    ],
-    [
       "rates",
-      1
-    ],
-    [
-      "sshush",
-      1
-    ],
-    [
-      "policy-aware",
-      1
-    ],
-    [
-      "ssh",
-      1
-    ],
-    [
-      "agent",
-      1
-    ],
-    [
-      "signal",
-      1
-    ],
-    [
-      "desktop",
-      1
-    ],
-    [
-      "retains",
-      1
-    ],
-    [
-      "contact",
-      1
-    ],
-    [
-      "info",
-      1
-    ],
-    [
-      "delete",
-      1
-    ],
-    [
-      "chat",
       1
     ],
     [
@@ -1869,23 +2065,15 @@
       1
     ],
     [
-      "linkedin",
-      1
-    ],
-    [
-      "resorting",
-      1
-    ],
-    [
-      "sell",
-      1
-    ],
-    [
-      "premium",
+      "tell",
       1
     ],
     [
       "opus",
+      1
+    ],
+    [
+      "refuses",
       1
     ],
     [
@@ -1917,14 +2105,6 @@
       1
     ],
     [
-      "precision",
-      1
-    ],
-    [
-      "clock",
-      1
-    ],
-    [
       "mit",
       1
     ],
@@ -1945,6 +2125,10 @@
       1
     ],
     [
+      "using",
+      1
+    ],
+    [
       "linux",
       1
     ],
@@ -1962,10 +2146,6 @@
     ],
     [
       "interview",
-      1
-    ],
-    [
-      "led",
       1
     ],
     [
@@ -2017,47 +2197,367 @@
       1
     ],
     [
-      "digital",
+      "chan",
       1
     ],
     [
-      "watercolors",
+      "zuckerberg",
       1
     ],
     [
-      "postcards",
+      "initiative",
       1
     ],
     [
-      "misspelling",
+      "biohub",
       1
     ],
     [
-      "1k-year-old",
+      "open-source",
       1
     ],
     [
-      "sword",
+      "model",
       1
     ],
     [
-      "suggests",
+      "protein",
       1
     ],
     [
-      "even",
+      "biology",
       1
     ],
     [
-      "vikings",
+      "advance",
       1
     ],
     [
-      "had",
+      "medical",
       1
     ],
     [
-      "knockoffs",
+      "harry",
+      1
+    ],
+    [
+      "mccracken",
+      1
+    ],
+    [
+      "fast",
+      1
+    ],
+    [
+      "company",
+      1
+    ],
+    [
+      "global",
+      1
+    ],
+    [
+      "centers",
+      1
+    ],
+    [
+      "second-largest",
+      1
+    ],
+    [
+      "center",
+      1
+    ],
+    [
+      "face",
+      1
+    ],
+    [
+      "water",
+      1
+    ],
+    [
+      "stress",
+      1
+    ],
+    [
+      "decade",
+      1
+    ],
+    [
+      "public",
+      1
+    ],
+    [
+      "backlash",
+      1
+    ],
+    [
+      "grows",
+      1
+    ],
+    [
+      "terray",
+      1
+    ],
+    [
+      "therapeutics",
+      1
+    ],
+    [
+      "uses",
+      1
+    ],
+    [
+      "accelerate",
+      1
+    ],
+    [
+      "small-molecule",
+      1
+    ],
+    [
+      "development",
+      1
+    ],
+    [
+      "157m",
+      1
+    ],
+    [
+      "apandion",
+      1
+    ],
+    [
+      "participation",
+      1
+    ],
+    [
+      "nvidia",
+      1
+    ],
+    [
+      "gibney",
+      1
+    ],
+    [
+      "fierce",
+      1
+    ],
+    [
+      "biotech",
+      1
+    ],
+    [
+      "germany-based",
+      1
+    ],
+    [
+      "energy",
+      1
+    ],
+    [
+      "commodities",
+      1
+    ],
+    [
+      "marketplace",
+      1
+    ],
+    [
+      "75m",
+      1
+    ],
+    [
+      "sixth",
+      1
+    ],
+    [
+      "lets",
+      1
+    ],
+    [
+      "deploy",
+      1
+    ],
+    [
+      "arrange",
+      1
+    ],
+    [
+      "trades",
+      1
+    ],
+    [
+      "charles",
+      1
+    ],
+    [
+      "gorrivan",
+      1
+    ],
+    [
+      "bloomberg",
+      1
+    ],
+    [
+      "sovereign",
+      1
+    ],
+    [
+      "consortium",
+      1
+    ],
+    [
+      "noetra",
+      1
+    ],
+    [
+      "softbank",
+      1
+    ],
+    [
+      "sony",
+      1
+    ],
+    [
+      "honda",
+      1
+    ],
+    [
+      "others",
+      1
+    ],
+    [
+      "physical",
+      1
+    ],
+    [
+      "foundation",
+      1
+    ],
+    [
+      "models",
+      1
+    ],
+    [
+      "outperform",
+      1
+    ],
+    [
+      "qwen3",
+      1
+    ],
+    [
+      "sterling",
+      1
+    ],
+    [
+      "offers",
+      1
+    ],
+    [
+      "30-per-month",
+      1
+    ],
+    [
+      "stock",
+      1
+    ],
+    [
+      "subscriptions",
+      1
+    ],
+    [
+      "retail",
+      1
+    ],
+    [
+      "investors",
+      1
+    ],
+    [
+      "30m",
+      1
+    ],
+    [
+      "seed",
+      1
+    ],
+    [
+      "125m",
+      1
+    ],
+    [
+      "valuation",
+      1
+    ],
+    [
+      "lightspeed",
+      1
+    ],
+    [
+      "ribbit",
+      1
+    ],
+    [
+      "natalie",
+      1
+    ],
+    [
+      "breymeyer",
+      1
+    ],
+    [
+      "nand",
+      1
+    ],
+    [
+      "maker",
+      1
+    ],
+    [
+      "kioxia",
+      1
+    ],
+    [
+      "tip",
+      1
+    ],
+    [
+      "toshiba",
+      1
+    ],
+    [
+      "philippine",
+      1
+    ],
+    [
+      "ssd",
+      1
+    ],
+    [
+      "assembly",
+      1
+    ],
+    [
+      "186m",
+      1
+    ],
+    [
+      "strengthen",
+      1
+    ],
+    [
+      "supply",
+      1
+    ],
+    [
+      "capacity",
+      1
+    ],
+    [
+      "demand",
       1
     ],
     [
@@ -2077,10 +2577,6 @@
       1
     ],
     [
-      "security",
-      1
-    ],
-    [
       "develops",
       1
     ],
@@ -2090,10 +2586,6 @@
     ],
     [
       "securing",
-      1
-    ],
-    [
-      "agents",
       1
     ],
     [
@@ -2233,10 +2725,6 @@
       1
     ],
     [
-      "india",
-      1
-    ],
-    [
       "hiring",
       1
     ],
@@ -2265,15 +2753,15 @@
       1
     ],
     [
-      "reuters",
-      1
-    ],
-    [
-      "gets",
+      "national",
       1
     ],
     [
       "government-backed",
+      1
+    ],
+    [
+      "group",
       1
     ],
     [
@@ -2321,10 +2809,6 @@
       1
     ],
     [
-      "plant",
-      1
-    ],
-    [
       "treats",
       1
     ],
@@ -2334,10 +2818,6 @@
     ],
     [
       "tons",
-      1
-    ],
-    [
-      "sewage",
       1
     ],
     [
@@ -2393,10 +2873,6 @@
       1
     ],
     [
-      "avoid",
-      1
-    ],
-    [
       "unfriendly",
       1
     ],
@@ -2410,6 +2886,10 @@
     ],
     [
       "pairs",
+      1
+    ],
+    [
+      "plans",
       1
     ],
     [
@@ -2429,15 +2909,7 @@
       1
     ],
     [
-      "street",
-      1
-    ],
-    [
       "journal",
-      1
-    ],
-    [
-      "releases",
       1
     ],
     [
@@ -2493,375 +2965,11 @@
       1
     ],
     [
-      "block",
+      "toppling",
       1
     ],
     [
-      "llm",
-      1
-    ],
-    [
-      "pretraining",
-      1
-    ],
-    [
-      "presumes",
-      1
-    ],
-    [
-      "knowledge",
-      1
-    ],
-    [
-      "societal",
-      1
-    ],
-    [
-      "risk",
-      1
-    ],
-    [
-      "closer",
-      1
-    ],
-    [
-      "nathan",
-      1
-    ],
-    [
-      "lambert",
-      1
-    ],
-    [
-      "interconnects",
-      1
-    ],
-    [
-      "axa",
-      1
-    ],
-    [
-      "buberl",
-      1
-    ],
-    [
-      "impact",
-      1
-    ],
-    [
-      "company",
-      1
-    ],
-    [
-      "industry",
-      1
-    ],
-    [
-      "chinese",
-      1
-    ],
-    [
-      "models",
-      1
-    ],
-    [
-      "become",
-      1
-    ],
-    [
-      "unavoidable",
-      1
-    ],
-    [
-      "lee",
-      1
-    ],
-    [
-      "harris",
-      1
-    ],
-    [
-      "crypto",
-      1
-    ],
-    [
-      "theft",
-      1
-    ],
-    [
-      "10b",
-      1
-    ],
-    [
-      "34b",
-      1
-    ],
-    [
-      "incidents",
-      1
-    ],
-    [
-      "yoy",
-      1
-    ],
-    [
-      "north",
-      1
-    ],
-    [
-      "korea-linked",
-      1
-    ],
-    [
-      "attackers",
-      1
-    ],
-    [
-      "suspected",
-      1
-    ],
-    [
-      "stealing",
-      1
-    ],
-    [
-      "chainalysis",
-      1
-    ],
-    [
-      "micron",
-      1
-    ],
-    [
-      "planned",
-      1
-    ],
-    [
-      "100b",
-      1
-    ],
-    [
-      "megafab",
-      1
-    ],
-    [
-      "near",
-      1
-    ],
-    [
-      "syracuse",
-      1
-    ],
-    [
-      "aims",
-      1
-    ],
-    [
-      "employ",
-      1
-    ],
-    [
-      "broadly",
-      1
-    ],
-    [
-      "popular",
-      1
-    ],
-    [
-      "locally",
-      1
-    ],
-    [
-      "anti-ai",
-      1
-    ],
-    [
-      "sentiment",
-      1
-    ],
-    [
-      "cnbc",
-      1
-    ],
-    [
-      "profile",
-      1
-    ],
-    [
-      "coreweave",
-      1
-    ],
-    [
-      "pays",
-      1
-    ],
-    [
-      "850m",
-      1
-    ],
-    [
-      "quarterly",
-      1
-    ],
-    [
-      "interest",
-      1
-    ],
-    [
-      "lost",
-      1
-    ],
-    [
-      "709m",
-      1
-    ],
-    [
-      "spend",
-      1
-    ],
-    [
-      "39b",
-      1
-    ],
-    [
-      "fiscal",
-      1
-    ],
-    [
-      "year",
-      1
-    ],
-    [
-      "expected",
-      1
-    ],
-    [
-      "revenue",
-      1
-    ],
-    [
-      "copeland",
-      1
-    ],
-    [
-      "indeed",
-      1
-    ],
-    [
-      "mentioning",
-      1
-    ],
-    [
-      "agentic",
-      1
-    ],
-    [
-      "rose",
-      1
-    ],
-    [
-      "january",
-      1
-    ],
-    [
-      "november",
-      1
-    ],
-    [
-      "roles",
-      1
-    ],
-    [
-      "often",
-      1
-    ],
-    [
-      "higher",
-      1
-    ],
-    [
-      "salaries",
-      1
-    ],
-    [
-      "industries",
-      1
-    ],
-    [
-      "clara",
-      1
-    ],
-    [
-      "murray",
-      1
-    ],
-    [
-      "haveli",
-      1
-    ],
-    [
-      "investments",
-      1
-    ],
-    [
-      "private",
-      1
-    ],
-    [
-      "montreal-based",
-      1
-    ],
-    [
-      "tecsys",
-      1
-    ],
-    [
-      "sells",
-      1
-    ],
-    [
-      "healthcare",
-      1
-    ],
-    [
-      "distribution",
-      1
-    ],
-    [
-      "supply",
-      1
-    ],
-    [
-      "chain",
-      1
-    ],
-    [
-      "621m",
-      1
-    ],
-    [
-      "scott",
-      1
-    ],
-    [
-      "betakit",
-      1
-    ],
-    [
-      "join",
-      1
-    ],
-    [
-      "biggest",
-      1
-    ],
-    [
-      "protest",
-      1
-    ],
-    [
-      "yet",
+      "again",
       1
     ],
     [
@@ -2901,11 +3009,27 @@
       1
     ],
     [
-      "powerful",
+      "arrest",
       1
     ],
     [
-      "week",
+      "hundreds",
+      1
+    ],
+    [
+      "anti-government",
+      1
+    ],
+    [
+      "erupt",
+      1
+    ],
+    [
+      "rush",
+      1
+    ],
+    [
+      "huge",
       1
     ],
     [
@@ -2913,163 +3037,15 @@
       1
     ],
     [
-      "threatens",
+      "threatening",
       1
     ],
     [
-      "millions",
+      "east",
       1
     ],
     [
-      "snow",
-      1
-    ],
-    [
-      "flooding",
-      1
-    ],
-    [
-      "fox",
-      1
-    ],
-    [
-      "weather",
-      1
-    ],
-    [
-      "supreme",
-      1
-    ],
-    [
-      "dobbs",
-      1
-    ],
-    [
-      "leak",
-      1
-    ],
-    [
-      "inquiry",
-      1
-    ],
-    [
-      "shows",
-      1
-    ],
-    [
-      "justice",
-      1
-    ],
-    [
-      "dept",
-      1
-    ],
-    [
-      "cuba",
-      1
-    ],
-    [
-      "leader",
-      1
-    ],
-    [
-      "hell",
-      1
-    ],
-    [
-      "earth",
-      1
-    ],
-    [
-      "attacked",
-      1
-    ],
-    [
-      "tensions",
-      1
-    ],
-    [
-      "rise",
-      1
-    ],
-    [
-      "sounded",
-      1
-    ],
-    [
-      "alarms",
-      1
-    ],
-    [
-      "before",
-      1
-    ],
-    [
-      "commerce",
-      1
-    ],
-    [
-      "added",
-      1
-    ],
-    [
-      "official",
-      1
-    ],
-    [
-      "smuggling",
-      1
-    ],
-    [
-      "blacklist",
-      1
-    ],
-    [
-      "witness",
-      1
-    ],
-    [
-      "called",
-      1
-    ],
-    [
-      "reported",
-      1
-    ],
-    [
-      "made",
-      1
-    ],
-    [
-      "san",
-      1
-    ],
-    [
-      "francisco",
-      1
-    ],
-    [
-      "driver",
-      1
-    ],
-    [
-      "fatal",
-      1
-    ],
-    [
-      "road",
-      1
-    ],
-    [
-      "rage",
-      1
-    ],
-    [
-      "shooting",
-      1
-    ],
-    [
-      "nbc",
+      "coast",
       1
     ],
     [
@@ -3081,10 +3057,6 @@
       1
     ],
     [
-      "drug",
-      1
-    ],
-    [
       "boat",
       1
     ],
@@ -3093,191 +3065,163 @@
       1
     ],
     [
-      "pentagon",
+      "charged",
       1
     ],
     [
-      "npr",
+      "campsite",
       1
     ],
     [
-      "officials",
+      "student",
       1
     ],
     [
-      "approve",
+      "feel",
       1
     ],
     [
-      "sale",
+      "fresh",
       1
     ],
     [
-      "democratic",
+      "fear",
       1
     ],
     [
-      "objections",
+      "deportation",
       1
     ],
     [
-      "jordan",
+      "alex",
       1
     ],
     [
-      "execute",
+      "pretti",
       1
     ],
     [
-      "men",
+      "killer",
       1
     ],
     [
-      "church",
+      "case",
       1
     ],
     [
-      "attack",
+      "decided",
       1
     ],
     [
-      "media",
+      "supreme",
       1
     ],
     [
-      "deploys",
+      "court",
       1
     ],
     [
-      "stanch",
+      "slate",
       1
     ],
     [
-      "blame",
+      "investigating",
       1
     ],
     [
-      "spies",
+      "reports",
       1
     ],
     [
-      "serbian",
+      "involvement",
       1
     ],
     [
-      "explosions",
+      "cnn",
       1
     ],
     [
-      "seattle",
+      "attacks",
       1
     ],
     [
-      "hits",
+      "f-16",
       1
     ],
     [
-      "extremist",
+      "shoots",
       1
     ],
     [
-      "maniac",
+      "drone",
       1
     ],
     [
-      "murder",
+      "airspace",
       1
     ],
     [
-      "cult",
+      "cbs",
       1
     ],
     [
-      "foreign",
+      "hezbollah",
       1
     ],
     [
-      "terrorist",
+      "stages",
       1
     ],
     [
-      "designation",
+      "massive",
       1
     ],
     [
-      "southpoint",
+      "beirut",
       1
     ],
     [
-      "crowded",
+      "rally",
       1
     ],
     [
-      "shoppers",
+      "supporters",
       1
     ],
     [
-      "super",
+      "lebanese",
       1
     ],
     [
-      "saturday",
+      "zionist",
       1
     ],
     [
-      "wral",
+      "live",
       1
     ],
     [
-      "details",
+      "ynetnews",
       1
     ],
     [
-      "emerge",
+      "deadliest",
       1
     ],
     [
-      "nvidia",
+      "decades",
       1
     ],
     [
-      "reinstatement",
+      "came",
       1
     ],
     [
-      "now",
+      "warnings",
       1
     ],
     [
-      "nyc",
-      1
-    ],
-    [
-      "delivery",
-      1
-    ],
-    [
-      "law",
-      1
-    ],
-    [
-      "cost",
-      1
-    ],
-    [
-      "add",
-      1
-    ],
-    [
-      "per",
-      1
-    ],
-    [
-      "order",
-      1
-    ],
-    [
-      "newsnation",
+      "workers",
       1
     ],
     [
@@ -3313,111 +3257,151 @@
       1
     ],
     [
-      "countdown",
+      "iphone",
       1
     ],
     [
-      "wallpapers",
+      "owners",
       1
     ],
     [
-      "astartes",
+      "claim",
       1
     ],
     [
-      "warhammer",
+      "monday",
       1
     ],
     [
-      "community",
+      "smartphone",
       1
     ],
     [
-      "jenny",
+      "settlement",
       1
     ],
     [
-      "mccarthy",
+      "yahoo",
       1
     ],
     [
-      "almost",
+      "southpoint",
       1
     ],
     [
-      "died",
+      "crowded",
       1
     ],
     [
-      "wellness",
+      "shoppers",
       1
     ],
     [
-      "treatment",
+      "super",
       1
     ],
     [
-      "caused",
+      "saturday",
       1
     ],
     [
-      "diarrhea",
+      "wral",
       1
     ],
     [
-      "gta",
+      "nightmare",
       1
     ],
     [
-      "year-end",
+      "hiding",
       1
     ],
     [
-      "bet",
+      "skydive",
       1
     ],
     [
-      "sits",
+      "stories",
       1
     ],
     [
-      "volume",
+      "beta",
       1
     ],
     [
-      "lands",
+      "redesigns",
       1
     ],
     [
-      "hours",
+      "macrumors",
       1
     ],
     [
-      "shattered",
+      "building",
       1
     ],
     [
-      "james",
+      "siri",
       1
     ],
     [
-      "bond",
+      "device",
       1
     ],
     [
-      "return",
+      "9to5mac",
       1
     ],
     [
-      "light",
+      "galaxy",
       1
     ],
     [
-      "sequel",
+      "s27",
       1
     ],
     [
-      "gizmodo",
+      "ultra",
+      1
+    ],
+    [
+      "date",
+      1
+    ],
+    [
+      "samsung",
+      1
+    ],
+    [
+      "price",
+      1
+    ],
+    [
+      "problem",
+      1
+    ],
+    [
+      "worse",
+      1
+    ],
+    [
+      "forbes",
+      1
+    ],
+    [
+      "guardrails",
+      1
+    ],
+    [
+      "while",
+      1
+    ],
+    [
+      "hosting",
+      1
+    ],
+    [
+      "snl",
       1
     ],
     [
@@ -3434,10 +3418,6 @@
     ],
     [
       "box",
-      1
-    ],
-    [
-      "office",
       1
     ],
     [
@@ -3469,39 +3449,127 @@
       1
     ],
     [
-      "pulls",
+      "horoscope",
       1
     ],
     [
-      "costume",
+      "sunday",
       1
     ],
     [
-      "credits",
+      "december",
       1
     ],
     [
-      "snl",
+      "chicago",
       1
     ],
     [
-      "reveals",
+      "sun-times",
       1
     ],
     [
-      "musical",
+      "emilie",
       1
     ],
     [
-      "guest",
+      "kiser",
       1
     ],
     [
-      "ahead",
+      "gives",
       1
     ],
     [
-      "guess",
+      "birth",
+      1
+    ],
+    [
+      "welcomes",
+      1
+    ],
+    [
+      "baby",
+      1
+    ],
+    [
+      "husband",
+      1
+    ],
+    [
+      "nearly",
+      1
+    ],
+    [
+      "trigg",
+      1
+    ],
+    [
+      "death",
+      1
+    ],
+    [
+      "castellanos",
+      1
+    ],
+    [
+      "suffer",
+      1
+    ],
+    [
+      "cfp",
+      1
+    ],
+    [
+      "heartbreak",
+      1
+    ],
+    [
+      "2ot",
+      1
+    ],
+    [
+      "loss",
+      1
+    ],
+    [
+      "miami",
+      1
+    ],
+    [
+      "espn",
+      1
+    ],
+    [
+      "braylon",
+      1
+    ],
+    [
+      "staley",
+      1
+    ],
+    [
+      "posts",
+      1
+    ],
+    [
+      "heartbreaking",
+      1
+    ],
+    [
+      "message",
+      1
+    ],
+    [
+      "instagram",
+      1
+    ],
+    [
+      "drop",
+      1
+    ],
+    [
+      "iowa",
       1
     ],
     [
@@ -3513,155 +3581,7 @@
       1
     ],
     [
-      "rae",
-      1
-    ],
-    [
-      "sremmurd",
-      1
-    ],
-    [
-      "jay",
-      1
-    ],
-    [
-      "sremm",
-      1
-    ],
-    [
-      "shot",
-      1
-    ],
-    [
-      "outside",
-      1
-    ],
-    [
-      "waffle",
-      1
-    ],
-    [
-      "tmz",
-      1
-    ],
-    [
-      "mensah",
-      1
-    ],
-    [
-      "miami",
-      1
-    ],
-    [
-      "complete",
-      1
-    ],
-    [
-      "comeback",
-      1
-    ],
-    [
-      "stun",
-      1
-    ],
-    [
-      "texas",
-      1
-    ],
-    [
-      "2ot",
-      1
-    ],
-    [
-      "espn",
-      1
-    ],
-    [
-      "chicago",
-      1
-    ],
-    [
-      "bears",
-      1
-    ],
-    [
-      "buffalo",
-      1
-    ],
-    [
-      "bills",
-      1
-    ],
-    [
-      "live",
-      1
-    ],
-    [
-      "score",
-      1
-    ],
-    [
-      "stats",
-      1
-    ],
-    [
-      "december",
-      1
-    ],
-    [
-      "gametracker",
-      1
-    ],
-    [
-      "nba",
-      1
-    ],
-    [
-      "strips",
-      1
-    ],
-    [
-      "bucks",
-      1
-    ],
-    [
-      "picks",
-      1
-    ],
-    [
-      "voids",
-      1
-    ],
-    [
-      "gary",
-      1
-    ],
-    [
-      "trent",
-      1
-    ],
-    [
-      "salary",
-      1
-    ],
-    [
-      "cap",
-      1
-    ],
-    [
-      "circumvention",
-      1
-    ],
-    [
-      "athletic",
-      1
-    ],
-    [
-      "college",
-      1
-    ],
-    [
-      "football",
+      "nfl",
       1
     ],
     [
@@ -3669,79 +3589,55 @@
       1
     ],
     [
-      "iowa",
+      "picture",
       1
     ],
     [
-      "beats",
+      "bills",
       1
     ],
     [
-      "tennessee",
+      "win",
       1
     ],
     [
-      "25-24",
+      "bears",
       1
     ],
     [
-      "hank",
+      "means",
       1
     ],
     [
-      "brown",
+      "week",
       1
     ],
     [
-      "recovers",
+      "boise",
       1
     ],
     [
-      "own",
+      "ball",
       1
     ],
     [
-      "fumble",
+      "hats",
       1
     ],
     [
-      "game-winning",
+      "personally",
       1
     ],
     [
-      "yahoo",
+      "burnt",
       1
     ],
     [
-      "dozens",
+      "orange",
       1
     ],
     [
-      "anti-government",
-      1
-    ],
-    [
-      "turn",
-      1
-    ],
-    [
-      "violent",
-      1
-    ],
-    [
-      "serbia",
-      1
-    ],
-    [
-      "seeks",
-      1
-    ],
-    [
-      "international",
-      1
-    ],
-    [
-      "help",
+      "surrender",
       1
     ],
     [
@@ -3753,11 +3649,19 @@
       1
     ],
     [
-      "department",
+      "jordan",
       1
     ],
     [
-      "wave",
+      "executes",
+      1
+    ],
+    [
+      "men",
+      1
+    ],
+    [
+      "church",
       1
     ],
     [
@@ -3777,11 +3681,47 @@
       1
     ],
     [
+      "department",
+      1
+    ],
+    [
+      "hit",
+      1
+    ],
+    [
+      "wave",
+      1
+    ],
+    [
+      "iran",
+      1
+    ],
+    [
+      "bans",
+      1
+    ],
+    [
+      "sale",
+      1
+    ],
+    [
+      "gta",
+      1
+    ],
+    [
+      "nudity",
+      1
+    ],
+    [
       "democrat",
       1
     ],
     [
       "outraged",
+      1
+    ],
+    [
+      "plan",
       1
     ],
     [
@@ -3793,7 +3733,27 @@
       1
     ],
     [
-      "romania",
+      "arms",
+      1
+    ],
+    [
+      "lady",
+      1
+    ],
+    [
+      "melania",
+      1
+    ],
+    [
+      "republican",
+      1
+    ],
+    [
+      "allegations",
+      1
+    ],
+    [
+      "lies",
       1
     ],
     [
@@ -3802,14 +3762,6 @@
     ],
     [
       "cargo",
-      1
-    ],
-    [
-      "ships",
-      1
-    ],
-    [
-      "nato",
       1
     ],
     [
@@ -3822,6 +3774,10 @@
     ],
     [
       "identified",
+      1
+    ],
+    [
+      "suspect",
       1
     ],
     [
@@ -3838,10 +3794,6 @@
     ],
     [
       "copper",
-      1
-    ],
-    [
-      "mine",
       1
     ],
     [
@@ -3881,47 +3833,11 @@
       1
     ],
     [
+      "severe",
+      1
+    ],
+    [
       "drought",
-      1
-    ],
-    [
-      "lady",
-      1
-    ],
-    [
-      "melania",
-      1
-    ],
-    [
-      "republican",
-      1
-    ],
-    [
-      "allegations",
-      1
-    ],
-    [
-      "lies",
-      1
-    ],
-    [
-      "strikes",
-      1
-    ],
-    [
-      "bridge",
-      1
-    ],
-    [
-      "crimea",
-      1
-    ],
-    [
-      "environmental",
-      1
-    ],
-    [
-      "protesters",
       1
     ],
     [
@@ -3941,10 +3857,6 @@
       1
     ],
     [
-      "inside",
-      1
-    ],
-    [
       "sentencing",
       1
     ],
@@ -3961,6 +3873,10 @@
       1
     ],
     [
+      "house",
+      1
+    ],
+    [
       "fans",
       1
     ],
@@ -3974,10 +3890,6 @@
     ],
     [
       "blockbuster",
-      1
-    ],
-    [
-      "released",
       1
     ],
     [
@@ -4005,15 +3917,15 @@
       1
     ],
     [
+      "his",
+      1
+    ],
+    [
       "stunning",
       1
     ],
     [
       "exam",
-      1
-    ],
-    [
-      "results",
       1
     ],
     [
@@ -4026,10 +3938,6 @@
     ],
     [
       "cheating",
-      1
-    ],
-    [
-      "found",
       1
     ],
     [
@@ -4046,6 +3954,10 @@
     ],
     [
       "mountains",
+      1
+    ],
+    [
+      "despite",
       1
     ],
     [
@@ -4097,63 +4009,83 @@
       1
     ],
     [
-      "activist",
+      "make",
       1
     ],
     [
-      "joshua",
+      "unsettling",
       1
     ],
     [
-      "wong",
+      "spiky",
       1
     ],
     [
-      "jailed",
+      "outfits",
       1
     ],
     [
-      "friends",
+      "tools",
       1
     ],
     [
-      "worried",
+      "used",
       1
     ],
     [
-      "forget",
+      "child",
       1
     ],
     [
-      "him",
+      "labourer",
       1
     ],
     [
-      "soldier",
+      "approves",
       1
     ],
     [
-      "convicted",
+      "sweeping",
       1
     ],
     [
-      "maduro",
+      "overhaul",
       1
     ],
     [
-      "raid",
+      "college",
       1
     ],
     [
-      "bets",
+      "sports",
       1
     ],
     [
-      "here",
+      "sending",
       1
     ],
     [
-      "know",
+      "gather",
+      1
+    ],
+    [
+      "biggest",
+      1
+    ],
+    [
+      "protest",
+      1
+    ],
+    [
+      "yet",
+      1
+    ],
+    [
+      "since",
+      1
+    ],
+    [
+      "prime",
       1
     ],
     [
@@ -4169,11 +4101,23 @@
       1
     ],
     [
+      "storms",
+      1
+    ],
+    [
       "threaten",
       1
     ],
     [
+      "deport",
+      1
+    ],
+    [
       "in-laws",
+      1
+    ],
+    [
+      "take",
       1
     ],
     [
@@ -4190,6 +4134,10 @@
     ],
     [
       "fuel",
+      1
+    ],
+    [
+      "costs",
       1
     ],
     [
@@ -4221,151 +4169,11 @@
       1
     ],
     [
-      "openai",
-      1
-    ],
-    [
       "prioritized",
       1
     ],
     [
       "winning",
-      1
-    ],
-    [
-      "mlb",
-      1
-    ],
-    [
-      "commissioner",
-      1
-    ],
-    [
-      "manfred",
-      1
-    ],
-    [
-      "sends",
-      1
-    ],
-    [
-      "clubs",
-      1
-    ],
-    [
-      "pride",
-      1
-    ],
-    [
-      "night",
-      1
-    ],
-    [
-      "uniforms",
-      1
-    ],
-    [
-      "longer",
-      1
-    ],
-    [
-      "allowed",
-      1
-    ],
-    [
-      "ethics",
-      1
-    ],
-    [
-      "panel",
-      1
-    ],
-    [
-      "refers",
-      1
-    ],
-    [
-      "rep",
-      1
-    ],
-    [
-      "cory",
-      1
-    ],
-    [
-      "mills",
-      1
-    ],
-    [
-      "criminal",
-      1
-    ],
-    [
-      "investigation",
-      1
-    ],
-    [
-      "passes",
-      1
-    ],
-    [
-      "long-awaited",
-      1
-    ],
-    [
-      "farm",
-      1
-    ],
-    [
-      "2-year",
-      1
-    ],
-    [
-      "delay",
-      1
-    ],
-    [
-      "federal",
-      1
-    ],
-    [
-      "snap",
-      1
-    ],
-    [
-      "cuts",
-      1
-    ],
-    [
-      "cheaper",
-      1
-    ],
-    [
-      "gasoline",
-      1
-    ],
-    [
-      "way",
-      1
-    ],
-    [
-      "votes",
-      1
-    ],
-    [
-      "make",
-      1
-    ],
-    [
-      "e15",
-      1
-    ],
-    [
-      "legal",
-      1
-    ],
-    [
-      "year-round",
       1
     ],
     [
@@ -4413,6 +4221,10 @@
       1
     ],
     [
+      "warns",
+      1
+    ],
+    [
       "egypt",
       1
     ],
@@ -4429,19 +4241,11 @@
       1
     ],
     [
-      "board",
-      1
-    ],
-    [
       "peace",
       1
     ],
     [
       "museveni",
-      1
-    ],
-    [
-      "son",
       1
     ],
     [
@@ -4465,11 +4269,7 @@
       1
     ],
     [
-      "call",
-      1
-    ],
-    [
-      "release",
+      "diplomats",
       1
     ],
     [
@@ -4478,6 +4278,10 @@
     ],
     [
       "uae",
+      1
+    ],
+    [
+      "role",
       1
     ],
     [
@@ -4490,6 +4294,34 @@
     ],
     [
       "war",
+      1
+    ],
+    [
+      "did",
+      1
+    ],
+    [
+      "banned",
+      1
+    ],
+    [
+      "practicing",
+      1
+    ],
+    [
+      "medicine",
+      1
+    ],
+    [
+      "canada",
+      1
+    ],
+    [
+      "get",
+      1
+    ],
+    [
+      "certified",
       1
     ],
     [
@@ -4541,10 +4373,6 @@
       1
     ],
     [
-      "kills",
-      1
-    ],
-    [
       "peru",
       1
     ],
@@ -4593,34 +4421,6 @@
       1
     ],
     [
-      "canada",
-      1
-    ],
-    [
-      "cites",
-      1
-    ],
-    [
-      "racial",
-      1
-    ],
-    [
-      "profiling",
-      1
-    ],
-    [
-      "forbidding",
-      1
-    ],
-    [
-      "arbitrary",
-      1
-    ],
-    [
-      "stops",
-      1
-    ],
-    [
       "tells",
       1
     ],
@@ -4665,6 +4465,14 @@
       1
     ],
     [
+      "dalai",
+      1
+    ],
+    [
+      "lama",
+      1
+    ],
+    [
       "comment",
       1
     ],
@@ -4685,10 +4493,6 @@
       1
     ],
     [
-      "florida",
-      1
-    ],
-    [
       "snowfall",
       1
     ],
@@ -4701,7 +4505,7 @@
       1
     ],
     [
-      "chaos",
+      "said",
       1
     ],
     [
@@ -4761,6 +4565,10 @@
       1
     ],
     [
+      "battle",
+      1
+    ],
+    [
       "qantas",
       1
     ],
@@ -4809,6 +4617,10 @@
       1
     ],
     [
+      "far",
+      1
+    ],
+    [
       "find",
       1
     ],
@@ -4822,6 +4634,10 @@
     ],
     [
       "trees",
+      1
+    ],
+    [
+      "offer",
       1
     ],
     [
@@ -4925,11 +4741,39 @@
       1
     ],
     [
+      "fuelling",
+      1
+    ],
+    [
+      "injure",
+      1
+    ],
+    [
+      "updates",
+      1
+    ],
+    [
+      "condemns",
+      1
+    ],
+    [
+      "rightwing",
+      1
+    ],
+    [
       "twenty-nine",
       1
     ],
     [
       "during",
+      1
+    ],
+    [
+      "against",
+      1
+    ],
+    [
+      "administration",
       1
     ],
     [
@@ -4961,6 +4805,10 @@
       1
     ],
     [
+      "months",
+      1
+    ],
+    [
       "carrying",
       1
     ],
@@ -4969,55 +4817,7 @@
       1
     ],
     [
-      "miliband",
-      1
-    ],
-    [
-      "renewing",
-      1
-    ],
-    [
-      "hostilities",
-      1
-    ],
-    [
-      "iran",
-      1
-    ],
-    [
-      "gadi",
-      1
-    ],
-    [
-      "eisenkot",
-      1
-    ],
-    [
-      "right",
-      1
-    ],
-    [
-      "inciting",
-      1
-    ],
-    [
-      "racist",
-      1
-    ],
-    [
-      "violence",
-      1
-    ],
-    [
-      "attacks",
-      1
-    ],
-    [
-      "palestinians",
-      1
-    ],
-    [
-      "search",
+      "special",
       1
     ],
     [
@@ -5030,10 +4830,6 @@
     ],
     [
       "pictures",
-      1
-    ],
-    [
-      "going",
       1
     ],
     [
@@ -5138,10 +4934,6 @@
     ],
     [
       "pdc",
-      1
-    ],
-    [
-      "world",
       1
     ],
     [
@@ -5257,10 +5049,6 @@
       1
     ],
     [
-      "doctor",
-      1
-    ],
-    [
       "doom",
       1
     ],
@@ -5333,14 +5121,6 @@
       1
     ],
     [
-      "timoth",
-      1
-    ],
-    [
-      "chalamet",
-      1
-    ],
-    [
       "patrick",
       1
     ],
@@ -5358,6 +5138,10 @@
     ],
     [
       "events",
+      1
+    ],
+    [
+      "endgame",
       1
     ],
     [
@@ -5565,10 +5349,6 @@
       1
     ],
     [
-      "michael",
-      1
-    ],
-    [
       "curt",
       1
     ],
@@ -5578,10 +5358,6 @@
     ],
     [
       "fantastic",
-      1
-    ],
-    [
-      "four",
       1
     ],
     [
@@ -5603,20 +5379,24 @@
   ],
   "bigram_frequencies": [
     [
-      "new york",
-      6
-    ],
-    [
-      "york times",
-      5
+      "dune part",
+      4
     ],
     [
       "financial times",
-      4
+      3
     ],
     [
-      "dune part",
-      4
+      "new york",
+      3
+    ],
+    [
+      "york times",
+      3
+    ],
+    [
+      "tel aviv",
+      3
     ],
     [
       "somali refugees",
@@ -5639,51 +5419,111 @@
       3
     ],
     [
+      "nikkei asia",
+      2
+    ],
+    [
       "agrees acquire",
       2
     ],
     [
-      "against new",
+      "aviv protests",
       2
     ],
     [
-      "holiday travel",
+      "turn violent",
       2
     ],
     [
-      "cbs news",
+      "million americans",
       2
     ],
     [
-      "rubio says",
+      "americans have",
       2
     ],
     [
-      "says somali",
+      "have vote",
       2
     ],
     [
-      "refugees threat",
+      "vote congress",
       2
     ],
     [
-      "threat moves",
+      "congress represents",
       2
     ],
     [
-      "moves deport",
+      "soldier convicted",
       2
     ],
     [
-      "deport thousands",
+      "convicted fraud",
       2
     ],
     [
-      "washington post",
+      "fraud maduro",
       2
     ],
     [
-      "trump administration",
+      "maduro raid",
+      2
+    ],
+    [
+      "raid bets",
+      2
+    ],
+    [
+      "bets here",
+      2
+    ],
+    [
+      "here know",
+      2
+    ],
+    [
+      "nbc news",
+      2
+    ],
+    [
+      "serbia seeks",
+      2
+    ],
+    [
+      "seeks international",
+      2
+    ],
+    [
+      "international help",
+      2
+    ],
+    [
+      "romania accuses",
+      2
+    ],
+    [
+      "accuses russia",
+      2
+    ],
+    [
+      "know trump",
+      2
+    ],
+    [
+      "trump accounts",
+      2
+    ],
+    [
+      "accounts its",
+      2
+    ],
+    [
+      "its gift",
+      2
+    ],
+    [
+      "timoth chalamet",
       2
     ],
     [
@@ -5691,7 +5531,7 @@
       2
     ],
     [
-      "dalai lama",
+      "israeli eisenkot",
       2
     ],
     [
@@ -5715,10 +5555,6 @@
       2
     ],
     [
-      "tel aviv",
-      2
-    ],
-    [
       "luigi mangione",
       2
     ],
@@ -5728,6 +5564,10 @@
     ],
     [
       "genevi bujold",
+      2
+    ],
+    [
+      "police injured",
       2
     ],
     [
@@ -5747,6 +5587,158 @@
       2
     ],
     [
+      "block anthropic",
+      1
+    ],
+    [
+      "anthropic traffic",
+      1
+    ],
+    [
+      "traffic websites",
+      1
+    ],
+    [
+      "cloudflare blocks",
+      1
+    ],
+    [
+      "blocks users",
+      1
+    ],
+    [
+      "users try",
+      1
+    ],
+    [
+      "try avoid",
+      1
+    ],
+    [
+      "avoid fingerprinted",
+      1
+    ],
+    [
+      "found forever",
+      1
+    ],
+    [
+      "forever chemicals",
+      1
+    ],
+    [
+      "chemicals sewage",
+      1
+    ],
+    [
+      "sewage sludge",
+      1
+    ],
+    [
+      "sludge milk",
+      1
+    ],
+    [
+      "milk beef",
+      1
+    ],
+    [
+      "beef downplayed",
+      1
+    ],
+    [
+      "downplayed risk",
+      1
+    ],
+    [
+      "40c3 schedule",
+      1
+    ],
+    [
+      "schedule calendar",
+      1
+    ],
+    [
+      "google confirms",
+      1
+    ],
+    [
+      "confirms sign-in",
+      1
+    ],
+    [
+      "sign-in requirement",
+      1
+    ],
+    [
+      "requirement extensive",
+      1
+    ],
+    [
+      "extensive search",
+      1
+    ],
+    [
+      "search results",
+      1
+    ],
+    [
+      "show web",
+      1
+    ],
+    [
+      "web browser",
+      1
+    ],
+    [
+      "browser going",
+      1
+    ],
+    [
+      "going rabbit",
+      1
+    ],
+    [
+      "rabbit holes",
+      1
+    ],
+    [
+      "archives remain",
+      1
+    ],
+    [
+      "remain open",
+      1
+    ],
+    [
+      "open age",
+      1
+    ],
+    [
+      "typescript new",
+      1
+    ],
+    [
+      "new content",
+      1
+    ],
+    [
+      "content mapper",
+      1
+    ],
+    [
+      "mapper api",
+      1
+    ],
+    [
+      "api big",
+      1
+    ],
+    [
+      "big deal",
+      1
+    ],
+    [
       "amd venice",
       1
     ],
@@ -5764,26 +5756,6 @@
     ],
     [
       "data canals",
-      1
-    ],
-    [
-      "cheapest fastest",
-      1
-    ],
-    [
-      "fastest uncensored",
-      1
-    ],
-    [
-      "uncensored deepseek",
-      1
-    ],
-    [
-      "deepseek flash",
-      1
-    ],
-    [
-      "flash token",
       1
     ],
     [
@@ -5812,22 +5784,6 @@
     ],
     [
       "dect chip",
-      1
-    ],
-    [
-      "claudnt chatbot",
-      1
-    ],
-    [
-      "chatbot refuses",
-      1
-    ],
-    [
-      "refuses every",
-      1
-    ],
-    [
-      "every request",
       1
     ],
     [
@@ -5867,46 +5823,6 @@
       1
     ],
     [
-      "sshush policy-aware",
-      1
-    ],
-    [
-      "policy-aware ssh",
-      1
-    ],
-    [
-      "ssh agent",
-      1
-    ],
-    [
-      "signal desktop",
-      1
-    ],
-    [
-      "desktop retains",
-      1
-    ],
-    [
-      "retains contact",
-      1
-    ],
-    [
-      "contact info",
-      1
-    ],
-    [
-      "info after",
-      1
-    ],
-    [
-      "after delete",
-      1
-    ],
-    [
-      "delete chat",
-      1
-    ],
-    [
       "mateo rez",
       1
     ],
@@ -5932,26 +5848,6 @@
     ],
     [
       "x-ray scalpel",
-      1
-    ],
-    [
-      "tell linkedin",
-      1
-    ],
-    [
-      "linkedin resorting",
-      1
-    ],
-    [
-      "resorting fraud",
-      1
-    ],
-    [
-      "fraud sell",
-      1
-    ],
-    [
-      "sell premium",
       1
     ],
     [
@@ -5992,10 +5888,6 @@
     ],
     [
       "din weaving",
-      1
-    ],
-    [
-      "precision clock",
       1
     ],
     [
@@ -6107,43 +5999,507 @@
       1
     ],
     [
-      "digital watercolors",
+      "look chan",
       1
     ],
     [
-      "watercolors postcards",
+      "chan zuckerberg",
       1
     ],
     [
-      "misspelling 1k-year-old",
+      "zuckerberg initiative",
       1
     ],
     [
-      "1k-year-old sword",
+      "initiative biohub",
       1
     ],
     [
-      "sword suggests",
+      "biohub released",
       1
     ],
     [
-      "suggests even",
+      "released open-source",
       1
     ],
     [
-      "even vikings",
+      "open-source world",
       1
     ],
     [
-      "vikings had",
+      "world model",
       1
     ],
     [
-      "had designer",
+      "model protein",
       1
     ],
     [
-      "designer knockoffs",
+      "protein biology",
+      1
+    ],
+    [
+      "biology advance",
+      1
+    ],
+    [
+      "advance ai-driven",
+      1
+    ],
+    [
+      "ai-driven medical",
+      1
+    ],
+    [
+      "medical research",
+      1
+    ],
+    [
+      "research harry",
+      1
+    ],
+    [
+      "harry mccracken",
+      1
+    ],
+    [
+      "mccracken fast",
+      1
+    ],
+    [
+      "fast company",
+      1
+    ],
+    [
+      "global data",
+      1
+    ],
+    [
+      "data centers",
+      1
+    ],
+    [
+      "centers india",
+      1
+    ],
+    [
+      "india asia",
+      1
+    ],
+    [
+      "asia second-largest",
+      1
+    ],
+    [
+      "second-largest data",
+      1
+    ],
+    [
+      "data center",
+      1
+    ],
+    [
+      "center market",
+      1
+    ],
+    [
+      "market face",
+      1
+    ],
+    [
+      "face high",
+      1
+    ],
+    [
+      "high water",
+      1
+    ],
+    [
+      "water stress",
+      1
+    ],
+    [
+      "stress decade",
+      1
+    ],
+    [
+      "decade public",
+      1
+    ],
+    [
+      "public backlash",
+      1
+    ],
+    [
+      "backlash grows",
+      1
+    ],
+    [
+      "grows financial",
+      1
+    ],
+    [
+      "terray therapeutics",
+      1
+    ],
+    [
+      "therapeutics uses",
+      1
+    ],
+    [
+      "uses accelerate",
+      1
+    ],
+    [
+      "accelerate small-molecule",
+      1
+    ],
+    [
+      "small-molecule drug",
+      1
+    ],
+    [
+      "drug development",
+      1
+    ],
+    [
+      "development raised",
+      1
+    ],
+    [
+      "raised 157m",
+      1
+    ],
+    [
+      "157m series",
+      1
+    ],
+    [
+      "series led",
+      1
+    ],
+    [
+      "led apandion",
+      1
+    ],
+    [
+      "apandion participation",
+      1
+    ],
+    [
+      "participation nvidia",
+      1
+    ],
+    [
+      "nvidia michael",
+      1
+    ],
+    [
+      "michael gibney",
+      1
+    ],
+    [
+      "gibney fierce",
+      1
+    ],
+    [
+      "fierce biotech",
+      1
+    ],
+    [
+      "germany-based energy",
+      1
+    ],
+    [
+      "energy environmental",
+      1
+    ],
+    [
+      "environmental commodities",
+      1
+    ],
+    [
+      "commodities marketplace",
+      1
+    ],
+    [
+      "marketplace enmacc",
+      1
+    ],
+    [
+      "enmacc raised",
+      1
+    ],
+    [
+      "raised 75m",
+      1
+    ],
+    [
+      "75m led",
+      1
+    ],
+    [
+      "led sixth",
+      1
+    ],
+    [
+      "sixth street",
+      1
+    ],
+    [
+      "street enmacc",
+      1
+    ],
+    [
+      "enmacc lets",
+      1
+    ],
+    [
+      "lets users",
+      1
+    ],
+    [
+      "users deploy",
+      1
+    ],
+    [
+      "deploy agents",
+      1
+    ],
+    [
+      "agents arrange",
+      1
+    ],
+    [
+      "arrange trades",
+      1
+    ],
+    [
+      "trades charles",
+      1
+    ],
+    [
+      "charles gorrivan",
+      1
+    ],
+    [
+      "gorrivan bloomberg",
+      1
+    ],
+    [
+      "japanese sovereign",
+      1
+    ],
+    [
+      "sovereign consortium",
+      1
+    ],
+    [
+      "consortium noetra",
+      1
+    ],
+    [
+      "noetra led",
+      1
+    ],
+    [
+      "led softbank",
+      1
+    ],
+    [
+      "softbank sony",
+      1
+    ],
+    [
+      "sony honda",
+      1
+    ],
+    [
+      "honda others",
+      1
+    ],
+    [
+      "others releases",
+      1
+    ],
+    [
+      "releases two",
+      1
+    ],
+    [
+      "two physical",
+      1
+    ],
+    [
+      "physical foundation",
+      1
+    ],
+    [
+      "foundation models",
+      1
+    ],
+    [
+      "models says",
+      1
+    ],
+    [
+      "says outperform",
+      1
+    ],
+    [
+      "outperform qwen3",
+      1
+    ],
+    [
+      "qwen3 nikkei",
+      1
+    ],
+    [
+      "sterling offers",
+      1
+    ],
+    [
+      "offers 30-per-month",
+      1
+    ],
+    [
+      "30-per-month stock",
+      1
+    ],
+    [
+      "stock research",
+      1
+    ],
+    [
+      "research subscriptions",
+      1
+    ],
+    [
+      "subscriptions retail",
+      1
+    ],
+    [
+      "retail investors",
+      1
+    ],
+    [
+      "investors raised",
+      1
+    ],
+    [
+      "raised 30m",
+      1
+    ],
+    [
+      "30m seed",
+      1
+    ],
+    [
+      "seed 125m",
+      1
+    ],
+    [
+      "125m valuation",
+      1
+    ],
+    [
+      "valuation led",
+      1
+    ],
+    [
+      "led lightspeed",
+      1
+    ],
+    [
+      "lightspeed ribbit",
+      1
+    ],
+    [
+      "ribbit natalie",
+      1
+    ],
+    [
+      "natalie breymeyer",
+      1
+    ],
+    [
+      "breymeyer axios",
+      1
+    ],
+    [
+      "japanese nand",
+      1
+    ],
+    [
+      "nand maker",
+      1
+    ],
+    [
+      "maker kioxia",
+      1
+    ],
+    [
+      "kioxia agrees",
+      1
+    ],
+    [
+      "acquire tip",
+      1
+    ],
+    [
+      "tip toshiba",
+      1
+    ],
+    [
+      "toshiba philippine",
+      1
+    ],
+    [
+      "philippine ssd",
+      1
+    ],
+    [
+      "ssd assembly",
+      1
+    ],
+    [
+      "assembly plant",
+      1
+    ],
+    [
+      "plant 186m",
+      1
+    ],
+    [
+      "186m strengthen",
+      1
+    ],
+    [
+      "strengthen its",
+      1
+    ],
+    [
+      "its supply",
+      1
+    ],
+    [
+      "supply capacity",
+      1
+    ],
+    [
+      "capacity amid",
+      1
+    ],
+    [
+      "amid ai-driven",
+      1
+    ],
+    [
+      "ai-driven demand",
+      1
+    ],
+    [
+      "demand nikkei",
       1
     ],
     [
@@ -6707,499 +7063,35 @@
       1
     ],
     [
-      "anthropic plan",
+      "netanyahu calls",
       1
     ],
     [
-      "plan block",
+      "calls toppling",
       1
     ],
     [
-      "block claude",
+      "toppling eisenkot",
       1
     ],
     [
-      "claude llm",
+      "eisenkot government",
       1
     ],
     [
-      "llm pretraining",
+      "government tel",
       1
     ],
     [
-      "pretraining research",
+      "protests again",
       1
     ],
     [
-      "research presumes",
+      "again turn",
       1
     ],
     [
-      "presumes knowledge",
-      1
-    ],
-    [
-      "knowledge societal",
-      1
-    ],
-    [
-      "societal risk",
-      1
-    ],
-    [
-      "risk closer",
-      1
-    ],
-    [
-      "closer its",
-      1
-    ],
-    [
-      "its endgame",
-      1
-    ],
-    [
-      "endgame nathan",
-      1
-    ],
-    [
-      "nathan lambert",
-      1
-    ],
-    [
-      "lambert interconnects",
-      1
-    ],
-    [
-      "axa ceo",
-      1
-    ],
-    [
-      "ceo thomas",
-      1
-    ],
-    [
-      "thomas buberl",
-      1
-    ],
-    [
-      "buberl impact",
-      1
-    ],
-    [
-      "impact his",
-      1
-    ],
-    [
-      "his insurance",
-      1
-    ],
-    [
-      "insurance company",
-      1
-    ],
-    [
-      "company insurance",
-      1
-    ],
-    [
-      "insurance industry",
-      1
-    ],
-    [
-      "industry using",
-      1
-    ],
-    [
-      "using chinese",
-      1
-    ],
-    [
-      "chinese models",
-      1
-    ],
-    [
-      "models become",
-      1
-    ],
-    [
-      "become unavoidable",
-      1
-    ],
-    [
-      "unavoidable lee",
-      1
-    ],
-    [
-      "lee harris",
-      1
-    ],
-    [
-      "harris financial",
-      1
-    ],
-    [
-      "crypto theft",
-      1
-    ],
-    [
-      "theft hit",
-      1
-    ],
-    [
-      "hit record",
-      1
-    ],
-    [
-      "record 10b",
-      1
-    ],
-    [
-      "10b 34b",
-      1
-    ],
-    [
-      "34b across",
-      1
-    ],
-    [
-      "across incidents",
-      1
-    ],
-    [
-      "incidents yoy",
-      1
-    ],
-    [
-      "yoy north",
-      1
-    ],
-    [
-      "north korea-linked",
-      1
-    ],
-    [
-      "korea-linked attackers",
-      1
-    ],
-    [
-      "attackers suspected",
-      1
-    ],
-    [
-      "suspected stealing",
-      1
-    ],
-    [
-      "stealing chainalysis",
-      1
-    ],
-    [
-      "look micron",
-      1
-    ],
-    [
-      "micron planned",
-      1
-    ],
-    [
-      "planned 100b",
-      1
-    ],
-    [
-      "100b megafab",
-      1
-    ],
-    [
-      "megafab near",
-      1
-    ],
-    [
-      "near syracuse",
-      1
-    ],
-    [
-      "syracuse aims",
-      1
-    ],
-    [
-      "aims employ",
-      1
-    ],
-    [
-      "employ people",
-      1
-    ],
-    [
-      "people broadly",
-      1
-    ],
-    [
-      "broadly popular",
-      1
-    ],
-    [
-      "popular locally",
-      1
-    ],
-    [
-      "locally despite",
-      1
-    ],
-    [
-      "despite national",
-      1
-    ],
-    [
-      "national anti-ai",
-      1
-    ],
-    [
-      "anti-ai sentiment",
-      1
-    ],
-    [
-      "sentiment cnbc",
-      1
-    ],
-    [
-      "profile coreweave",
-      1
-    ],
-    [
-      "coreweave pays",
-      1
-    ],
-    [
-      "pays 850m",
-      1
-    ],
-    [
-      "850m quarterly",
-      1
-    ],
-    [
-      "quarterly interest",
-      1
-    ],
-    [
-      "interest lost",
-      1
-    ],
-    [
-      "lost 709m",
-      1
-    ],
-    [
-      "709m plans",
-      1
-    ],
-    [
-      "plans spend",
-      1
-    ],
-    [
-      "spend 39b",
-      1
-    ],
-    [
-      "39b fiscal",
-      1
-    ],
-    [
-      "fiscal year",
-      1
-    ],
-    [
-      "year its",
-      1
-    ],
-    [
-      "its expected",
-      1
-    ],
-    [
-      "expected revenue",
-      1
-    ],
-    [
-      "revenue rob",
-      1
-    ],
-    [
-      "rob copeland",
-      1
-    ],
-    [
-      "copeland new",
-      1
-    ],
-    [
-      "indeed software",
-      1
-    ],
-    [
-      "software jobs",
-      1
-    ],
-    [
-      "jobs mentioning",
-      1
-    ],
-    [
-      "mentioning agentic",
-      1
-    ],
-    [
-      "agentic rose",
-      1
-    ],
-    [
-      "rose january",
-      1
-    ],
-    [
-      "january november",
-      1
-    ],
-    [
-      "november roles",
-      1
-    ],
-    [
-      "roles often",
-      1
-    ],
-    [
-      "often offer",
-      1
-    ],
-    [
-      "offer higher",
-      1
-    ],
-    [
-      "higher salaries",
-      1
-    ],
-    [
-      "salaries across",
-      1
-    ],
-    [
-      "across industries",
-      1
-    ],
-    [
-      "industries clara",
-      1
-    ],
-    [
-      "clara murray",
-      1
-    ],
-    [
-      "murray financial",
-      1
-    ],
-    [
-      "firm haveli",
-      1
-    ],
-    [
-      "haveli investments",
-      1
-    ],
-    [
-      "investments agrees",
-      1
-    ],
-    [
-      "acquire take",
-      1
-    ],
-    [
-      "take private",
-      1
-    ],
-    [
-      "private montreal-based",
-      1
-    ],
-    [
-      "montreal-based tecsys",
-      1
-    ],
-    [
-      "tecsys sells",
-      1
-    ],
-    [
-      "sells healthcare",
-      1
-    ],
-    [
-      "healthcare distribution",
-      1
-    ],
-    [
-      "distribution supply",
-      1
-    ],
-    [
-      "supply chain",
-      1
-    ],
-    [
-      "chain software",
-      1
-    ],
-    [
-      "software 621m",
-      1
-    ],
-    [
-      "621m josh",
-      1
-    ],
-    [
-      "josh scott",
-      1
-    ],
-    [
-      "scott betakit",
-      1
-    ],
-    [
-      "thousands join",
-      1
-    ],
-    [
-      "join israel",
-      1
-    ],
-    [
-      "israel biggest",
-      1
-    ],
-    [
-      "biggest protest",
-      1
-    ],
-    [
-      "protest yet",
-      1
-    ],
-    [
-      "yet against",
-      1
-    ],
-    [
-      "new government",
-      1
-    ],
-    [
-      "government jazeera",
+      "violent reuters",
       1
     ],
     [
@@ -7247,235 +7139,87 @@
       1
     ],
     [
-      "powerful christmas",
+      "represents npr",
       1
     ],
     [
-      "christmas week",
+      "police arrest",
       1
     ],
     [
-      "week storm",
+      "arrest hundreds",
       1
     ],
     [
-      "storm threatens",
+      "hundreds anti-government",
       1
     ],
     [
-      "threatens holiday",
+      "anti-government protests",
       1
     ],
     [
-      "travel millions",
+      "protests erupt",
       1
     ],
     [
-      "millions snow",
+      "erupt across",
       1
     ],
     [
-      "snow severe",
+      "across france",
       1
     ],
     [
-      "severe storms",
+      "france amid",
       1
     ],
     [
-      "storms flooding",
+      "amid christmas",
       1
     ],
     [
-      "flooding fox",
+      "christmas rush",
       1
     ],
     [
-      "fox weather",
+      "rush reuters",
       1
     ],
     [
-      "supreme court",
+      "huge storm",
       1
     ],
     [
-      "court memo",
+      "storm threatening",
       1
     ],
     [
-      "memo dobbs",
+      "threatening christmas",
       1
     ],
     [
-      "dobbs leak",
+      "christmas travel",
       1
     ],
     [
-      "leak inquiry",
+      "travel east",
       1
     ],
     [
-      "inquiry shows",
+      "east coast",
       1
     ],
     [
-      "shows battle",
+      "coast know",
       1
     ],
     [
-      "battle justice",
+      "know jazeera",
       1
     ],
     [
-      "justice dept",
-      1
-    ],
-    [
-      "dept new",
-      1
-    ],
-    [
-      "cuba leader",
-      1
-    ],
-    [
-      "leader warns",
-      1
-    ],
-    [
-      "warns hell",
-      1
-    ],
-    [
-      "hell earth",
-      1
-    ],
-    [
-      "earth attacked",
-      1
-    ],
-    [
-      "attacked tensions",
-      1
-    ],
-    [
-      "tensions rise",
-      1
-    ],
-    [
-      "rise jazeera",
-      1
-    ],
-    [
-      "diplomats sounded",
-      1
-    ],
-    [
-      "sounded alarms",
-      1
-    ],
-    [
-      "alarms months",
-      1
-    ],
-    [
-      "months before",
-      1
-    ],
-    [
-      "before commerce",
-      1
-    ],
-    [
-      "commerce added",
-      1
-    ],
-    [
-      "added suspect",
-      1
-    ],
-    [
-      "suspect firm",
-      1
-    ],
-    [
-      "firm official",
-      1
-    ],
-    [
-      "official chip",
-      1
-    ],
-    [
-      "chip smuggling",
-      1
-    ],
-    [
-      "smuggling blacklist",
-      1
-    ],
-    [
-      "blacklist cbs",
-      1
-    ],
-    [
-      "witness called",
-      1
-    ],
-    [
-      "called reported",
-      1
-    ],
-    [
-      "reported threat",
-      1
-    ],
-    [
-      "threat made",
-      1
-    ],
-    [
-      "made san",
-      1
-    ],
-    [
-      "san francisco",
-      1
-    ],
-    [
-      "francisco driver",
-      1
-    ],
-    [
-      "driver fatal",
-      1
-    ],
-    [
-      "fatal road",
-      1
-    ],
-    [
-      "road rage",
-      1
-    ],
-    [
-      "rage shooting",
-      1
-    ],
-    [
-      "shooting nbc",
-      1
-    ],
-    [
-      "nbc news",
-      1
-    ],
-    [
-      "killed latest",
-      1
-    ],
-    [
-      "latest strike",
+      "know npr",
       1
     ],
     [
@@ -7491,303 +7235,263 @@
       1
     ],
     [
-      "boat caribbean",
+      "boat kills",
       1
     ],
     [
-      "caribbean pentagon",
+      "kills four",
       1
     ],
     [
-      "pentagon says",
+      "four people",
       1
     ],
     [
-      "says cbs",
+      "people caribbean",
       1
     ],
     [
-      "thousands npr",
+      "caribbean jazeera",
       1
     ],
     [
-      "trump officials",
+      "charged deadly",
       1
     ],
     [
-      "officials approve",
+      "deadly campsite",
       1
     ],
     [
-      "approve arms",
+      "campsite shooting",
       1
     ],
     [
-      "arms sale",
+      "shooting florida",
       1
     ],
     [
-      "sale israel",
+      "florida state",
       1
     ],
     [
-      "israel democratic",
+      "state student",
       1
     ],
     [
-      "democratic objections",
+      "student nbc",
       1
     ],
     [
-      "objections washington",
+      "refugees feel",
       1
     ],
     [
-      "jordan execute",
+      "feel fresh",
       1
     ],
     [
-      "execute three",
+      "fresh fear",
       1
     ],
     [
-      "three men",
+      "fear after",
       1
     ],
     [
-      "men deadly",
+      "after rubio",
       1
     ],
     [
-      "deadly church",
+      "rubio deportation",
       1
     ],
     [
-      "church attack",
+      "deportation threat",
       1
     ],
     [
-      "attack state",
+      "threat new",
       1
     ],
     [
-      "state media",
+      "alex pretti",
       1
     ],
     [
-      "media say",
+      "pretti killer",
       1
     ],
     [
-      "say jazeera",
+      "killer case",
       1
     ],
     [
-      "france deploys",
+      "case decided",
       1
     ],
     [
-      "deploys police",
+      "decided supreme",
       1
     ],
     [
-      "police stanch",
+      "supreme court",
       1
     ],
     [
-      "stanch protests",
+      "court slate",
       1
     ],
     [
-      "protests high",
+      "help investigating",
       1
     ],
     [
-      "high costs",
+      "investigating factory",
       1
     ],
     [
-      "costs washington",
+      "factory blast",
       1
     ],
     [
-      "said blame",
+      "blast amid",
       1
     ],
     [
-      "blame russian",
+      "amid reports",
       1
     ],
     [
-      "russian spies",
+      "reports russian",
       1
     ],
     [
-      "spies deadly",
+      "russian involvement",
       1
     ],
     [
-      "deadly serbian",
+      "involvement cnn",
       1
     ],
     [
-      "serbian factory",
+      "russia attacks",
       1
     ],
     [
-      "factory explosions",
+      "attacks ships",
       1
     ],
     [
-      "explosions seattle",
+      "ships f-16",
       1
     ],
     [
-      "seattle times",
+      "f-16 shoots",
       1
     ],
     [
-      "hits online",
+      "shoots drone",
       1
     ],
     [
-      "online extremist",
+      "drone nato",
       1
     ],
     [
-      "extremist group",
+      "nato airspace",
       1
     ],
     [
-      "group maniac",
+      "airspace cbs",
       1
     ],
     [
-      "maniac murder",
+      "cbs news",
       1
     ],
     [
-      "murder cult",
+      "hezbollah stages",
       1
     ],
     [
-      "cult foreign",
+      "stages massive",
       1
     ],
     [
-      "foreign terrorist",
+      "massive beirut",
       1
     ],
     [
-      "terrorist designation",
+      "beirut rally",
       1
     ],
     [
-      "designation news",
+      "rally supporters",
       1
     ],
     [
-      "streets southpoint",
+      "supporters call",
       1
     ],
     [
-      "southpoint crowded",
+      "call lebanese",
       1
     ],
     [
-      "crowded last-minute",
+      "lebanese zionist",
       1
     ],
     [
-      "last-minute holiday",
+      "zionist live",
       1
     ],
     [
-      "holiday shoppers",
+      "live ynetnews",
       1
     ],
     [
-      "shoppers super",
+      "india deadliest",
       1
     ],
     [
-      "super saturday",
+      "deadliest mine",
       1
     ],
     [
-      "saturday wral",
+      "mine blast",
       1
     ],
     [
-      "new details",
+      "blast decades",
       1
     ],
     [
-      "details emerge",
+      "decades came",
       1
     ],
     [
-      "emerge trump",
+      "came after",
       1
     ],
     [
-      "administration role",
+      "after safety",
       1
     ],
     [
-      "role nvidia",
+      "safety warnings",
       1
     ],
     [
-      "nvidia ceo",
+      "warnings workers",
       1
     ],
     [
-      "ceo reinstatement",
+      "workers new",
       1
     ],
     [
-      "reinstatement now",
-      1
-    ],
-    [
-      "amazon warns",
-      1
-    ],
-    [
-      "warns nyc",
-      1
-    ],
-    [
-      "nyc delivery",
-      1
-    ],
-    [
-      "delivery law",
-      1
-    ],
-    [
-      "law cost",
-      1
-    ],
-    [
-      "cost jobs",
-      1
-    ],
-    [
-      "jobs add",
-      1
-    ],
-    [
-      "add per",
-      1
-    ],
-    [
-      "per order",
-      1
-    ],
-    [
-      "order newsnation",
+      "gift npr",
       1
     ],
     [
@@ -7823,131 +7527,215 @@
       1
     ],
     [
-      "christmas countdown",
+      "iphone owners",
       1
     ],
     [
-      "countdown wallpapers",
+      "owners claim",
       1
     ],
     [
-      "wallpapers astartes",
+      "claim monday",
       1
     ],
     [
-      "astartes warhammer",
+      "monday apple",
       1
     ],
     [
-      "warhammer community",
+      "apple smartphone",
       1
     ],
     [
-      "jenny mccarthy",
+      "smartphone settlement",
       1
     ],
     [
-      "mccarthy says",
+      "settlement yahoo",
       1
     ],
     [
-      "says almost",
+      "yahoo tech",
       1
     ],
     [
-      "almost died",
+      "streets southpoint",
       1
     ],
     [
-      "died after",
+      "southpoint crowded",
       1
     ],
     [
-      "after wellness",
+      "crowded last-minute",
       1
     ],
     [
-      "wellness treatment",
+      "last-minute holiday",
       1
     ],
     [
-      "treatment caused",
+      "holiday shoppers",
       1
     ],
     [
-      "caused severe",
+      "shoppers super",
       1
     ],
     [
-      "severe diarrhea",
+      "super saturday",
       1
     ],
     [
-      "diarrhea new",
+      "saturday wral",
       1
     ],
     [
-      "york post",
+      "security nightmare",
       1
     ],
     [
-      "gta online",
+      "nightmare hiding",
       1
     ],
     [
-      "online year-end",
+      "hiding inside",
       1
     ],
     [
-      "year-end bet",
+      "inside openai",
       1
     ],
     [
-      "bet sits",
+      "openai skydive",
       1
     ],
     [
-      "sits market",
+      "skydive axios",
       1
     ],
     [
-      "market volume",
+      "top stories",
       1
     ],
     [
-      "volume lands",
+      "stories ios",
       1
     ],
     [
-      "lands hours",
+      "ios released",
       1
     ],
     [
-      "hours shattered",
+      "released ios",
       1
     ],
     [
-      "james bond",
+      "ios beta",
       1
     ],
     [
-      "bond return",
+      "beta apple",
       1
     ],
     [
-      "return first",
+      "apple watch",
       1
     ],
     [
-      "first light",
+      "watch redesigns",
       1
     ],
     [
-      "light sequel",
+      "redesigns macrumors",
       1
     ],
     [
-      "sequel gizmodo",
+      "apple building",
+      1
+    ],
+    [
+      "building siri",
+      1
+    ],
+    [
+      "siri agents",
+      1
+    ],
+    [
+      "agents run",
+      1
+    ],
+    [
+      "run device",
+      1
+    ],
+    [
+      "device 9to5mac",
+      1
+    ],
+    [
+      "galaxy s27",
+      1
+    ],
+    [
+      "s27 ultra",
+      1
+    ],
+    [
+      "ultra release",
+      1
+    ],
+    [
+      "release date",
+      1
+    ],
+    [
+      "date samsung",
+      1
+    ],
+    [
+      "samsung price",
+      1
+    ],
+    [
+      "price problem",
+      1
+    ],
+    [
+      "problem gets",
+      1
+    ],
+    [
+      "gets worse",
+      1
+    ],
+    [
+      "worse forbes",
+      1
+    ],
+    [
+      "chalamet calls",
+      1
+    ],
+    [
+      "calls guardrails",
+      1
+    ],
+    [
+      "guardrails while",
+      1
+    ],
+    [
+      "while hosting",
+      1
+    ],
+    [
+      "hosting snl",
+      1
+    ],
+    [
+      "snl nbc",
       1
     ],
     [
@@ -8015,127 +7803,79 @@
       1
     ],
     [
-      "china pulls",
+      "horoscope sunday",
       1
     ],
     [
-      "pulls dune",
+      "sunday december",
       1
     ],
     [
-      "dune after",
+      "december chicago",
       1
     ],
     [
-      "after costume",
+      "chicago sun-times",
       1
     ],
     [
-      "costume designer",
+      "emilie kiser",
       1
     ],
     [
-      "designer credits",
+      "kiser gives",
       1
     ],
     [
-      "credits dalai",
+      "gives birth",
       1
     ],
     [
-      "lama new",
+      "birth welcomes",
       1
     ],
     [
-      "snl reveals",
+      "welcomes baby",
       1
     ],
     [
-      "reveals host",
+      "baby husband",
       1
     ],
     [
-      "host musical",
+      "husband nearly",
       1
     ],
     [
-      "musical guest",
+      "nearly years",
       1
     ],
     [
-      "guest ahead",
+      "years after",
       1
     ],
     [
-      "ahead christmas",
+      "after son",
       1
     ],
     [
-      "christmas show",
+      "son trigg",
       1
     ],
     [
-      "show guess",
+      "trigg death",
       1
     ],
     [
-      "guess usa",
+      "death news",
       1
     ],
     [
-      "usa today",
+      "thomas castellanos",
       1
     ],
     [
-      "rae sremmurd",
-      1
-    ],
-    [
-      "sremmurd jay",
-      1
-    ],
-    [
-      "jay sremm",
-      1
-    ],
-    [
-      "sremm shot",
-      1
-    ],
-    [
-      "shot outside",
-      1
-    ],
-    [
-      "outside waffle",
-      1
-    ],
-    [
-      "waffle house",
-      1
-    ],
-    [
-      "house tmz",
-      1
-    ],
-    [
-      "mensah miami",
-      1
-    ],
-    [
-      "miami complete",
-      1
-    ],
-    [
-      "complete comeback",
-      1
-    ],
-    [
-      "comeback stun",
-      1
-    ],
-    [
-      "stun texas",
+      "castellanos texas",
       1
     ],
     [
@@ -8143,203 +7883,163 @@
       1
     ],
     [
-      "tech 2ot",
+      "tech suffer",
       1
     ],
     [
-      "2ot espn",
+      "suffer cfp",
       1
     ],
     [
-      "chicago bears",
+      "cfp heartbreak",
       1
     ],
     [
-      "bears buffalo",
+      "heartbreak 2ot",
       1
     ],
     [
-      "buffalo bills",
+      "2ot loss",
       1
     ],
     [
-      "bills live",
+      "loss miami",
       1
     ],
     [
-      "live score",
+      "miami espn",
       1
     ],
     [
-      "score stats",
+      "braylon staley",
       1
     ],
     [
-      "stats december",
+      "staley posts",
       1
     ],
     [
-      "december gametracker",
+      "posts heartbreaking",
       1
     ],
     [
-      "gametracker cbs",
+      "heartbreaking message",
       1
     ],
     [
-      "cbs sports",
+      "message instagram",
       1
     ],
     [
-      "nba strips",
+      "instagram after",
       1
     ],
     [
-      "strips bucks",
+      "after drop",
       1
     ],
     [
-      "bucks picks",
+      "drop iowa",
       1
     ],
     [
-      "picks voids",
+      "iowa usa",
       1
     ],
     [
-      "voids part",
+      "usa today",
       1
     ],
     [
-      "part gary",
+      "nfl playoff",
       1
     ],
     [
-      "gary trent",
+      "playoff picture",
       1
     ],
     [
-      "trent deal",
+      "picture bills",
       1
     ],
     [
-      "deal salary",
+      "bills win",
       1
     ],
     [
-      "salary cap",
+      "win bears",
       1
     ],
     [
-      "cap circumvention",
+      "bears means",
       1
     ],
     [
-      "circumvention athletic",
+      "means week",
       1
     ],
     [
-      "athletic new",
+      "week nation",
       1
     ],
     [
-      "college football",
+      "texas took",
       1
     ],
     [
-      "football playoff",
+      "took boise",
       1
     ],
     [
-      "playoff iowa",
+      "boise state",
       1
     ],
     [
-      "iowa beats",
+      "state run",
       1
     ],
     [
-      "beats tennessee",
+      "run ball",
       1
     ],
     [
-      "tennessee 25-24",
+      "ball hats",
       1
     ],
     [
-      "25-24 after",
+      "hats personally",
       1
     ],
     [
-      "after hank",
+      "personally burnt",
       1
     ],
     [
-      "hank brown",
+      "burnt orange",
       1
     ],
     [
-      "brown recovers",
+      "orange nation",
       1
     ],
     [
-      "recovers his",
+      "eisenkot says",
       1
     ],
     [
-      "his own",
+      "says government",
       1
     ],
     [
-      "own fumble",
+      "government surrender",
       1
     ],
     [
-      "fumble game-winning",
-      1
-    ],
-    [
-      "game-winning yahoo",
-      1
-    ],
-    [
-      "yahoo sports",
-      1
-    ],
-    [
-      "dozens injured",
-      1
-    ],
-    [
-      "injured israel",
-      1
-    ],
-    [
-      "israel anti-government",
-      1
-    ],
-    [
-      "anti-government protests",
+      "surrender protests",
       1
     ],
     [
       "protests turn",
-      1
-    ],
-    [
-      "turn violent",
-      1
-    ],
-    [
-      "serbia seeks",
-      1
-    ],
-    [
-      "seeks international",
-      1
-    ],
-    [
-      "international help",
       1
     ],
     [
@@ -8352,6 +8052,50 @@
     ],
     [
       "factory explosion",
+      1
+    ],
+    [
+      "jordan executes",
+      1
+    ],
+    [
+      "executes three",
+      1
+    ],
+    [
+      "three men",
+      1
+    ],
+    [
+      "men deadly",
+      1
+    ],
+    [
+      "deadly church",
+      1
+    ],
+    [
+      "church shooting",
+      1
+    ],
+    [
+      "vance calls",
+      1
+    ],
+    [
+      "calls hecklers",
+      1
+    ],
+    [
+      "hecklers booed",
+      1
+    ],
+    [
+      "booed conservative",
+      1
+    ],
+    [
+      "conservative conference",
       1
     ],
     [
@@ -8379,23 +8123,23 @@
       1
     ],
     [
-      "vance calls",
+      "iran bans",
       1
     ],
     [
-      "calls hecklers",
+      "bans sale",
       1
     ],
     [
-      "hecklers booed",
+      "sale gta",
       1
     ],
     [
-      "booed conservative",
+      "gta violence",
       1
     ],
     [
-      "conservative conference",
+      "violence nudity",
       1
     ],
     [
@@ -8427,11 +8171,35 @@
       1
     ],
     [
-      "romania accuses",
+      "first lady",
       1
     ],
     [
-      "accuses russia",
+      "lady melania",
+      1
+    ],
+    [
+      "melania trump",
+      1
+    ],
+    [
+      "trump calls",
+      1
+    ],
+    [
+      "calls republican",
+      1
+    ],
+    [
+      "republican epstein",
+      1
+    ],
+    [
+      "epstein allegations",
+      1
+    ],
+    [
+      "allegations lies",
       1
     ],
     [
@@ -8527,6 +8295,22 @@
       1
     ],
     [
+      "sydney host",
+      1
+    ],
+    [
+      "host william",
+      1
+    ],
+    [
+      "william environmental",
+      1
+    ],
+    [
+      "environmental earthshot",
+      1
+    ],
+    [
       "says thousands",
       1
     ],
@@ -8560,78 +8344,6 @@
     ],
     [
       "severe drought",
-      1
-    ],
-    [
-      "first lady",
-      1
-    ],
-    [
-      "lady melania",
-      1
-    ],
-    [
-      "melania trump",
-      1
-    ],
-    [
-      "trump calls",
-      1
-    ],
-    [
-      "calls republican",
-      1
-    ],
-    [
-      "republican epstein",
-      1
-    ],
-    [
-      "epstein allegations",
-      1
-    ],
-    [
-      "allegations lies",
-      1
-    ],
-    [
-      "ukraine strikes",
-      1
-    ],
-    [
-      "strikes russian",
-      1
-    ],
-    [
-      "russian bridge",
-      1
-    ],
-    [
-      "bridge crimea",
-      1
-    ],
-    [
-      "crimea russia",
-      1
-    ],
-    [
-      "russia says",
-      1
-    ],
-    [
-      "sydney host",
-      1
-    ],
-    [
-      "host william",
-      1
-    ],
-    [
-      "william environmental",
-      1
-    ],
-    [
-      "environmental earthshot",
       1
     ],
     [
@@ -8875,71 +8587,103 @@
       1
     ],
     [
-      "activist joshua",
+      "make unsettling",
       1
     ],
     [
-      "joshua wong",
+      "unsettling spiky",
       1
     ],
     [
-      "wong jailed",
+      "spiky outfits",
       1
     ],
     [
-      "jailed years",
+      "outfits tools",
       1
     ],
     [
-      "years his",
+      "tools used",
       1
     ],
     [
-      "his friends",
+      "used child",
       1
     ],
     [
-      "friends say",
+      "child labourer",
       1
     ],
     [
-      "say worried",
+      "congress approves",
       1
     ],
     [
-      "worried forget",
+      "approves sweeping",
       1
     ],
     [
-      "forget him",
+      "sweeping overhaul",
       1
     ],
     [
-      "soldier convicted",
+      "overhaul college",
       1
     ],
     [
-      "convicted fraud",
+      "college sports",
       1
     ],
     [
-      "fraud maduro",
+      "sports sending",
       1
     ],
     [
-      "maduro raid",
+      "sending trump",
       1
     ],
     [
-      "raid bets",
+      "thousands gather",
       1
     ],
     [
-      "bets here",
+      "gather israel",
       1
     ],
     [
-      "here know",
+      "israel biggest",
+      1
+    ],
+    [
+      "biggest protest",
+      1
+    ],
+    [
+      "protest yet",
+      1
+    ],
+    [
+      "yet since",
+      1
+    ],
+    [
+      "since prime",
+      1
+    ],
+    [
+      "prime minister",
+      1
+    ],
+    [
+      "minister eisenkot",
+      1
+    ],
+    [
+      "eisenkot took",
+      1
+    ],
+    [
+      "took office",
       1
     ],
     [
@@ -8964,6 +8708,34 @@
     ],
     [
       "threaten holiday",
+      1
+    ],
+    [
+      "holiday travel",
+      1
+    ],
+    [
+      "rubio says",
+      1
+    ],
+    [
+      "says somali",
+      1
+    ],
+    [
+      "refugees threat",
+      1
+    ],
+    [
+      "threat moves",
+      1
+    ],
+    [
+      "moves deport",
+      1
+    ],
+    [
+      "deport thousands",
       1
     ],
     [
@@ -9048,154 +8820,6 @@
     ],
     [
       "winning safety",
-      1
-    ],
-    [
-      "mlb commissioner",
-      1
-    ],
-    [
-      "commissioner rob",
-      1
-    ],
-    [
-      "rob manfred",
-      1
-    ],
-    [
-      "manfred sends",
-      1
-    ],
-    [
-      "sends memo",
-      1
-    ],
-    [
-      "memo clubs",
-      1
-    ],
-    [
-      "clubs special",
-      1
-    ],
-    [
-      "special pride",
-      1
-    ],
-    [
-      "pride night",
-      1
-    ],
-    [
-      "night uniforms",
-      1
-    ],
-    [
-      "uniforms longer",
-      1
-    ],
-    [
-      "longer allowed",
-      1
-    ],
-    [
-      "house ethics",
-      1
-    ],
-    [
-      "ethics panel",
-      1
-    ],
-    [
-      "panel refers",
-      1
-    ],
-    [
-      "refers rep",
-      1
-    ],
-    [
-      "rep cory",
-      1
-    ],
-    [
-      "cory mills",
-      1
-    ],
-    [
-      "mills criminal",
-      1
-    ],
-    [
-      "criminal investigation",
-      1
-    ],
-    [
-      "congress passes",
-      1
-    ],
-    [
-      "passes long-awaited",
-      1
-    ],
-    [
-      "long-awaited farm",
-      1
-    ],
-    [
-      "farm bill",
-      1
-    ],
-    [
-      "bill 2-year",
-      1
-    ],
-    [
-      "2-year delay",
-      1
-    ],
-    [
-      "delay federal",
-      1
-    ],
-    [
-      "federal snap",
-      1
-    ],
-    [
-      "snap cuts",
-      1
-    ],
-    [
-      "cheaper gasoline",
-      1
-    ],
-    [
-      "gasoline way",
-      1
-    ],
-    [
-      "way congress",
-      1
-    ],
-    [
-      "congress votes",
-      1
-    ],
-    [
-      "votes make",
-      1
-    ],
-    [
-      "make e15",
-      1
-    ],
-    [
-      "e15 legal",
-      1
-    ],
-    [
-      "legal year-round",
       1
     ],
     [
@@ -9355,6 +8979,42 @@
       1
     ],
     [
+      "did doctor",
+      1
+    ],
+    [
+      "doctor banned",
+      1
+    ],
+    [
+      "banned practicing",
+      1
+    ],
+    [
+      "practicing medicine",
+      1
+    ],
+    [
+      "medicine canada",
+      1
+    ],
+    [
+      "canada get",
+      1
+    ],
+    [
+      "get board",
+      1
+    ],
+    [
+      "board certified",
+      1
+    ],
+    [
+      "certified florida",
+      1
+    ],
+    [
       "least dead",
       1
     ],
@@ -9459,42 +9119,6 @@
       1
     ],
     [
-      "canada top",
-      1
-    ],
-    [
-      "top court",
-      1
-    ],
-    [
-      "court cites",
-      1
-    ],
-    [
-      "cites racial",
-      1
-    ],
-    [
-      "racial profiling",
-      1
-    ],
-    [
-      "profiling forbidding",
-      1
-    ],
-    [
-      "forbidding arbitrary",
-      1
-    ],
-    [
-      "arbitrary police",
-      1
-    ],
-    [
-      "police stops",
-      1
-    ],
-    [
       "trump tells",
       1
     ],
@@ -9560,6 +9184,10 @@
     ],
     [
       "after dalai",
+      1
+    ],
+    [
+      "dalai lama",
       1
     ],
     [
@@ -9959,11 +9587,79 @@
       1
     ],
     [
-      "twenty-nine police",
+      "israel security",
       1
     ],
     [
-      "police injured",
+      "security minister",
+      1
+    ],
+    [
+      "minister accuses",
+      1
+    ],
+    [
+      "accuses netanyahu",
+      1
+    ],
+    [
+      "netanyahu fuelling",
+      1
+    ],
+    [
+      "fuelling violence",
+      1
+    ],
+    [
+      "violence chaos",
+      1
+    ],
+    [
+      "chaos after",
+      1
+    ],
+    [
+      "after protesters",
+      1
+    ],
+    [
+      "protesters injure",
+      1
+    ],
+    [
+      "injure police",
+      1
+    ],
+    [
+      "police latest",
+      1
+    ],
+    [
+      "latest updates",
+      1
+    ],
+    [
+      "eisenkot condemns",
+      1
+    ],
+    [
+      "condemns violence",
+      1
+    ],
+    [
+      "violence rightwing",
+      1
+    ],
+    [
+      "rightwing protests",
+      1
+    ],
+    [
+      "protests police",
+      1
+    ],
+    [
+      "twenty-nine police",
       1
     ],
     [
@@ -9975,11 +9671,11 @@
       1
     ],
     [
-      "aviv protests",
+      "protests against",
       1
     ],
     [
-      "protests against",
+      "against new",
       1
     ],
     [
@@ -9988,6 +9684,10 @@
     ],
     [
       "israeli government",
+      1
+    ],
+    [
+      "trump administration",
       1
     ],
     [
@@ -10052,74 +9752,6 @@
     ],
     [
       "carrying headphones",
-      1
-    ],
-    [
-      "miliband warns",
-      1
-    ],
-    [
-      "warns against",
-      1
-    ],
-    [
-      "against renewing",
-      1
-    ],
-    [
-      "renewing hostilities",
-      1
-    ],
-    [
-      "hostilities against",
-      1
-    ],
-    [
-      "against iran",
-      1
-    ],
-    [
-      "gadi eisenkot",
-      1
-    ],
-    [
-      "eisenkot accuses",
-      1
-    ],
-    [
-      "accuses israeli",
-      1
-    ],
-    [
-      "israeli far",
-      1
-    ],
-    [
-      "far right",
-      1
-    ],
-    [
-      "right inciting",
-      1
-    ],
-    [
-      "inciting racist",
-      1
-    ],
-    [
-      "racist violence",
-      1
-    ],
-    [
-      "violence after",
-      1
-    ],
-    [
-      "after attacks",
-      1
-    ],
-    [
-      "attacks palestinians",
       1
     ],
     [
@@ -10363,10 +9995,6 @@
       1
     ],
     [
-      "timoth chalamet",
-      1
-    ],
-    [
       "patrick stewart",
       1
     ],
@@ -10549,83 +10177,155 @@
   ],
   "keyword_velocity": [
     {
-      "keyword": "thousands",
+      "keyword": "led",
+      "delta": 4
+    },
+    {
+      "keyword": "know",
+      "delta": 4
+    },
+    {
+      "keyword": "eisenkot",
       "delta": 3
     },
     {
-      "keyword": "three",
+      "keyword": "asia",
+      "delta": 3
+    },
+    {
+      "keyword": "raised",
+      "delta": 3
+    },
+    {
+      "keyword": "amid",
+      "delta": 3
+    },
+    {
+      "keyword": "apple",
+      "delta": 3
+    },
+    {
+      "keyword": "protests",
       "delta": 2
     },
     {
-      "keyword": "israel",
+      "keyword": "calls",
       "delta": 2
     },
     {
-      "keyword": "part",
+      "keyword": "have",
       "delta": 2
     },
     {
-      "keyword": "australia",
+      "keyword": "data",
       "delta": 2
     },
     {
-      "keyword": "bill",
+      "keyword": "released",
       "delta": 2
     },
     {
-      "keyword": "christmas",
+      "keyword": "india",
       "delta": 2
     },
     {
-      "keyword": "series",
+      "keyword": "agents",
       "delta": 2
     },
     {
-      "keyword": "josh",
+      "keyword": "security",
       "delta": 2
     },
     {
-      "keyword": "latest",
+      "keyword": "reuters",
       "delta": 2
     },
     {
-      "keyword": "cyber-attacks",
+      "keyword": "npr",
       "delta": 2
     },
     {
-      "keyword": "john",
+      "keyword": "florida",
       "delta": 2
     },
     {
-      "keyword": "show",
+      "keyword": "violence",
       "delta": 2
     },
     {
-      "keyword": "dect",
+      "keyword": "users",
       "delta": 2
     },
     {
-      "keyword": "startup",
+      "keyword": "ai-driven",
       "delta": 2
     },
     {
-      "keyword": "give",
+      "keyword": "enmacc",
       "delta": 2
     },
     {
-      "keyword": "battle",
+      "keyword": "japanese",
       "delta": 2
     },
     {
-      "keyword": "online",
+      "keyword": "nikkei",
       "delta": 2
     },
     {
-      "keyword": "streets",
+      "keyword": "axios",
       "delta": 2
     },
     {
-      "keyword": "weekend",
+      "keyword": "netanyahu",
+      "delta": 2
+    },
+    {
+      "keyword": "million",
+      "delta": 2
+    },
+    {
+      "keyword": "americans",
+      "delta": 2
+    },
+    {
+      "keyword": "vote",
+      "delta": 2
+    },
+    {
+      "keyword": "represents",
+      "delta": 2
+    },
+    {
+      "keyword": "blast",
+      "delta": 2
+    },
+    {
+      "keyword": "accounts",
+      "delta": 2
+    },
+    {
+      "keyword": "gift",
+      "delta": 2
+    },
+    {
+      "keyword": "ios",
+      "delta": 2
+    },
+    {
+      "keyword": "run",
+      "delta": 2
+    },
+    {
+      "keyword": "nation",
+      "delta": 2
+    },
+    {
+      "keyword": "took",
+      "delta": 2
+    },
+    {
+      "keyword": "minister",
       "delta": 2
     },
     {
@@ -10633,7 +10333,7 @@
       "delta": 1
     },
     {
-      "keyword": "first",
+      "keyword": "police",
       "delta": 1
     },
     {
@@ -10641,23 +10341,15 @@
       "delta": 1
     },
     {
-      "keyword": "his",
+      "keyword": "series",
+      "delta": 1
+    },
+    {
+      "keyword": "its",
       "delta": 1
     },
     {
       "keyword": "government",
-      "delta": 1
-    },
-    {
-      "keyword": "warns",
-      "delta": 1
-    },
-    {
-      "keyword": "avengers",
-      "delta": 1
-    },
-    {
-      "keyword": "chip",
       "delta": 1
     },
     {
@@ -10669,183 +10361,31 @@
       "delta": 1
     },
     {
-      "keyword": "reportedly",
-      "delta": 1
-    },
-    {
-      "keyword": "has",
-      "delta": 1
-    },
-    {
-      "keyword": "high",
-      "delta": 1
-    },
-    {
-      "keyword": "amazon",
-      "delta": 1
-    },
-    {
-      "keyword": "record",
-      "delta": 1
-    },
-    {
-      "keyword": "jazeera",
-      "delta": 1
-    },
-    {
-      "keyword": "severe",
-      "delta": 1
-    },
-    {
-      "keyword": "cbs",
-      "delta": 1
-    },
-    {
-      "keyword": "threat",
-      "delta": 1
-    },
-    {
-      "keyword": "killed",
-      "delta": 1
-    },
-    {
-      "keyword": "moves",
-      "delta": 1
-    },
-    {
-      "keyword": "host",
-      "delta": 1
-    },
-    {
-      "keyword": "home",
-      "delta": 1
-    },
-    {
       "keyword": "watch",
       "delta": 1
     },
     {
-      "keyword": "refuses",
+      "keyword": "research",
       "delta": 1
     },
     {
-      "keyword": "pay",
+      "keyword": "two",
       "delta": 1
     },
     {
-      "keyword": "designer",
+      "keyword": "tel",
       "delta": 1
     },
     {
-      "keyword": "agrees",
+      "keyword": "aviv",
       "delta": 1
     },
     {
-      "keyword": "acquire",
+      "keyword": "congress",
       "delta": 1
     },
     {
-      "keyword": "military",
-      "delta": 1
-    },
-    {
-      "keyword": "six",
-      "delta": 1
-    },
-    {
-      "keyword": "group",
-      "delta": 1
-    },
-    {
-      "keyword": "gill",
-      "delta": 1
-    },
-    {
-      "keyword": "ceo",
-      "delta": 1
-    },
-    {
-      "keyword": "hit",
-      "delta": 1
-    },
-    {
-      "keyword": "despite",
-      "delta": 1
-    },
-    {
-      "keyword": "vance",
-      "delta": 1
-    },
-    {
-      "keyword": "guardian",
-      "delta": 1
-    },
-    {
-      "keyword": "court",
-      "delta": 1
-    },
-    {
-      "keyword": "memo",
-      "delta": 1
-    },
-    {
-      "keyword": "deport",
-      "delta": 1
-    },
-    {
-      "keyword": "washington",
-      "delta": 1
-    },
-    {
-      "keyword": "deadly",
-      "delta": 1
-    },
-    {
-      "keyword": "factory",
-      "delta": 1
-    },
-    {
-      "keyword": "last-minute",
-      "delta": 1
-    },
-    {
-      "keyword": "administration",
-      "delta": 1
-    },
-    {
-      "keyword": "role",
-      "delta": 1
-    },
-    {
-      "keyword": "market",
-      "delta": 1
-    },
-    {
-      "keyword": "doomsday",
-      "delta": 1
-    },
-    {
-      "keyword": "lama",
-      "delta": 1
-    },
-    {
-      "keyword": "sports",
-      "delta": 1
-    },
-    {
-      "keyword": "deal",
-      "delta": 1
-    },
-    {
-      "keyword": "injured",
-      "delta": 1
-    },
-    {
-      "keyword": "affairs",
-      "delta": 1
-    },
-    {
-      "keyword": "boom",
+      "keyword": "accuses",
       "delta": 1
     },
     {
@@ -10853,859 +10393,111 @@
       "delta": 1
     },
     {
-      "keyword": "bigg",
+      "keyword": "avoid",
       "delta": 1
     },
     {
-      "keyword": "boss",
+      "keyword": "found",
       "delta": 1
     },
     {
-      "keyword": "season",
+      "keyword": "sewage",
       "delta": 1
     },
     {
-      "keyword": "amd",
+      "keyword": "search",
       "delta": 1
     },
     {
-      "keyword": "venice",
+      "keyword": "results",
       "delta": 1
     },
     {
-      "keyword": "soc",
+      "keyword": "going",
       "delta": 1
     },
     {
-      "keyword": "navigating",
+      "keyword": "api",
       "delta": 1
     },
     {
-      "keyword": "data",
+      "keyword": "world",
       "delta": 1
     },
     {
-      "keyword": "canals",
+      "keyword": "drug",
       "delta": 1
     },
     {
-      "keyword": "cheapest",
+      "keyword": "michael",
       "delta": 1
     },
     {
-      "keyword": "fastest",
+      "keyword": "environmental",
       "delta": 1
     },
     {
-      "keyword": "uncensored",
+      "keyword": "street",
       "delta": 1
     },
     {
-      "keyword": "deepseek",
+      "keyword": "releases",
       "delta": 1
     },
     {
-      "keyword": "flash",
+      "keyword": "plant",
       "delta": 1
     },
     {
-      "keyword": "token",
+      "keyword": "gets",
       "delta": 1
     },
     {
-      "keyword": "esp-dect",
+      "keyword": "turn",
       "delta": 1
     },
     {
-      "keyword": "base",
+      "keyword": "violent",
       "delta": 1
     },
     {
-      "keyword": "station",
+      "keyword": "soldier",
       "delta": 1
     },
     {
-      "keyword": "esp32-s3",
+      "keyword": "convicted",
       "delta": 1
     },
     {
-      "keyword": "claudnt",
+      "keyword": "maduro",
       "delta": 1
     },
     {
-      "keyword": "chatbot",
+      "keyword": "raid",
       "delta": 1
     },
     {
-      "keyword": "every",
+      "keyword": "bets",
       "delta": 1
     },
     {
-      "keyword": "request",
+      "keyword": "here",
       "delta": 1
     },
     {
-      "keyword": "rank",
+      "keyword": "kills",
       "delta": 1
     },
     {
-      "keyword": "conjecture",
+      "keyword": "four",
       "delta": 1
     },
     {
-      "keyword": "birch",
+      "keyword": "shooting",
       "delta": 1
     },
     {
-      "keyword": "swinnerton-dyer",
-      "delta": 1
-    },
-    {
-      "keyword": "elliptic",
-      "delta": 1
-    },
-    {
-      "keyword": "curves",
-      "delta": 1
-    },
-    {
-      "keyword": "misspelling",
-      "delta": 1
-    },
-    {
-      "keyword": "1k-year-old",
-      "delta": 1
-    },
-    {
-      "keyword": "sword",
-      "delta": 1
-    },
-    {
-      "keyword": "suggests",
-      "delta": 1
-    },
-    {
-      "keyword": "even",
-      "delta": 1
-    },
-    {
-      "keyword": "vikings",
-      "delta": 1
-    },
-    {
-      "keyword": "had",
-      "delta": 1
-    },
-    {
-      "keyword": "knockoffs",
-      "delta": 1
-    },
-    {
-      "keyword": "palo",
-      "delta": 1
-    },
-    {
-      "keyword": "alto",
-      "delta": 1
-    },
-    {
-      "keyword": "networks",
-      "delta": 1
-    },
-    {
-      "keyword": "clutch",
-      "delta": 1
-    },
-    {
-      "keyword": "develops",
-      "delta": 1
-    },
-    {
-      "keyword": "mapping",
-      "delta": 1
-    },
-    {
-      "keyword": "securing",
-      "delta": 1
-    },
-    {
-      "keyword": "agents",
-      "delta": 1
-    },
-    {
-      "keyword": "credentials",
-      "delta": 1
-    },
-    {
-      "keyword": "500m",
-      "delta": 1
-    },
-    {
-      "keyword": "meir",
-      "delta": 1
-    },
-    {
-      "keyword": "orbach",
-      "delta": 1
-    },
-    {
-      "keyword": "ctech",
-      "delta": 1
-    },
-    {
-      "keyword": "ministry",
-      "delta": 1
-    },
-    {
-      "keyword": "defence",
-      "delta": 1
-    },
-    {
-      "keyword": "partners",
-      "delta": 1
-    },
-    {
-      "keyword": "london-based",
-      "delta": 1
-    },
-    {
-      "keyword": "valarian",
-      "delta": 1
-    },
-    {
-      "keyword": "build",
-      "delta": 1
-    },
-    {
-      "keyword": "secure",
-      "delta": 1
-    },
-    {
-      "keyword": "system",
-      "delta": 1
-    },
-    {
-      "keyword": "storing",
-      "delta": 1
-    },
-    {
-      "keyword": "sharing",
-      "delta": 1
-    },
-    {
-      "keyword": "sensitive",
-      "delta": 1
-    },
-    {
-      "keyword": "information",
-      "delta": 1
-    },
-    {
-      "keyword": "sylvia",
-      "delta": 1
-    },
-    {
-      "keyword": "pfeifer",
-      "delta": 1
-    },
-    {
-      "keyword": "governor",
-      "delta": 1
-    },
-    {
-      "keyword": "kathy",
-      "delta": 1
-    },
-    {
-      "keyword": "hochul",
-      "delta": 1
-    },
-    {
-      "keyword": "vetoes",
-      "delta": 1
-    },
-    {
-      "keyword": "ban",
-      "delta": 1
-    },
-    {
-      "keyword": "surveillance",
-      "delta": 1
-    },
-    {
-      "keyword": "pricing",
-      "delta": 1
-    },
-    {
-      "keyword": "companies",
-      "delta": 1
-    },
-    {
-      "keyword": "fought",
-      "delta": 1
-    },
-    {
-      "keyword": "kill",
-      "delta": 1
-    },
-    {
-      "keyword": "weaken",
-      "delta": 1
-    },
-    {
-      "keyword": "legislature",
-      "delta": 1
-    },
-    {
-      "keyword": "passed",
-      "delta": 1
-    },
-    {
-      "keyword": "june",
-      "delta": 1
-    },
-    {
-      "keyword": "universities",
-      "delta": 1
-    },
-    {
-      "keyword": "india",
-      "delta": 1
-    },
-    {
-      "keyword": "graduates",
-      "delta": 1
-    },
-    {
-      "keyword": "dropped",
-      "delta": 1
-    },
-    {
-      "keyword": "sharply",
-      "delta": 1
-    },
-    {
-      "keyword": "recruitment",
-      "delta": 1
-    },
-    {
-      "keyword": "cycle",
-      "delta": 1
-    },
-    {
-      "keyword": "estimated",
-      "delta": 1
-    },
-    {
-      "keyword": "join",
-      "delta": 1
-    },
-    {
-      "keyword": "biggest",
-      "delta": 1
-    },
-    {
-      "keyword": "protest",
-      "delta": 1
-    },
-    {
-      "keyword": "yet",
-      "delta": 1
-    },
-    {
-      "keyword": "fights",
-      "delta": 1
-    },
-    {
-      "keyword": "through",
-      "delta": 1
-    },
-    {
-      "keyword": "jeers",
-      "delta": 1
-    },
-    {
-      "keyword": "boos",
-      "delta": 1
-    },
-    {
-      "keyword": "populist",
-      "delta": 1
-    },
-    {
-      "keyword": "speech",
-      "delta": 1
-    },
-    {
-      "keyword": "convention",
-      "delta": 1
-    },
-    {
-      "keyword": "powerful",
-      "delta": 1
-    },
-    {
-      "keyword": "week",
-      "delta": 1
-    },
-    {
-      "keyword": "storm",
-      "delta": 1
-    },
-    {
-      "keyword": "threatens",
-      "delta": 1
-    },
-    {
-      "keyword": "snow",
-      "delta": 1
-    },
-    {
-      "keyword": "flooding",
-      "delta": 1
-    },
-    {
-      "keyword": "fox",
-      "delta": 1
-    },
-    {
-      "keyword": "weather",
-      "delta": 1
-    },
-    {
-      "keyword": "supreme",
-      "delta": 1
-    },
-    {
-      "keyword": "dobbs",
-      "delta": 1
-    },
-    {
-      "keyword": "leak",
-      "delta": 1
-    },
-    {
-      "keyword": "inquiry",
-      "delta": 1
-    },
-    {
-      "keyword": "shows",
-      "delta": 1
-    },
-    {
-      "keyword": "justice",
-      "delta": 1
-    },
-    {
-      "keyword": "dept",
-      "delta": 1
-    },
-    {
-      "keyword": "caribbean",
-      "delta": 1
-    },
-    {
-      "keyword": "pentagon",
-      "delta": 1
-    },
-    {
-      "keyword": "approve",
-      "delta": 1
-    },
-    {
-      "keyword": "sale",
-      "delta": 1
-    },
-    {
-      "keyword": "democratic",
-      "delta": 1
-    },
-    {
-      "keyword": "objections",
-      "delta": 1
-    },
-    {
-      "keyword": "jordan",
-      "delta": 1
-    },
-    {
-      "keyword": "execute",
-      "delta": 1
-    },
-    {
-      "keyword": "men",
-      "delta": 1
-    },
-    {
-      "keyword": "church",
-      "delta": 1
-    },
-    {
-      "keyword": "media",
-      "delta": 1
-    },
-    {
-      "keyword": "seattle",
-      "delta": 1
-    },
-    {
-      "keyword": "hits",
-      "delta": 1
-    },
-    {
-      "keyword": "extremist",
-      "delta": 1
-    },
-    {
-      "keyword": "maniac",
-      "delta": 1
-    },
-    {
-      "keyword": "murder",
-      "delta": 1
-    },
-    {
-      "keyword": "cult",
-      "delta": 1
-    },
-    {
-      "keyword": "foreign",
-      "delta": 1
-    },
-    {
-      "keyword": "terrorist",
-      "delta": 1
-    },
-    {
-      "keyword": "designation",
-      "delta": 1
-    },
-    {
-      "keyword": "southpoint",
-      "delta": 1
-    },
-    {
-      "keyword": "crowded",
-      "delta": 1
-    },
-    {
-      "keyword": "shoppers",
-      "delta": 1
-    },
-    {
-      "keyword": "super",
-      "delta": 1
-    },
-    {
-      "keyword": "wral",
-      "delta": 1
-    },
-    {
-      "keyword": "details",
-      "delta": 1
-    },
-    {
-      "keyword": "emerge",
-      "delta": 1
-    },
-    {
-      "keyword": "reinstatement",
-      "delta": 1
-    },
-    {
-      "keyword": "nyc",
-      "delta": 1
-    },
-    {
-      "keyword": "delivery",
-      "delta": 1
-    },
-    {
-      "keyword": "law",
-      "delta": 1
-    },
-    {
-      "keyword": "cost",
-      "delta": 1
-    },
-    {
-      "keyword": "add",
-      "delta": 1
-    },
-    {
-      "keyword": "per",
-      "delta": 1
-    },
-    {
-      "keyword": "order",
-      "delta": 1
-    },
-    {
-      "keyword": "newsnation",
-      "delta": 1
-    },
-    {
-      "keyword": "sitting",
-      "delta": 1
-    },
-    {
-      "keyword": "powder",
-      "delta": 1
-    },
-    {
-      "keyword": "keg",
-      "delta": 1
-    },
-    {
-      "keyword": "outlook",
-      "delta": 1
-    },
-    {
-      "keyword": "prediction",
-      "delta": 1
-    },
-    {
-      "keyword": "seeking",
-      "delta": 1
-    },
-    {
-      "keyword": "alpha",
-      "delta": 1
-    },
-    {
-      "keyword": "gta",
-      "delta": 1
-    },
-    {
-      "keyword": "year-end",
-      "delta": 1
-    },
-    {
-      "keyword": "sits",
-      "delta": 1
-    },
-    {
-      "keyword": "volume",
-      "delta": 1
-    },
-    {
-      "keyword": "lands",
-      "delta": 1
-    },
-    {
-      "keyword": "hours",
-      "delta": 1
-    },
-    {
-      "keyword": "shattered",
-      "delta": 1
-    },
-    {
-      "keyword": "estimates",
-      "delta": 1
-    },
-    {
-      "keyword": "domestic",
-      "delta": 1
-    },
-    {
-      "keyword": "box",
-      "delta": 1
-    },
-    {
-      "keyword": "office",
-      "delta": 1
-    },
-    {
-      "keyword": "pace",
-      "delta": 1
-    },
-    {
-      "keyword": "track",
-      "delta": 1
-    },
-    {
-      "keyword": "377m",
-      "delta": 1
-    },
-    {
-      "keyword": "79m",
-      "delta": 1
-    },
-    {
-      "keyword": "debuts",
-      "delta": 1
-    },
-    {
-      "keyword": "boxoffice",
-      "delta": 1
-    },
-    {
-      "keyword": "pro",
-      "delta": 1
-    },
-    {
-      "keyword": "pulls",
-      "delta": 1
-    },
-    {
-      "keyword": "credits",
-      "delta": 1
-    },
-    {
-      "keyword": "snl",
-      "delta": 1
-    },
-    {
-      "keyword": "reveals",
-      "delta": 1
-    },
-    {
-      "keyword": "musical",
-      "delta": 1
-    },
-    {
-      "keyword": "guest",
-      "delta": 1
-    },
-    {
-      "keyword": "ahead",
-      "delta": 1
-    },
-    {
-      "keyword": "guess",
-      "delta": 1
-    },
-    {
-      "keyword": "mensah",
-      "delta": 1
-    },
-    {
-      "keyword": "miami",
-      "delta": 1
-    },
-    {
-      "keyword": "complete",
-      "delta": 1
-    },
-    {
-      "keyword": "comeback",
-      "delta": 1
-    },
-    {
-      "keyword": "stun",
-      "delta": 1
-    },
-    {
-      "keyword": "2ot",
-      "delta": 1
-    },
-    {
-      "keyword": "chicago",
-      "delta": 1
-    },
-    {
-      "keyword": "bears",
-      "delta": 1
-    },
-    {
-      "keyword": "buffalo",
-      "delta": 1
-    },
-    {
-      "keyword": "bills",
-      "delta": 1
-    },
-    {
-      "keyword": "stats",
-      "delta": 1
-    },
-    {
-      "keyword": "december",
-      "delta": 1
-    },
-    {
-      "keyword": "gametracker",
-      "delta": 1
-    },
-    {
-      "keyword": "nba",
-      "delta": 1
-    },
-    {
-      "keyword": "strips",
-      "delta": 1
-    },
-    {
-      "keyword": "bucks",
-      "delta": 1
-    },
-    {
-      "keyword": "picks",
-      "delta": 1
-    },
-    {
-      "keyword": "voids",
-      "delta": 1
-    },
-    {
-      "keyword": "gary",
-      "delta": 1
-    },
-    {
-      "keyword": "trent",
-      "delta": 1
-    },
-    {
-      "keyword": "salary",
-      "delta": 1
-    },
-    {
-      "keyword": "cap",
-      "delta": 1
-    },
-    {
-      "keyword": "circumvention",
-      "delta": 1
-    },
-    {
-      "keyword": "beats",
-      "delta": 1
-    },
-    {
-      "keyword": "25-24",
-      "delta": 1
-    },
-    {
-      "keyword": "hank",
-      "delta": 1
-    },
-    {
-      "keyword": "brown",
-      "delta": 1
-    },
-    {
-      "keyword": "recovers",
-      "delta": 1
-    },
-    {
-      "keyword": "own",
-      "delta": 1
-    },
-    {
-      "keyword": "fumble",
-      "delta": 1
-    },
-    {
-      "keyword": "game-winning",
-      "delta": 1
-    },
-    {
-      "keyword": "dozens",
-      "delta": 1
-    },
-    {
-      "keyword": "anti-government",
+      "keyword": "nbc",
       "delta": 1
     },
     {
@@ -11721,27 +10513,59 @@
       "delta": 1
     },
     {
-      "keyword": "investigate",
+      "keyword": "help",
       "delta": 1
     },
     {
-      "keyword": "explosion",
+      "keyword": "romania",
       "delta": 1
     },
     {
-      "keyword": "department",
+      "keyword": "ships",
       "delta": 1
     },
     {
-      "keyword": "wave",
+      "keyword": "nato",
       "delta": 1
     },
     {
-      "keyword": "hecklers",
+      "keyword": "call",
       "delta": 1
     },
     {
-      "keyword": "conservative",
+      "keyword": "mine",
+      "delta": 1
+    },
+    {
+      "keyword": "inside",
+      "delta": 1
+    },
+    {
+      "keyword": "openai",
+      "delta": 1
+    },
+    {
+      "keyword": "release",
+      "delta": 1
+    },
+    {
+      "keyword": "timoth",
+      "delta": 1
+    },
+    {
+      "keyword": "chalamet",
+      "delta": 1
+    },
+    {
+      "keyword": "office",
+      "delta": 1
+    },
+    {
+      "keyword": "son",
+      "delta": 1
+    },
+    {
+      "keyword": "texas",
       "delta": 1
     },
     {
@@ -11749,359 +10573,1147 @@
       "delta": 1
     },
     {
-      "keyword": "taken",
+      "keyword": "board",
       "delta": 1
     },
     {
-      "keyword": "hiking",
+      "keyword": "doctor",
       "delta": 1
     },
     {
-      "keyword": "draws",
+      "keyword": "chaos",
       "delta": 1
     },
     {
-      "keyword": "kenyans",
+      "keyword": "traffic",
       "delta": 1
     },
     {
-      "keyword": "mountains",
+      "keyword": "websites",
       "delta": 1
     },
     {
-      "keyword": "concerns",
+      "keyword": "cloudflare",
       "delta": 1
     },
     {
-      "keyword": "ogiek",
+      "keyword": "blocks",
       "delta": 1
     },
     {
-      "keyword": "accuse",
+      "keyword": "try",
       "delta": 1
     },
     {
-      "keyword": "scientists",
+      "keyword": "fingerprinted",
       "delta": 1
     },
     {
-      "keyword": "robbery",
+      "keyword": "forever",
       "delta": 1
     },
     {
-      "keyword": "study",
+      "keyword": "chemicals",
       "delta": 1
     },
     {
-      "keyword": "self-medicating",
+      "keyword": "sludge",
       "delta": 1
     },
     {
-      "keyword": "elephants",
+      "keyword": "milk",
       "delta": 1
     },
     {
-      "keyword": "flights",
+      "keyword": "beef",
       "delta": 1
     },
     {
-      "keyword": "regional",
+      "keyword": "downplayed",
       "delta": 1
     },
     {
-      "keyword": "pilots",
+      "keyword": "40c3",
       "delta": 1
     },
     {
-      "keyword": "qantas",
+      "keyword": "schedule",
       "delta": 1
     },
     {
-      "keyword": "conditions",
+      "keyword": "calendar",
       "delta": 1
     },
     {
-      "keyword": "set",
+      "keyword": "google",
       "delta": 1
     },
     {
-      "keyword": "visit",
+      "keyword": "confirms",
       "delta": 1
     },
     {
-      "keyword": "named",
+      "keyword": "sign-in",
       "delta": 1
     },
     {
-      "keyword": "summer",
+      "keyword": "requirement",
       "delta": 1
     },
     {
-      "keyword": "there",
+      "keyword": "extensive",
       "delta": 1
     },
     {
-      "keyword": "end",
+      "keyword": "web",
       "delta": 1
     },
     {
-      "keyword": "sight",
+      "keyword": "browser",
       "delta": 1
     },
     {
-      "keyword": "hackpocalypse",
+      "keyword": "rabbit",
       "delta": 1
     },
     {
-      "keyword": "taylor",
+      "keyword": "holes",
       "delta": 1
     },
     {
-      "keyword": "spanish",
+      "keyword": "archives",
       "delta": 1
     },
     {
-      "keyword": "activists",
+      "keyword": "remain",
       "delta": 1
     },
     {
-      "keyword": "urge",
+      "keyword": "open",
       "delta": 1
     },
     {
-      "keyword": "outgoing",
+      "keyword": "age",
       "delta": 1
     },
     {
-      "keyword": "clear",
+      "keyword": "typescript",
       "delta": 1
     },
     {
-      "keyword": "backlog",
+      "keyword": "content",
       "delta": 1
     },
     {
-      "keyword": "migration",
+      "keyword": "mapper",
       "delta": 1
     },
     {
-      "keyword": "applications",
+      "keyword": "big",
       "delta": 1
     },
     {
-      "keyword": "going",
+      "keyword": "chan",
       "delta": 1
     },
     {
-      "keyword": "postal",
+      "keyword": "zuckerberg",
       "delta": 1
     },
     {
-      "keyword": "tabby",
+      "keyword": "initiative",
       "delta": 1
     },
     {
-      "keyword": "stoecker",
+      "keyword": "biohub",
       "delta": 1
     },
     {
-      "keyword": "delta",
+      "keyword": "open-source",
       "delta": 1
     },
     {
-      "keyword": "goodrem",
+      "keyword": "model",
       "delta": 1
     },
     {
-      "keyword": "bear",
+      "keyword": "protein",
       "delta": 1
     },
     {
-      "keyword": "bachmeier",
+      "keyword": "biology",
       "delta": 1
     },
     {
-      "keyword": "tamil",
+      "keyword": "advance",
       "delta": 1
     },
     {
-      "keyword": "virat",
+      "keyword": "medical",
       "delta": 1
     },
     {
-      "keyword": "kohli",
+      "keyword": "harry",
       "delta": 1
     },
     {
-      "keyword": "kirk",
+      "keyword": "mccracken",
       "delta": 1
     },
     {
-      "keyword": "ferentz",
+      "keyword": "fast",
       "delta": 1
     },
     {
-      "keyword": "karmalita",
+      "keyword": "global",
       "delta": 1
     },
     {
-      "keyword": "kalani",
+      "keyword": "centers",
       "delta": 1
     },
     {
-      "keyword": "sitake",
+      "keyword": "second-largest",
       "delta": 1
     },
     {
-      "keyword": "nellis",
+      "keyword": "center",
       "delta": 1
     },
     {
-      "keyword": "mariah",
+      "keyword": "face",
       "delta": 1
     },
     {
-      "keyword": "carey",
+      "keyword": "water",
       "delta": 1
     },
     {
-      "keyword": "katya",
+      "keyword": "stress",
       "delta": 1
     },
     {
-      "keyword": "jones",
+      "keyword": "decade",
       "delta": 1
     },
     {
-      "keyword": "kai",
+      "keyword": "public",
       "delta": 1
     },
     {
-      "keyword": "widdrington",
+      "keyword": "backlash",
       "delta": 1
     },
     {
-      "keyword": "mcentee",
+      "keyword": "grows",
       "delta": 1
     },
     {
-      "keyword": "political",
+      "keyword": "terray",
       "delta": 1
     },
     {
-      "keyword": "aide",
+      "keyword": "therapeutics",
       "delta": 1
     },
     {
-      "keyword": "macaulay",
+      "keyword": "uses",
       "delta": 1
     },
     {
-      "keyword": "culkin",
+      "keyword": "accelerate",
       "delta": 1
     },
     {
-      "keyword": "strictly",
+      "keyword": "small-molecule",
       "delta": 1
     },
     {
-      "keyword": "come",
+      "keyword": "development",
       "delta": 1
     },
     {
-      "keyword": "dancing",
+      "keyword": "157m",
       "delta": 1
     },
     {
-      "keyword": "vancouver",
+      "keyword": "apandion",
       "delta": 1
     },
     {
-      "keyword": "whitecaps",
+      "keyword": "participation",
       "delta": 1
     },
     {
-      "keyword": "shubman",
+      "keyword": "gibney",
       "delta": 1
     },
     {
-      "keyword": "sugah",
+      "keyword": "fierce",
       "delta": 1
     },
     {
-      "keyword": "root",
+      "keyword": "biotech",
       "delta": 1
     },
     {
-      "keyword": "ller",
+      "keyword": "germany-based",
       "delta": 1
     },
     {
-      "keyword": "heupel",
+      "keyword": "energy",
       "delta": 1
     },
     {
-      "keyword": "lewis",
+      "keyword": "commodities",
       "delta": 1
     },
     {
-      "keyword": "pullman",
+      "keyword": "marketplace",
       "delta": 1
     },
     {
-      "keyword": "pedro",
+      "keyword": "75m",
       "delta": 1
     },
     {
-      "keyword": "pascal",
+      "keyword": "sixth",
       "delta": 1
     },
     {
-      "keyword": "denis",
+      "keyword": "lets",
       "delta": 1
     },
     {
-      "keyword": "villeneuve",
+      "keyword": "deploy",
       "delta": 1
     },
     {
-      "keyword": "after",
-      "delta": -1
+      "keyword": "arrange",
+      "delta": 1
+    },
+    {
+      "keyword": "trades",
+      "delta": 1
+    },
+    {
+      "keyword": "charles",
+      "delta": 1
+    },
+    {
+      "keyword": "gorrivan",
+      "delta": 1
+    },
+    {
+      "keyword": "bloomberg",
+      "delta": 1
+    },
+    {
+      "keyword": "sovereign",
+      "delta": 1
+    },
+    {
+      "keyword": "consortium",
+      "delta": 1
+    },
+    {
+      "keyword": "noetra",
+      "delta": 1
+    },
+    {
+      "keyword": "softbank",
+      "delta": 1
+    },
+    {
+      "keyword": "sony",
+      "delta": 1
+    },
+    {
+      "keyword": "honda",
+      "delta": 1
+    },
+    {
+      "keyword": "others",
+      "delta": 1
+    },
+    {
+      "keyword": "physical",
+      "delta": 1
+    },
+    {
+      "keyword": "foundation",
+      "delta": 1
+    },
+    {
+      "keyword": "outperform",
+      "delta": 1
+    },
+    {
+      "keyword": "qwen3",
+      "delta": 1
+    },
+    {
+      "keyword": "sterling",
+      "delta": 1
+    },
+    {
+      "keyword": "offers",
+      "delta": 1
+    },
+    {
+      "keyword": "30-per-month",
+      "delta": 1
+    },
+    {
+      "keyword": "stock",
+      "delta": 1
+    },
+    {
+      "keyword": "subscriptions",
+      "delta": 1
+    },
+    {
+      "keyword": "retail",
+      "delta": 1
+    },
+    {
+      "keyword": "investors",
+      "delta": 1
+    },
+    {
+      "keyword": "30m",
+      "delta": 1
+    },
+    {
+      "keyword": "seed",
+      "delta": 1
+    },
+    {
+      "keyword": "125m",
+      "delta": 1
+    },
+    {
+      "keyword": "valuation",
+      "delta": 1
+    },
+    {
+      "keyword": "lightspeed",
+      "delta": 1
+    },
+    {
+      "keyword": "ribbit",
+      "delta": 1
+    },
+    {
+      "keyword": "natalie",
+      "delta": 1
+    },
+    {
+      "keyword": "breymeyer",
+      "delta": 1
+    },
+    {
+      "keyword": "nand",
+      "delta": 1
+    },
+    {
+      "keyword": "maker",
+      "delta": 1
+    },
+    {
+      "keyword": "kioxia",
+      "delta": 1
+    },
+    {
+      "keyword": "tip",
+      "delta": 1
+    },
+    {
+      "keyword": "toshiba",
+      "delta": 1
+    },
+    {
+      "keyword": "philippine",
+      "delta": 1
+    },
+    {
+      "keyword": "ssd",
+      "delta": 1
+    },
+    {
+      "keyword": "assembly",
+      "delta": 1
+    },
+    {
+      "keyword": "186m",
+      "delta": 1
+    },
+    {
+      "keyword": "strengthen",
+      "delta": 1
+    },
+    {
+      "keyword": "capacity",
+      "delta": 1
+    },
+    {
+      "keyword": "demand",
+      "delta": 1
+    },
+    {
+      "keyword": "toppling",
+      "delta": 1
+    },
+    {
+      "keyword": "again",
+      "delta": 1
+    },
+    {
+      "keyword": "arrest",
+      "delta": 1
+    },
+    {
+      "keyword": "hundreds",
+      "delta": 1
+    },
+    {
+      "keyword": "erupt",
+      "delta": 1
+    },
+    {
+      "keyword": "rush",
+      "delta": 1
+    },
+    {
+      "keyword": "huge",
+      "delta": 1
+    },
+    {
+      "keyword": "threatening",
+      "delta": 1
+    },
+    {
+      "keyword": "east",
+      "delta": 1
+    },
+    {
+      "keyword": "coast",
+      "delta": 1
+    },
+    {
+      "keyword": "charged",
+      "delta": 1
+    },
+    {
+      "keyword": "campsite",
+      "delta": 1
+    },
+    {
+      "keyword": "student",
+      "delta": 1
+    },
+    {
+      "keyword": "feel",
+      "delta": 1
+    },
+    {
+      "keyword": "fresh",
+      "delta": 1
+    },
+    {
+      "keyword": "fear",
+      "delta": 1
+    },
+    {
+      "keyword": "deportation",
+      "delta": 1
+    },
+    {
+      "keyword": "alex",
+      "delta": 1
+    },
+    {
+      "keyword": "pretti",
+      "delta": 1
+    },
+    {
+      "keyword": "killer",
+      "delta": 1
+    },
+    {
+      "keyword": "case",
+      "delta": 1
+    },
+    {
+      "keyword": "decided",
+      "delta": 1
+    },
+    {
+      "keyword": "slate",
+      "delta": 1
+    },
+    {
+      "keyword": "investigating",
+      "delta": 1
+    },
+    {
+      "keyword": "reports",
+      "delta": 1
+    },
+    {
+      "keyword": "involvement",
+      "delta": 1
+    },
+    {
+      "keyword": "cnn",
+      "delta": 1
+    },
+    {
+      "keyword": "f-16",
+      "delta": 1
+    },
+    {
+      "keyword": "shoots",
+      "delta": 1
+    },
+    {
+      "keyword": "drone",
+      "delta": 1
+    },
+    {
+      "keyword": "airspace",
+      "delta": 1
+    },
+    {
+      "keyword": "hezbollah",
+      "delta": 1
+    },
+    {
+      "keyword": "stages",
+      "delta": 1
+    },
+    {
+      "keyword": "massive",
+      "delta": 1
+    },
+    {
+      "keyword": "beirut",
+      "delta": 1
+    },
+    {
+      "keyword": "rally",
+      "delta": 1
+    },
+    {
+      "keyword": "supporters",
+      "delta": 1
+    },
+    {
+      "keyword": "lebanese",
+      "delta": 1
+    },
+    {
+      "keyword": "zionist",
+      "delta": 1
+    },
+    {
+      "keyword": "ynetnews",
+      "delta": 1
+    },
+    {
+      "keyword": "deadliest",
+      "delta": 1
+    },
+    {
+      "keyword": "decades",
+      "delta": 1
+    },
+    {
+      "keyword": "came",
+      "delta": 1
+    },
+    {
+      "keyword": "warnings",
+      "delta": 1
+    },
+    {
+      "keyword": "workers",
+      "delta": 1
+    },
+    {
+      "keyword": "iphone",
+      "delta": 1
+    },
+    {
+      "keyword": "owners",
+      "delta": 1
+    },
+    {
+      "keyword": "claim",
+      "delta": 1
+    },
+    {
+      "keyword": "monday",
+      "delta": 1
+    },
+    {
+      "keyword": "smartphone",
+      "delta": 1
+    },
+    {
+      "keyword": "settlement",
+      "delta": 1
+    },
+    {
+      "keyword": "nightmare",
+      "delta": 1
+    },
+    {
+      "keyword": "hiding",
+      "delta": 1
+    },
+    {
+      "keyword": "skydive",
+      "delta": 1
+    },
+    {
+      "keyword": "stories",
+      "delta": 1
+    },
+    {
+      "keyword": "beta",
+      "delta": 1
+    },
+    {
+      "keyword": "redesigns",
+      "delta": 1
+    },
+    {
+      "keyword": "macrumors",
+      "delta": 1
+    },
+    {
+      "keyword": "building",
+      "delta": 1
+    },
+    {
+      "keyword": "siri",
+      "delta": 1
+    },
+    {
+      "keyword": "device",
+      "delta": 1
+    },
+    {
+      "keyword": "9to5mac",
+      "delta": 1
+    },
+    {
+      "keyword": "galaxy",
+      "delta": 1
+    },
+    {
+      "keyword": "s27",
+      "delta": 1
+    },
+    {
+      "keyword": "ultra",
+      "delta": 1
+    },
+    {
+      "keyword": "date",
+      "delta": 1
+    },
+    {
+      "keyword": "samsung",
+      "delta": 1
+    },
+    {
+      "keyword": "price",
+      "delta": 1
+    },
+    {
+      "keyword": "problem",
+      "delta": 1
+    },
+    {
+      "keyword": "worse",
+      "delta": 1
+    },
+    {
+      "keyword": "forbes",
+      "delta": 1
+    },
+    {
+      "keyword": "guardrails",
+      "delta": 1
+    },
+    {
+      "keyword": "while",
+      "delta": 1
+    },
+    {
+      "keyword": "hosting",
+      "delta": 1
+    },
+    {
+      "keyword": "horoscope",
+      "delta": 1
+    },
+    {
+      "keyword": "sunday",
+      "delta": 1
+    },
+    {
+      "keyword": "sun-times",
+      "delta": 1
+    },
+    {
+      "keyword": "emilie",
+      "delta": 1
+    },
+    {
+      "keyword": "kiser",
+      "delta": 1
+    },
+    {
+      "keyword": "gives",
+      "delta": 1
+    },
+    {
+      "keyword": "birth",
+      "delta": 1
+    },
+    {
+      "keyword": "welcomes",
+      "delta": 1
+    },
+    {
+      "keyword": "baby",
+      "delta": 1
+    },
+    {
+      "keyword": "husband",
+      "delta": 1
+    },
+    {
+      "keyword": "nearly",
+      "delta": 1
+    },
+    {
+      "keyword": "trigg",
+      "delta": 1
+    },
+    {
+      "keyword": "death",
+      "delta": 1
+    },
+    {
+      "keyword": "castellanos",
+      "delta": 1
+    },
+    {
+      "keyword": "suffer",
+      "delta": 1
+    },
+    {
+      "keyword": "cfp",
+      "delta": 1
+    },
+    {
+      "keyword": "heartbreak",
+      "delta": 1
+    },
+    {
+      "keyword": "loss",
+      "delta": 1
+    },
+    {
+      "keyword": "braylon",
+      "delta": 1
+    },
+    {
+      "keyword": "staley",
+      "delta": 1
+    },
+    {
+      "keyword": "posts",
+      "delta": 1
+    },
+    {
+      "keyword": "heartbreaking",
+      "delta": 1
+    },
+    {
+      "keyword": "message",
+      "delta": 1
+    },
+    {
+      "keyword": "instagram",
+      "delta": 1
+    },
+    {
+      "keyword": "drop",
+      "delta": 1
+    },
+    {
+      "keyword": "nfl",
+      "delta": 1
+    },
+    {
+      "keyword": "picture",
+      "delta": 1
+    },
+    {
+      "keyword": "win",
+      "delta": 1
+    },
+    {
+      "keyword": "means",
+      "delta": 1
+    },
+    {
+      "keyword": "boise",
+      "delta": 1
+    },
+    {
+      "keyword": "ball",
+      "delta": 1
+    },
+    {
+      "keyword": "hats",
+      "delta": 1
+    },
+    {
+      "keyword": "personally",
+      "delta": 1
+    },
+    {
+      "keyword": "burnt",
+      "delta": 1
+    },
+    {
+      "keyword": "orange",
+      "delta": 1
+    },
+    {
+      "keyword": "surrender",
+      "delta": 1
+    },
+    {
+      "keyword": "executes",
+      "delta": 1
+    },
+    {
+      "keyword": "bans",
+      "delta": 1
+    },
+    {
+      "keyword": "nudity",
+      "delta": 1
+    },
+    {
+      "keyword": "unsettling",
+      "delta": 1
+    },
+    {
+      "keyword": "spiky",
+      "delta": 1
+    },
+    {
+      "keyword": "outfits",
+      "delta": 1
+    },
+    {
+      "keyword": "tools",
+      "delta": 1
+    },
+    {
+      "keyword": "used",
+      "delta": 1
+    },
+    {
+      "keyword": "child",
+      "delta": 1
+    },
+    {
+      "keyword": "labourer",
+      "delta": 1
+    },
+    {
+      "keyword": "approves",
+      "delta": 1
+    },
+    {
+      "keyword": "sweeping",
+      "delta": 1
+    },
+    {
+      "keyword": "overhaul",
+      "delta": 1
+    },
+    {
+      "keyword": "sending",
+      "delta": 1
+    },
+    {
+      "keyword": "gather",
+      "delta": 1
+    },
+    {
+      "keyword": "since",
+      "delta": 1
+    },
+    {
+      "keyword": "prime",
+      "delta": 1
+    },
+    {
+      "keyword": "did",
+      "delta": 1
+    },
+    {
+      "keyword": "banned",
+      "delta": 1
+    },
+    {
+      "keyword": "practicing",
+      "delta": 1
+    },
+    {
+      "keyword": "medicine",
+      "delta": 1
+    },
+    {
+      "keyword": "get",
+      "delta": 1
+    },
+    {
+      "keyword": "certified",
+      "delta": 1
+    },
+    {
+      "keyword": "fuelling",
+      "delta": 1
+    },
+    {
+      "keyword": "injure",
+      "delta": 1
+    },
+    {
+      "keyword": "updates",
+      "delta": 1
+    },
+    {
+      "keyword": "condemns",
+      "delta": 1
     },
     {
-      "keyword": "times",
-      "delta": -1
+      "keyword": "rightwing",
+      "delta": 1
     },
     {
       "keyword": "dune",
       "delta": -1
     },
     {
-      "keyword": "people",
+      "keyword": "israel",
       "delta": -1
     },
     {
-      "keyword": "house",
+      "keyword": "part",
       "delta": -1
     },
     {
-      "keyword": "have",
+      "keyword": "first",
       "delta": -1
     },
     {
-      "keyword": "killing",
+      "keyword": "thousands",
       "delta": -1
     },
     {
-      "keyword": "xxx",
+      "keyword": "financial",
       "delta": -1
     },
     {
-      "keyword": "fraud",
+      "keyword": "bill",
       "delta": -1
     },
     {
-      "keyword": "one",
+      "keyword": "russian",
+      "delta": -1
+    },
+    {
+      "keyword": "china",
+      "delta": -1
+    },
+    {
+      "keyword": "christmas",
+      "delta": -1
+    },
+    {
+      "keyword": "ukraine",
+      "delta": -1
+    },
+    {
+      "keyword": "chip",
+      "delta": -1
+    },
+    {
+      "keyword": "claude",
+      "delta": -1
+    },
+    {
+      "keyword": "across",
+      "delta": -1
+    },
+    {
+      "keyword": "amazon",
+      "delta": -1
+    },
+    {
+      "keyword": "jazeera",
+      "delta": -1
+    },
+    {
+      "keyword": "threat",
+      "delta": -1
+    },
+    {
+      "keyword": "holiday",
+      "delta": -1
+    },
+    {
+      "keyword": "record",
+      "delta": -1
+    },
+    {
+      "keyword": "killed",
+      "delta": -1
+    },
+    {
+      "keyword": "host",
+      "delta": -1
+    },
+    {
+      "keyword": "moves",
+      "delta": -1
+    },
+    {
+      "keyword": "josh",
+      "delta": -1
+    },
+    {
+      "keyword": "tell",
+      "delta": -1
+    },
+    {
+      "keyword": "refuses",
+      "delta": -1
+    },
+    {
+      "keyword": "using",
       "delta": -1
     },
     {
@@ -12109,7 +11721,19 @@
       "delta": -1
     },
     {
-      "keyword": "research",
+      "keyword": "group",
+      "delta": -1
+    },
+    {
+      "keyword": "plans",
+      "delta": -1
+    },
+    {
+      "keyword": "court",
+      "delta": -1
+    },
+    {
+      "keyword": "hit",
       "delta": -1
     },
     {
@@ -12117,199 +11741,83 @@
       "delta": -1
     },
     {
+      "keyword": "arms",
+      "delta": -1
+    },
+    {
+      "keyword": "suspect",
+      "delta": -1
+    },
+    {
+      "keyword": "despite",
+      "delta": -1
+    },
+    {
+      "keyword": "sports",
+      "delta": -1
+    },
+    {
+      "keyword": "storms",
+      "delta": -1
+    },
+    {
+      "keyword": "deport",
+      "delta": -1
+    },
+    {
+      "keyword": "take",
+      "delta": -1
+    },
+    {
+      "keyword": "costs",
+      "delta": -1
+    },
+    {
+      "keyword": "diplomats",
+      "delta": -1
+    },
+    {
+      "keyword": "role",
+      "delta": -1
+    },
+    {
+      "keyword": "dalai",
+      "delta": -1
+    },
+    {
+      "keyword": "lama",
+      "delta": -1
+    },
+    {
+      "keyword": "said",
+      "delta": -1
+    },
+    {
+      "keyword": "battle",
+      "delta": -1
+    },
+    {
+      "keyword": "far",
+      "delta": -1
+    },
+    {
+      "keyword": "offer",
+      "delta": -1
+    },
+    {
+      "keyword": "administration",
+      "delta": -1
+    },
+    {
       "keyword": "months",
       "delta": -1
     },
     {
-      "keyword": "epstein",
+      "keyword": "special",
       "delta": -1
     },
     {
-      "keyword": "day",
-      "delta": -1
-    },
-    {
-      "keyword": "two",
-      "delta": -1
-    },
-    {
-      "keyword": "linux",
-      "delta": -1
-    },
-    {
-      "keyword": "like",
-      "delta": -1
-    },
-    {
-      "keyword": "reuters",
-      "delta": -1
-    },
-    {
-      "keyword": "europe",
-      "delta": -1
-    },
-    {
-      "keyword": "ai-powered",
-      "delta": -1
-    },
-    {
-      "keyword": "staff",
-      "delta": -1
-    },
-    {
-      "keyword": "wall",
-      "delta": -1
-    },
-    {
-      "keyword": "street",
-      "delta": -1
-    },
-    {
-      "keyword": "journal",
-      "delta": -1
-    },
-    {
-      "keyword": "near",
-      "delta": -1
-    },
-    {
-      "keyword": "november",
-      "delta": -1
-    },
-    {
-      "keyword": "now",
-      "delta": -1
-    },
-    {
-      "keyword": "treatment",
-      "delta": -1
-    },
-    {
-      "keyword": "return",
-      "delta": -1
-    },
-    {
-      "keyword": "costume",
-      "delta": -1
-    },
-    {
-      "keyword": "score",
-      "delta": -1
-    },
-    {
-      "keyword": "college",
-      "delta": -1
-    },
-    {
-      "keyword": "football",
-      "delta": -1
-    },
-    {
-      "keyword": "playoff",
-      "delta": -1
-    },
-    {
-      "keyword": "help",
-      "delta": -1
-    },
-    {
-      "keyword": "democrat",
-      "delta": -1
-    },
-    {
-      "keyword": "outraged",
-      "delta": -1
-    },
-    {
-      "keyword": "ship",
-      "delta": -1
-    },
-    {
-      "keyword": "6bn",
-      "delta": -1
-    },
-    {
-      "keyword": "fans",
-      "delta": -1
-    },
-    {
-      "keyword": "dunesday",
-      "delta": -1
-    },
-    {
-      "keyword": "found",
-      "delta": -1
-    },
-    {
-      "keyword": "bust",
-      "delta": -1
-    },
-    {
-      "keyword": "soldier",
-      "delta": -1
-    },
-    {
-      "keyword": "maduro",
-      "delta": -1
-    },
-    {
-      "keyword": "pack",
-      "delta": -1
-    },
-    {
-      "keyword": "patience",
-      "delta": -1
-    },
-    {
-      "keyword": "dot",
-      "delta": -1
-    },
-    {
-      "keyword": "threaten",
-      "delta": -1
-    },
-    {
-      "keyword": "board",
-      "delta": -1
-    },
-    {
-      "keyword": "laws",
-      "delta": -1
-    },
-    {
-      "keyword": "south",
-      "delta": -1
-    },
-    {
-      "keyword": "records",
-      "delta": -1
-    },
-    {
-      "keyword": "find",
-      "delta": -1
-    },
-    {
-      "keyword": "cancer",
-      "delta": -1
-    },
-    {
-      "keyword": "eisenkot",
-      "delta": -1
-    },
-    {
-      "keyword": "violence",
-      "delta": -1
-    },
-    {
-      "keyword": "attacks",
-      "delta": -1
-    },
-    {
-      "keyword": "doom",
-      "delta": -1
-    },
-    {
-      "keyword": "steps",
+      "keyword": "endgame",
       "delta": -1
     },
     {
@@ -12317,63 +11825,43 @@
       "delta": -2
     },
     {
+      "keyword": "say",
+      "delta": -2
+    },
+    {
+      "keyword": "cbs",
+      "delta": -2
+    },
+    {
+      "keyword": "severe",
+      "delta": -2
+    },
+    {
+      "keyword": "house",
+      "delta": -2
+    },
+    {
       "keyword": "york",
-      "delta": -2
-    },
-    {
-      "keyword": "anthropic",
-      "delta": -2
-    },
-    {
-      "keyword": "financial",
-      "delta": -2
-    },
-    {
-      "keyword": "china",
-      "delta": -2
-    },
-    {
-      "keyword": "its",
-      "delta": -2
-    },
-    {
-      "keyword": "top",
-      "delta": -2
-    },
-    {
-      "keyword": "russia",
-      "delta": -2
-    },
-    {
-      "keyword": "revenue",
-      "delta": -2
-    },
-    {
-      "keyword": "before",
-      "delta": -2
-    },
-    {
-      "keyword": "make",
-      "delta": -2
-    },
-    {
-      "keyword": "report",
-      "delta": -2
-    },
-    {
-      "keyword": "film",
       "delta": -3
     },
     {
-      "keyword": "cinematic",
+      "keyword": "his",
       "delta": -3
     },
     {
-      "keyword": "universe",
+      "keyword": "warns",
       "delta": -3
     },
     {
-      "keyword": "marvel",
+      "keyword": "against",
+      "delta": -3
+    },
+    {
+      "keyword": "new",
+      "delta": -4
+    },
+    {
+      "keyword": "times",
       "delta": -4
     }
   ]
